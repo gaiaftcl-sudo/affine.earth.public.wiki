@@ -1,7 +1,9 @@
 ## Affine.Earth Public Benchmark Wiki
 
-- [**Home**](Home) — *Forked Frameworks Overview*
-- [**Live Leaderboard**](Live-Leaderboard) — *Un-Flubbed Comparative Scores*
+- [**Home**](Home) — *Frameworks & Live Execution Overview*
+- [**Live Leaderboard**](Live-Leaderboard) — *Master Comparative Scores*
+- [**Expanded Coding Suite**](Expanded-Frontier-Coding-Suite) — *SWE-bench, LiveCodeBench, MultiPL-E*
+- [**Expanded Reasoning Suite**](Expanded-Frontier-Reasoning-Suite) — *MATH/AIME 2025, ARC-AGI, CruxEval*
 - [**EleutherAI lm-eval**](EleutherAI-lm-evaluation-harness) — *Hugging Face MMLU & GSM8k*
 - [**BigCode bigcode-eval**](BigCode-bigcode-evaluation-harness) — *HumanEval & MBPP*
 - [**LMSYS FastChat**](LMSYS-FastChat-MT-Bench) — *MT-Bench Conversational Judge*
