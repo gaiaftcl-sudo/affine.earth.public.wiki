@@ -2,6 +2,8 @@
 
 This page documents the largest coding benchmarks used by OpenAI, Anthropic, DeepSeek, Google, and Alibaba to evaluate frontier coding capabilities.
 
+> **Provenance:** Numbers below are the **BASELINE TABLE** from `llm_llvm_bench/forks/expanded_frontier_baselines.py` (frontier rows cite published model-card / report sources in that file). This repository’s `reports/` directory currently emphasizes Clang/rational/healthz receipts and domain comparative MD/JSON — not full SWE-bench Verified run logs for every model. For measured local compiler/rational results, see [Benchmarks](Benchmarks) and [Live Leaderboard](Live-Leaderboard).
+
 ---
 
 ## 1. Benchmark Definitions

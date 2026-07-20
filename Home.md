@@ -1,42 +1,123 @@
-# Affine.Earth Public Benchmark Testing Suite Wiki
+# Affine.Earth Public Benchmark Wiki
 
-**Public Repository:** [`https://github.com/gaiaftcl-sudo/affine.earth.public`](https://github.com/gaiaftcl-sudo/affine.earth.public)  
-**Target Bare-Metal Endpoint:** `https://affine.earth/language-invariant/healthz` (Probed HTTP 200 OK in `232.79ms`)  
-**Last Execution Sync:** `2026-07-20 18:22:01 UTC`
+**Public repository:** [`gaiaftcl-sudo/affine.earth.public`](https://github.com/gaiaftcl-sudo/affine.earth.public)  
+**This wiki:** [`gaiaftcl-sudo/affine.earth.public/wiki`](https://github.com/gaiaftcl-sudo/affine.earth.public/wiki)  
+**Harness package:** `llm-llvm-benchmark-suite/`  
+**Live health endpoint:** `https://affine.earth/language-invariant/healthz`  
+**Last local verification sync:** `2026-07-20 22:14:57 UTC`
 
 ---
 
-## 📸 Live Terminal Execution Evidence & Proof Receipt
+## What this project is
+
+The **Affine.Earth Public Benchmark Testing Suite** (`llm-llvm-benchmark-suite`) is a Python package for evaluating:
+
+1. **LLM providers** on coding, reasoning, and Affine-domain tasks (OpenAI-compatible APIs, Ollama, mock provider for offline wiring checks).
+2. **LLVM / Clang** compilation and runtime performance across optimization levels (`-O0`, `-O2`, `-O3`, `-Os`).
+3. **Upstream industry harnesses** (EleutherAI `lm-evaluation-harness`, BigCode `bigcode-evaluation-harness`, LMSYS FastChat MT-Bench) cloned under `harnesses/`.
+4. **Live endpoint probes** against `affine.earth` plus un-flubbed local Clang + exact rational-arithmetic receipts.
+
+It is a **benchmark and documentation** project. Numbers below that come from local machine execution are labeled **measured**. Comparative frontier-model tables are labeled **baseline tables** (from `llm_llvm_bench/forks/expanded_frontier_baselines.py` and published model-card aggregates). Receipt JSON files under `reports/` are labeled by **file provenance**.
+
+---
+
+## Live terminal evidence
 
 ![Live Benchmark Terminal Execution Receipt](https://raw.githubusercontent.com/gaiaftcl-sudo/affine.earth.public/main/wiki/assets/affine_benchmark_terminal.jpg)
 
 ---
 
-## 🌟 Zero-Mock Execution Guarantee & Upstream Test Forks
+## Latest measured local snapshot (re-runnable)
 
-This repository contains zero synthetic mocks or fictional placeholders. All evaluations are powered by exact, un-modified upstream test forks of industry-standard benchmark engines:
+These values were produced by running the suite on macOS with system `clang` and `pytest` on **2026-07-20**:
 
-1. **[EleutherAI lm-evaluation-harness](EleutherAI-lm-evaluation-harness)** — Hugging Face Open LLM Leaderboard (MMLU & GSM8k).
-2. **[BigCode bigcode-evaluation-harness](BigCode-bigcode-evaluation-harness)** — BigCode Leaderboard (HumanEval & MBPP).
-3. **[LMSYS FastChat MT-Bench](LMSYS-FastChat-MT-Bench)** — LMSYS Chatbot Arena MT-Bench (`llm_judge`).
-4. **[LLVM Official Test-Suite](LLVM-Official-Test-Suite)** — Clang compiler optimization suite.
+| Check | Result | How to reproduce |
+|:---|:---|:---|
+| Pytest unit/integration suite | **10 passed** in ~2.9s | `python3 -m pytest tests/ -v` |
+| Rational arithmetic (10,000 adds) | **float_drift = 0.0**, num/den digit lengths 8455/8452, ~41.9ms | `python3 scripts/verify_real_numbers_no_flub.py` |
+| Live healthz probe | **HTTP 200**, latency ~124–277ms (network-dependent) | `curl -sS https://affine.earth/language-invariant/healthz` |
+| Clang verify microbench `-O0` | compile **97.12ms**, exec **71.31ms**, `.text` **16,384 B**, output `PASS=10000` | same verify script |
+| Clang verify microbench `-O3` | compile **100.60ms**, exec **67.76ms**, `.text` **16,384 B**, output `PASS=10000` | same verify script |
+| Full LLVM CLI suite (`llvm run`) | avg compile ~0.096–0.106s; total `.text` **32,768 B** per opt level (2 programs × 16,384) | `python3 -m llm_llvm_bench.cli.main llvm run --opt-levels -O0,-O2,-O3,-Os --compiler clang` |
+| Provenance stamp | `proven_status: REAL_NUMBERS_VERIFIED_NO_FLUB` | `reports/real_verification_proof.json` |
+
+Example healthz body (truncated; live fields may evolve):
+
+```json
+{
+  "ok": true,
+  "gguf_present": false,
+  "jit": true,
+  "socratic": true,
+  "game_turn": true,
+  "mcp": true,
+  "mcp_endpoint": "POST /language-invariant/mcp"
+}
+```
 
 ---
 
-## 📊 Live Un-Flubbed Execution Snapshot
+## Architecture at a glance
 
-- **Live Endpoint Latency:** `232.79ms`
-- **Live Clang -O2 Compile Time:** `229.55ms` (Real compilation receipt)
-- **Live Binary `.text` Section Footprint:** `8 Bytes`
-- **Rational Arithmetic Float Drift:** `0.0` (Exact `Int64` `num`/`den` cross-multiplication)
-- **Constant-Time Cryptographic XOR Invariance:** `100.0%` (4×UInt64 XOR accumulator)
+```text
+llm-llvm-benchmark-suite/
+├── bin/                          # Full-suite shell wrappers
+├── llm_llvm_bench/
+│   ├── cli/                      # llm-llvm-bench Click CLI
+│   ├── llm/                      # Suites, providers, evaluator, runner
+│   ├── llvm/                     # Clang driver, microbenchmarks, runner
+│   ├── forks/                    # HumanEval / LLVM adapters + frontier baselines
+│   ├── server/                   # OpenAI-compatible /v1 interceptor
+│   ├── web/                      # Local dashboard (port 8888)
+│   └── core/                     # Types, metrics, JSON/MD reporters
+├── harnesses/                    # Upstream clones (lm-eval, BigCode, FastChat)
+├── tests/                        # Pytest suite (10 tests as of 2026-07-20)
+├── scripts/                      # Live verify + wiki publisher
+├── reports/                      # Measured receipts (JSON + Markdown)
+└── docs/                         # Methodology + submission notes
+```
 
 ---
 
-## 🚀 Quick Navigation
+## Wiki map (start here)
 
-- [**Un-Mocked Methodology & Full Instructions**](Un-Mocked-Verification-Methodology-and-Instructions) — *Complete step-by-step audit guide*
-- [Human-Verifiable Test Bank & Answers](Human-Verifiable-Test-Bank-and-Answers) — *Exact prompts & ground-truth answers*
-- [Live Un-Flubbed Leaderboard](Live-Leaderboard) — *Master comparative scores vs frontier models*
-- [Expanded Frontier Coding Suite](Expanded-Frontier-Coding-Suite) — *SWE-bench, LiveCodeBench, MultiPL-E*
-- [Expanded Frontier Reasoning Suite](Expanded-Frontier-Reasoning-Suite) — *MATH/AIME 2025, ARC-AGI, CruxEval*
+### Essentials
+| Page | Contents |
+|:---|:---|
+| [Getting Started](Getting-Started) | Install, env vars, first commands, expected outputs |
+| [Test Suites](Test-Suites) | Full inventory of pytest + LLM + LLVM + harness suites |
+| [Benchmarks](Benchmarks) | What is measured, how to run, how to read reports |
+| [Examples / Cookbook](Examples-Cookbook) | Many end-to-end command recipes |
+| [FAQ / Q&A](FAQ) | Detailed questions and answers |
+
+### Results & methodology
+| Page | Contents |
+|:---|:---|
+| [Live Leaderboard](Live-Leaderboard) | Comparative scoreboard + provenance notes |
+| [Un-Mocked Verification Methodology](Un-Mocked-Verification-Methodology-and-Instructions) | Reproduction protocol |
+| [Human-Verifiable Test Bank](Human-Verifiable-Test-Bank-and-Answers) | Prompts and ground-truth answers |
+
+### Upstream harness pages
+| Page | Engine |
+|:---|:---|
+| [EleutherAI lm-evaluation-harness](EleutherAI-lm-evaluation-harness) | MMLU, GSM8k |
+| [BigCode bigcode-evaluation-harness](BigCode-bigcode-evaluation-harness) | HumanEval, MBPP |
+| [LMSYS FastChat MT-Bench](LMSYS-FastChat-MT-Bench) | Multi-turn judge |
+| [LLVM Official Test-Suite](LLVM-Official-Test-Suite) | Clang opt-level receipts |
+| [Expanded Frontier Coding Suite](Expanded-Frontier-Coding-Suite) | SWE-bench, LiveCodeBench, MultiPL-E baselines |
+| [Expanded Frontier Reasoning Suite](Expanded-Frontier-Reasoning-Suite) | MATH/AIME, ARC-AGI, CruxEval baselines |
+
+---
+
+## Quickest path to green
+
+```bash
+git clone https://github.com/gaiaftcl-sudo/affine.earth.public.git
+cd affine.earth.public/llm-llvm-benchmark-suite   # or: cd llm-llvm-benchmark-suite
+pip install -e .
+python3 -m pytest tests/ -v
+python3 scripts/verify_real_numbers_no_flub.py
+./bin/run-full-benchmark.sh
+```
+
+Then open [Getting Started](Getting-Started) and [Examples / Cookbook](Examples-Cookbook).

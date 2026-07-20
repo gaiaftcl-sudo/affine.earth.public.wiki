@@ -1,7 +1,10 @@
 # LMSYS `FastChat` (MT-Bench) Integration
 
 **Upstream Repository:** [`https://github.com/lm-sys/FastChat`](https://github.com/lm-sys/FastChat)  
-**Role:** Official evaluation engine for the LMSYS Chatbot Arena MT-Bench (Multi-Turn Benchmark).
+**Role:** Official evaluation engine for the LMSYS Chatbot Arena MT-Bench (Multi-Turn Benchmark).  
+**Local clone:** `harnesses/FastChat/`  
+**Receipt path:** `reports/affine-mt-bench-results.json`  
+**Related:** [Examples / Cookbook §19](Examples-Cookbook#19-fastchat-mt-bench-answer-generation-manual) · [FAQ](FAQ)
 
 ---
 

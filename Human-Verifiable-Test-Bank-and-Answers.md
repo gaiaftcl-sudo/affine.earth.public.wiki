@@ -160,9 +160,14 @@ int main() {
 
 ### 📊 Verified Ground-Truth Execution Receipts
 
+> Timings regenerate per host. Prefer `reports/real_verification_proof.json` after you run `scripts/verify_real_numbers_no_flub.py`.  
+> **MEASURED on 2026-07-20 22:14:57 UTC** (verify-script microbench; output `PASS=10000`):
+
 | Opt Flag | Compile Time (ms) | Exec Wall-Time (ms) | `.text` Section (Bytes) | Binary Output |
 |:---|:---|:---|:---|:---|
-| `-O0` | `114.19ms` | `78.79ms` | `16,384 Bytes` | `PASS=49995000` |
-| `-O2` | `122.98ms` | `70.34ms` | `16,384 Bytes` | `PASS=49995000` |
-| `-O3` | `120.48ms` | `74.23ms` | `16,384 Bytes` | `PASS=49995000` |
-| `-Os` | `116.59ms` | `81.21ms` | `16,384 Bytes` | `PASS=49995000` |
+| `-O0` | `97.119ms` | `71.315ms` | `16,384 Bytes` | `PASS=10000` |
+| `-O2` | `109.744ms` | `69.201ms` | `16,384 Bytes` | `PASS=10000` |
+| `-O3` | `100.603ms` | `67.760ms` | `16,384 Bytes` | `PASS=10000` |
+| `-Os` | `98.106ms` | `77.460ms` | `16,384 Bytes` | `PASS=10000` |
+
+Rational check (same receipt): **10,000** exact adds, **float_drift = 0.0**, num/den digit lengths **8455 / 8452**.

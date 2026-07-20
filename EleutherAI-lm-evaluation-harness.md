@@ -1,7 +1,9 @@
 # EleutherAI `lm-evaluation-harness` Integration
 
 **Upstream Repository:** [`https://github.com/EleutherAI/lm-evaluation-harness`](https://github.com/EleutherAI/lm-evaluation-harness)  
-**Role:** Official evaluation engine for the Hugging Face Open LLM Leaderboard.
+**Role:** Official evaluation engine for the Hugging Face Open LLM Leaderboard.  
+**Local clone:** `harnesses/lm-evaluation-harness/`  
+**Related:** [Test Suites](Test-Suites) · [Examples / Cookbook §17](Examples-Cookbook#17-eleutherai-lm-eval-against-affine-manual) · [FAQ](FAQ)
 
 ---
 

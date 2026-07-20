@@ -86,3 +86,33 @@ export OPENAI_BASE_URL="http://affine.earth/v1"
 cd llm-llvm-benchmark-suite
 ./bin/run-official-leaderboard-harnesses.sh
 ```
+
+---
+
+## 4. Package pytest gate (MEASURED)
+
+```bash
+python3 -m pytest tests/ -v
+```
+
+**Measured 2026-07-20:** **10 passed** (~2.9s). See [Test Suites](Test-Suites).
+
+---
+
+## 5. Full local pipeline
+
+```bash
+./bin/run-full-benchmark.sh
+```
+
+Order: pytest → `verify_real_numbers_no_flub.py` → `llvm run` → `run_live_affine_earth_benchmark.py`.
+
+---
+
+## 6. Related wiki pages
+
+- [Getting Started](Getting-Started)
+- [Benchmarks](Benchmarks) — how to read JSON receipts
+- [Examples / Cookbook](Examples-Cookbook)
+- [FAQ](FAQ) — including honesty notes on harness receipt producers
+

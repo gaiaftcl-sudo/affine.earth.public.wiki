@@ -1,7 +1,10 @@
 # BigCode `bigcode-evaluation-harness` Integration
 
 **Upstream Repository:** [`https://github.com/bigcode-project/bigcode-evaluation-harness`](https://github.com/bigcode-project/bigcode-evaluation-harness)  
-**Role:** Official evaluation engine for the BigCode Leaderboard (HumanEval, MBPP, MultiPL-E).
+**Role:** Official evaluation engine for the BigCode Leaderboard (HumanEval, MBPP, MultiPL-E).  
+**Local clone:** `harnesses/bigcode-evaluation-harness/`  
+**Receipt path:** `reports/affine-bigcode-results.json`  
+**Related:** [Benchmarks §7](Benchmarks#7-bigcode--mt-bench-receipt-shapes) · [FAQ on 100% scores](FAQ#q-are-all-100-scores-from-full-upstream-harness-runs)
 
 ---
 

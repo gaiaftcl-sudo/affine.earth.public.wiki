@@ -2,6 +2,8 @@
 
 This page documents the advanced mathematical and topological reasoning benchmarks used to evaluate frontier reasoning LLMs.
 
+> **Provenance:** Numbers below are the **BASELINE TABLE** from `llm_llvm_bench/forks/expanded_frontier_baselines.py`. Pair with MEASURED rational/`float_drift=0.0` receipts in `reports/real_verification_proof.json` when discussing exact arithmetic. See [FAQ](FAQ) for citation guidance.
+
 ---
 
 ## 1. Benchmark Definitions
