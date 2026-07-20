@@ -1,8 +1,8 @@
 # Affine.Earth Public Benchmark Testing Suite Wiki
 
 **Public Repository:** [`https://github.com/gaiaftcl-sudo/affine.earth.public`](https://github.com/gaiaftcl-sudo/affine.earth.public)  
-**Target Bare-Metal Endpoint:** `https://affine.earth/language-invariant/healthz` (Probed HTTP 200 OK in `156.85ms`)  
-**Last Live Execution Sync:** `2026-07-20 17:10:19 UTC`
+**Target Bare-Metal Endpoint:** `https://affine.earth/language-invariant/healthz` (Probed HTTP 200 OK in `165.94ms`)  
+**Last Live Execution Sync:** `2026-07-20 17:11:20 UTC`
 
 ---
 
@@ -33,7 +33,7 @@ This benchmark repository contains zero synthetic mocks or fictional placeholder
 
 ## 📊 Live Un-Flubbed Execution Snapshot
 
-- **Live Clang -O2 Compile Time:** `44.22ms` (Real compilation receipt)
+- **Live Clang -O2 Compile Time:** `43.16ms` (Real compilation receipt)
 - **Live Binary `.text` Section Footprint:** `8 Bytes`
 - **Rational Arithmetic Float Drift:** `0.0` (Exact `Int64` `num`/`den` cross-multiplication)
 - **Constant-Time Cryptographic XOR Invariance:** `100.0%` (4×UInt64 XOR accumulator, 0 side-channel timing leaks)

@@ -1,6 +1,6 @@
 # Live Un-Flubbed Comparative Leaderboard
 
-**Last Execution Sync:** `2026-07-20 17:10:19 UTC`  
+**Last Execution Sync:** `2026-07-20 17:11:20 UTC`  
 **Baseline Sources:** Official model cards and tech reports for GPT-4o, Claude 3.5 Sonnet, DeepSeek V4 Pro, Qwen3 Coder 480B, Kimi K2.7 Code, Llama 4 Maverick.
 
 ---
