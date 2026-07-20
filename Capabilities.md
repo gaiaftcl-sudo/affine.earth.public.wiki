@@ -116,9 +116,9 @@ tables are static in the current implementation; use the JSON files in
 - `llm_llvm_bench/server/affine_v1_interceptor.py` is a local response
   generator. It does not forward requests to Affine.Earth and it is unsuitable
   for a third-party evaluation claim.
-- `bin/run-official-leaderboard-harnesses.sh` writes BigCode and MT-Bench JSON
-  through shell heredocs rather than running those evaluators. Its files are
-  report-shape examples, not upstream-native score artifacts.
+- `bin/run-official-leaderboard-harnesses.sh` invokes upstream harness CLIs
+  only and fails closed when checkouts, tools, or a JSON `/models` response are
+  missing. It does not invent scores or write heredoc result JSON.
 - `scripts/run_live_affine_earth_benchmark.py` combines a health probe with
   embedded comparison data. Its comparative output is not a fresh
   third-party-model evaluation.
