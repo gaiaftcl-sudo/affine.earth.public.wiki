@@ -21,6 +21,29 @@ It is a **benchmark and documentation** project. Numbers below that come from lo
 
 ---
 
+## What you can do today
+
+- Run local package tests, exact-rational/Clang verification, and LLVM
+  optimization sweeps.
+- Point the LLM runner at an OpenAI-compatible or Anthropic endpoint and retain
+  per-prompt JSON/Markdown results.
+- Probe the public Affine.Earth health endpoint and archive the raw response.
+- Serve the local dashboard and check its `/api/status` endpoint.
+- Clone, install, and invoke EleutherAI lm-eval, BigCode, and FastChat directly
+  while retaining upstream-native artifacts.
+
+Start with [Capabilities](Capabilities) for command-level behavior,
+[Examples / Cookbook](Examples-Cookbook) for end-to-end runs,
+[Reports & Artifacts](Reports-And-Artifacts) for evidence interpretation, and
+[Third-Party Harness Reproduction](Third-Party-Harness-Reproduction) for
+independent upstream runs.
+
+The current local interceptor and official-harness wrapper are explicitly
+documented as development/report-shape paths, not independent third-party
+evaluation evidence. See [FAQ](FAQ) for the complete provenance boundary.
+
+---
+
 ## Live terminal evidence
 
 ![Live Benchmark Terminal Execution Receipt](https://raw.githubusercontent.com/gaiaftcl-sudo/affine.earth.public/main/wiki/assets/affine_benchmark_terminal.jpg)
@@ -88,6 +111,9 @@ llm-llvm-benchmark-suite/
 | [Test Suites](Test-Suites) | Full inventory of pytest + LLM + LLVM + harness suites |
 | [Benchmarks](Benchmarks) | What is measured, how to run, how to read reports |
 | [Examples / Cookbook](Examples-Cookbook) | Many end-to-end command recipes |
+| [Capabilities](Capabilities) | Runnable surfaces and evidence boundaries |
+| [Reports & Artifacts](Reports-And-Artifacts) | JSON schemas, inspection, and audit bundles |
+| [Third-Party Harness Reproduction](Third-Party-Harness-Reproduction) | Clone/install/run upstream engines directly |
 | [FAQ / Q&A](FAQ) | Detailed questions and answers |
 
 ### Results & methodology

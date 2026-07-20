@@ -594,4 +594,192 @@ echo "Archive ready"
 - Interpret JSON fields → [Benchmarks](Benchmarks)
 - Suite inventory → [Test Suites](Test-Suites)
 - Q&A → [FAQ](FAQ)
+
+---
+
+## 31. Record a complete local LLVM evidence bundle
+
+```bash
+python3 -m llm_llvm_bench.cli.main llvm run \
+  --opt-levels -O0,-O2,-O3,-Os \
+  --compiler clang \
+  --out reports/llvm_evidence.json
+
+git rev-parse HEAD > reports/source_commit.txt
+clang --version > reports/clang_version.txt
+shasum -a 256 reports/llvm_evidence.json reports/llvm_evidence.md \
+  > reports/llvm_evidence.SHA256
+```
+
+Use this when sharing a compiler result: the report alone does not identify the
+source revision or compiler version.
+
+---
+
+## 32. Ask the public service only for liveness
+
+```bash
+curl --fail --show-error --silent \
+  -D reports/healthz_headers.txt \
+  https://affine.earth/language-invariant/healthz \
+  -o reports/healthz_body.json
+
+python3 -m json.tool reports/healthz_body.json
+shasum -a 256 reports/healthz_headers.txt reports/healthz_body.json
+```
+
+This captures a health observation. It does not provide an LLM completion,
+model inventory, or benchmark score.
+
+---
+
+## 33. Confirm an OpenAI-compatible target before an LLM run
+
+```bash
+export OPENAI_BASE_URL="https://your-host/v1"
+export OPENAI_API_KEY="..."
+
+curl --fail --show-error --silent \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  "$OPENAI_BASE_URL/models" \
+  | tee reports/provider_models.json \
+  | python3 -m json.tool
+```
+
+Save this output alongside the run report so a reader can identify the target
+that accepted the request.
+
+---
+
+## 34. Run all built-in domain suites against a compatible model
+
+```bash
+export MODEL_ID="your-model-id"
+python3 -m llm_llvm_bench.cli.main llm run \
+  --models "$MODEL_ID" \
+  --provider openai \
+  --endpoint "$OPENAI_BASE_URL/chat/completions" \
+  --api-key "$OPENAI_API_KEY" \
+  --suites code,reasoning,affine_domain \
+  --out reports/llm_provider_run.json
+```
+
+The code currently expects the full chat-completions URL in `--endpoint`.
+Inspect the resulting JSON before citing `accuracy_pct`; it represents only
+the small bundled suite and the returned responses for this run.
+
+---
+
+## 35. Review generated LLM answers and evaluator decisions
+
+```bash
+python3 - <<'PY'
+import json
+report = json.load(open("reports/llm_provider_run.json"))
+for suite in report["llm_suites"]:
+    print("\n##", suite["model_name"], suite["suite_name"])
+    for result in suite["results"]:
+        print(result["sample_id"], "PASS" if result["passed"] else "FAIL")
+        print(result["generated_text"][:300].replace("\n", " "))
+        if result["error_message"]:
+            print("ERROR:", result["error_message"])
+PY
+```
+
+This is the quickest way to catch transport failures that would otherwise
+appear as low model accuracy.
+
+---
+
+## 36. Run one suite to isolate a provider issue
+
+```bash
+python3 -m llm_llvm_bench.cli.main llm run \
+  --models "$MODEL_ID" \
+  --provider openai \
+  --endpoint "$OPENAI_BASE_URL/chat/completions" \
+  --api-key "$OPENAI_API_KEY" \
+  --suites affine_domain \
+  --out reports/llm_affine_domain_only.json
+```
+
+The current `affine_domain` suite contains three prompts. Use it to debug
+auth, schema, and code-extraction behavior before a broader evaluation.
+
+---
+
+## 37. Exercise the Anthropic provider path
+
+```bash
+export ANTHROPIC_API_KEY="..."
+python3 -m llm_llvm_bench.cli.main llm run \
+  --models claude-model-id \
+  --provider anthropic \
+  --api-key "$ANTHROPIC_API_KEY" \
+  --suites code,reasoning \
+  --out reports/llm_anthropic.json
+```
+
+The package calls Anthropic's Messages API directly for this provider. Retain
+the model ID and generated report; do not compare timing with a different
+provider unless the request conditions are documented.
+
+---
+
+## 38. Start and check the local dashboard
+
+Terminal A:
+
+```bash
+python3 -m llm_llvm_bench.cli.main serve --host 127.0.0.1 --port 8888
+```
+
+Terminal B:
+
+```bash
+curl -sS http://127.0.0.1:8888/api/status | python3 -m json.tool
+open http://127.0.0.1:8888
+```
+
+The status endpoint proves that the local server is listening. The dashboard
+contains static display values in the current source; it is not a report
+viewer.
+
+---
+
+## 39. Run EleutherAI lm-eval with an artifact directory
+
+```bash
+mkdir -p reports/third_party/lm_eval
+git clone https://github.com/EleutherAI/lm-evaluation-harness.git \
+  harnesses/lm-evaluation-harness
+cd harnesses/lm-evaluation-harness
+git rev-parse HEAD | tee ../../reports/third_party/lm_eval/upstream_commit.txt
+python3 -m pip install -e .
+cd ../..
+
+lm_eval --model openai-chat-completions \
+  --model_args "model=$MODEL_ID,base_url=$OPENAI_BASE_URL" \
+  --tasks gsm8k --num_fewshot 0 --batch_size 1 \
+  --output_path reports/third_party/lm_eval/gsm8k \
+  2>&1 | tee reports/third_party/lm_eval/gsm8k.log
+```
+
+Check the installed `lm_eval --help` before running: upstream adapter names
+and arguments evolve. Full procedure: [Third-Party Harness Reproduction](Third-Party-Harness-Reproduction).
+
+---
+
+## 40. Bundle a direct upstream run
+
+```bash
+find reports/third_party -type f -print0 | sort -z \
+  | xargs -0 shasum -a 256 > reports/third_party/SHA256SUMS.txt
+tar -czf "/tmp/affine-third-party-$(date -u +%Y%m%dT%H%M%SZ).tgz" \
+  reports/third_party
+```
+
+The bundle should contain the command log, upstream commit, provider model
+identity, output directory, metric JSON, and checksums. Do not replace any of
+those files with manually produced receipt JSON.
 - Prompts/answers → [Human-Verifiable Test Bank](Human-Verifiable-Test-Bank-and-Answers)

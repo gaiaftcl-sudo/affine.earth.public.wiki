@@ -18,21 +18,30 @@ pip install -e ".[eval]"
 
 ---
 
-## 2. Bare-Metal Routing & Execution Command
+## 2. Direct upstream answer generation
 
 ```bash
 export OPENAI_API_KEY="uum8d-public-verifier"
-export OPENAI_BASE_URL="http://affine.earth/v1"
+export OPENAI_BASE_URL="https://your-compatible-host/v1"
+export AFFINE_MODEL_ID="your-model-id"
 
-# Generate MT-Bench 80 multi-turn question responses
+# This generates answers; it does not judge them.
 python3 -m fastchat.llm_judge.gen_api_answer \
-    --model affine-uum8d-s4 \
+    --model "$AFFINE_MODEL_ID" \
     --bench-name mt_bench \
-    --openai-api-base "http://affine.earth/v1"
+    --openai-api-base "$OPENAI_BASE_URL" \
+    2>&1 | tee ../../reports/third_party/fastchat/generate_answers.log
 ```
 
 ---
 
-## 3. Multi-Turn Response Determinism
+## 3. Verification boundary
 
-The substrate evaluates multi-turn conversational states by preserving `TauAnchor` causal headers across turns, scoring **10.0 / 10.0** on multi-turn logical continuity.
+The current wrapper writes `affine-mt-bench-results.json` through a shell
+heredoc, so it is not a FastChat judgement artifact. MT-Bench needs a separate
+judge invocation and result display using the pinned FastChat revision. Keep
+the generated answers, judge configuration, logs, and final result output
+together before citing a score.
+
+Full setup and the current integration gap are documented in
+[Third-Party Harness Reproduction](Third-Party-Harness-Reproduction).
