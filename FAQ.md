@@ -46,9 +46,9 @@ Dependencies: `requests`, `click`, `pytest` (see `pyproject.toml` / `requirement
 
 **A.** Yes for LLVM suites, `tests/test_llvm.py`, and `scripts/verify_real_numbers_no_flub.py`. LLM-only mock runs do not require Clang.
 
-### Q. The README says 8 tests passed, but I see 10. Which is right?
+### Q. How many pytest tests should I expect?
 
-**A.** As of 2026-07-20 the tree collects **10** pytest tests (`test_core` 3 + `test_forks` 2 + `test_llm` 3 + `test_llvm` 2). Prefer `pytest --collect-only` over outdated badge text.
+**A.** As of 2026-07-20 the tree collects **10** pytest tests (`test_core` 3 + `test_forks` 2 + `test_llm` 3 + `test_llvm` 2). Confirmed with `pytest --collect-only` → `10 tests collected` and `10 passed`. Prefer that over any older “8 passed” wording in archived copies.
 
 ### Q. Can I run without network?
 
@@ -237,7 +237,7 @@ Wiki tables should cite those or a re-run. See [Benchmarks](Benchmarks).
 
 1. Attach full upstream harness logs for HumanEval/MBPP/MMLU/GSM8k/MT-Bench if claiming third-party reproduction.
 2. Attach SWE-bench / LiveCodeBench / ARC-AGI raw run artifacts if claiming those Pass rates as measured (not baseline-table) results.
-3. Refresh README badge from “8 passed” → “10 passed”.
+3. Sync main-repo README / `docs/METHODOLOGY.md` (already corrected locally to “10 passed”) and push when ready.
 4. Optionally change `run-official-leaderboard-harnesses.sh` to invoke upstream CLIs only (no heredoc receipts).
 
 ---
