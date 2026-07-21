@@ -11,6 +11,11 @@ This is the pre-submission hub for the three public exam tracks:
 
 These pages explain contracts and readiness checks. They do not invent scores.
 
+**Franklin absolute execution baseline:**
+[UUM-8D game comprehension & bond resolution](../docs/FRANKLIN_UUM8D_GAME_COMPREHENSION_SYSTEM_PROMPT.md)
+— immutable root system instruction for HLE / ARC-AGI language games
+(constraint-satisfaction / Jordan bond; not probabilistic guessing).
+
 ## One game, three answer languages
 
 ```text
@@ -67,6 +72,15 @@ move.
 | Linguistic membrane | Preserve full question context and answer language |
 | Formal | Bind identity, state type, legal transitions, and acceptance criteria |
 | Coding | Run official adapters/harnesses, validate artifacts, retain receipts |
+
+## Production local audit path
+
+[ARC UI Audit Orchestrator](ARC-UI-Audit-Orchestrator) is the production ARC
+path: every task owns a complete context injection, local UI audit MP4, strict
+typed artifact, and receipt. It preserves the six shared invariants at the
+actual Cursor interaction boundary. The bridge is an actual configured local
+HTTP call or an explicit `AWAITING_CELL_BRIDGE` receipt; it never manufactures
+an answer. `configs/NO_KAGGLE_SUBMIT.lock` remains mandatory.
 
 ## Hard gate
 
