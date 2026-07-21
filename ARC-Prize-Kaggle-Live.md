@@ -1,51 +1,51 @@
-# ARC Prize 2026 — Kaggle live execution
+# ARC Prize 2026 (ARC-AGI-3) — Kaggle live record
 
-Competition: [ARC Prize 2026 — ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3)
+Official competition: [ARC Prize 2026 - ARC-AGI-3](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3)
 
-## Status — BLOCKED BY KAGGLE COMPETITION ACCESS
+**Format note:** ARC-AGI-3 is an interactive **agent** track. The air-gapped Kaggle output is `submission.parquet`, not classic ARC-AGI-2 `submission.json` with `attempt_1` / `attempt_2` grids. That grid contract belongs to [ARC-AGI-2](ARC-Prize-AGI-2-Kaggle-Live) (sibling track).
 
-Captured 2026-07-21 with valid Kaggle CLI authentication:
+Auth for this record: `export KAGGLE_API_TOKEN=…` only. No Keychain / `security` / browser credential APIs.
 
-- Competition listing succeeded and reported `userHasEntered=false`.
-- Official data download returned HTTP 403.
-- The air-gapped Kaggle notebook package was pushed with `enable_internet=false`; Kaggle rejected its competition input because the account has not accepted the competition rules.
-- No official grids were mounted, so `submission.json` was not generated and no score exists.
+## Recorded 2026-07-21 (post-join)
 
-This page does not report an ARC score.
+| Check | Observed result |
+|:---|:---|
+| Kaggle account | `bliztafree` |
+| `userHasEntered` | **True** |
+| Data download | **OK** — `arc-prize-2026-arc-agi-3.zip` (42 MB) under `data/arc-prize-2026/` (gitignored) |
+| Competition input shape | Agent framework + `environment_files/` + wheels — **no** `*challenges*.json` |
+| Local smoke | Official starter `make verify-local` → aggregate scorecard **0.0** (random baseline) |
+| Kernel Phase A | **COMPLETE** — [bliztafree/arc-prize-2026-arc-agi-3-starter](https://www.kaggle.com/code/bliztafree/arc-prize-2026-arc-agi-3-starter) |
+| Kernel constraints | `enable_internet=false`, GPU T4, competition source `arc-prize-2026-arc-agi-3` |
+| Kernel output | `submission.parquet` (890 B on platform; local copy in evidence) |
+| Competition submit | ref **54875048** — `SubmissionStatus.PENDING` (publicScore empty at last poll) |
+| Leaderboard score | **Not returned yet** — do not invent a number |
 
-## Evidence
+Secret-free evidence under `evidence/arc-prize-2026/`:
 
-- [Kaggle notebook push log](https://github.com/gaiaftcl-sudo/affine.earth.public/blob/main/evidence/arc-prize-2026/kaggle-notebook-push.log) — records the rule-acceptance rejection.
-- [Local producer preflight log](https://github.com/gaiaftcl-sudo/affine.earth.public/blob/main/evidence/arc-prize-2026/local-producer.log) — records the absence of official mounted challenge JSON.
-- [Reproducible package](https://github.com/gaiaftcl-sudo/affine.earth.public/tree/main/kaggle/arc-prize-2026) — notebook metadata has `enable_internet: false`.
+- `download.log` — competition zip download
+- `verify-local.log` — local agent smoke
+- `kaggle-submit.log` — kernel push (Phase A)
+- `kaggle-status-final.log` — `KernelWorkerStatus.COMPLETE`
+- `kernel-output/submission.parquet` + kernel log
+- `kaggle-competition-submit.log` / `kaggle-submissions.log` — Phase B ref `54875048`
 
-No run video or GIF exists because Kaggle rejected the notebook before execution. Existing signup media remains exclusively on [Create account (once)](Create-Account-Signup).
+**Never commit `KAGGLE_API_TOKEN`.**
 
-## Submission contract
-
-The package writes one file, exactly `submission.json`. For every official test input it writes:
-
-```json
-{
-  "<task_id>": [
-    {
-      "attempt_1": [[0]],
-      "attempt_2": [[0]]
-    }
-  ]
-}
-```
-
-The grids above illustrate only the JSON shape; they are not competition predictions. The producer rejects absent official challenge data, validates both required attempt keys, and runs offline once Kaggle has mounted the competition input.
-
-## Reproduce after accepting rules
+## Reproduce (public test repo only)
 
 ```bash
-git clone https://github.com/gaiaftcl-sudo/affine.earth.public.git
-cd affine.earth.public
-cp configs/arc-prize-kaggle.env.example /secure/path/arc-prize-kaggle.env
-# Set KAGGLE_API_TOKEN only in the shell or secure untracked env file.
-./bin/run-arc-prize-kaggle.sh --push-notebook
+export KAGGLE_API_TOKEN=…   # env only; never Keychain
+# Official ARC Prize starter (Python 3.12): https://github.com/arcprize/ARC-AGI-3-Kaggle-Starter
+# notebooks/kernel-metadata.json id → bliztafree/arc-prize-2026-arc-agi-3-starter
+# enable_internet: false
+make setup && make verify-local && make submit && make status
+# When COMPLETE:
+kaggle competitions submit arc-prize-2026-arc-agi-3 \
+  -k bliztafree/arc-prize-2026-arc-agi-3-starter \
+  -f submission.parquet -v 1 \
+  -m "public-test AGI-3 starter baseline"
+kaggle competitions submissions -c arc-prize-2026-arc-agi-3
 ```
 
-Kaggle must show the notebook as running with internet disabled. After it completes, retrieve the generated `submission.json` from the notebook output and submit from the competition notebook flow. Only publish a score returned by Kaggle.
+When `publicScore` fills in, update this page with the exact platform value and the commit SHA that recorded it.

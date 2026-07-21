@@ -2,36 +2,48 @@
 
 Official sources: [agi.safe.ai](https://agi.safe.ai/), the [CAIS HLE evaluator](https://github.com/centerforaisafety/hle), and the gated [cais/hle dataset](https://huggingface.co/datasets/cais/hle).
 
-## Recorded 2026-07-21
+## Recorded 2026-07-21 (steward reset redo)
+
+Steward closed the browser and requested a full clean redo. Cleanup intentionally cleared `:8080`; this session restarted the OpenAI JSON loopback proxy and re-probed dataset access. **No Keychain / `security` CLI.**
 
 | Check | Observed result |
 |:---|:---|
-| CAIS evaluator | Cloned at `26dca2e253b405105b4c3d8c2f5af06f86f90c66`; isolated `hle_eval/.venv` installed from the upstream root `requirements.txt` |
-| Affine loopback | `http://127.0.0.1:8080/v1/models` returned OpenAI JSON through a transparent loopback proxy to the live local model service |
-| Model endpoint | A live `qwen/qwen3.6-35b-a3b` completion returned HTTP 200; the deliberately short 16-token probe exhausted in reasoning before yielding visible answer text |
-| Dataset access | **BLOCKED** — no local `HF_TOKEN` / `HUGGING_FACE_HUB_TOKEN`; the official runner exited 2 before downloading `cais/hle` |
-| Predictions / judging | **Not run** — zero predictions; no accuracy or calibration exists |
+| Loopback proxy | Restarted on `127.0.0.1:8080` → upstream `http://127.0.0.1:1234`; `GET /v1/models` → **HTTP 200** OpenAI JSON (`qwen/qwen3.6-35b-a3b`) — PID recorded in receipt |
+| Classic `HF_TOKEN` | **Absent** in harness shell env (`HF_TOKEN` / `HUGGING_FACE_HUB_TOKEN` unset; no `~/.cache/huggingface/token`) |
+| Hub identity (MCP OAuth) | `hf_whoami` → user **`rpg67`** (session-only; never committed) |
+| Dataset gate | `GET https://huggingface.co/api/datasets/cais/hle` → `gated=auto`, `private=false` |
+| Parquet resolve (no token) | `.../resolve/main/data/test-00000-of-00001.parquet` → **HTTP 401** (“Access to dataset cais/hle is restricted… Please log in.”); magic ≠ `PAR1` |
+| MCP `hf_fs` | `stat` sees LFS parquet (~274.3 MB); binary `cat` refused by tool — resolve still requires classic auth after Agree |
+| System browser | Opened once to [cais/hle](https://huggingface.co/datasets/cais/hle) for steward **Agree** + token export |
+| Predictions / judging | **Not run** — zero predictions; no Accuracy or Calibration |
 
-Raw, secret-free receipt bundle: `reports/hle_live_20260721T102039Z/`
+Receipts (secret-free):
 
-- `manifest.txt` — evaluator revision, endpoint class, model identifier, and authentication state
-- `loopback_models.txt` — OpenAI-model-list response
-- `loopback_completion.txt` — live completion response
-- `harness.log` + `harness_exit.txt` — official runner’s exact dataset-access stop
+- Fresh redo probe + proxy restart: `reports/hle_live_20260721T103415Z/`
+- Prior unauth probe: `reports/hle_live_20260721T103340Z_unauth/`
+- Earlier auth re-probe: `reports/hle_live_20260721T102858Z/`
+- Earlier harness stop (no token): `reports/hle_live_20260721T102039Z/`
 
-The result is a measured access blocker, not an HLE score. The HLE wrapper uses the upstream evaluator’s virtual environment and refuses to invoke its full-set judge for a smoke subset: that upstream judge divides by all 2,500 test questions, so a subset metric would be invalid.
+This is a measured **steward gate**, not an HLE score. Accuracy/Calibration can only be written after a successful official CAIS prediction + judge artifact.
 
-## Resume after dataset authorization
+## Steward steps (required before any HLE score)
 
-Accept the `cais/hle` access terms, export `HF_TOKEN`, load the listed local model, then run:
+1. In a browser, log in as Hub user **`rpg67`** (or another account you intend to use for the harness).
+2. Open [https://huggingface.co/datasets/cais/hle](https://huggingface.co/datasets/cais/hle) and accept the gated-dataset access / terms (click **Agree** / **Access repository** until the page shows you are authorized).
+3. Create a **classic** user access token (Read is enough) at [https://huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) — do not paste it into wiki, git, or chat logs.
+4. In the harness shell only:
+   ```bash
+   export HF_TOKEN="hf_..."   # classic token; session only
+   # optional: huggingface-cli login
+   ```
+5. Confirm parquet access (expect HTTP 200 / `PAR1` magic), then run:
+   ```bash
+   export OPENAI_API_KEY="uum8d-hle-verifier"
+   export OPENAI_BASE_URL="http://127.0.0.1:8080/v1"
+   export AFFINE_HARNESS_ENDPOINT="$OPENAI_BASE_URL"
+   export AFFINE_HARNESS_MODEL="qwen/qwen3.6-35b-a3b"
+   export HLE_RUN_JUDGE=1
+   ./bin/run-open-agi-harnesses.sh --harness hle
+   ```
 
-```bash
-export OPENAI_API_KEY="uum8d-hle-verifier"
-export OPENAI_BASE_URL="http://127.0.0.1:8080/v1"
-export AFFINE_HARNESS_ENDPOINT="$OPENAI_BASE_URL"
-export AFFINE_HARNESS_MODEL="qwen/qwen3.6-35b-a3b"
-export HLE_RUN_JUDGE=1
-./bin/run-open-agi-harnesses.sh --harness hle
-```
-
-Only a complete 2,500-question prediction and judge artifact may add Accuracy or Calibration here. This page intentionally contains no signup or login media.
+Only a complete 2,500-question prediction and judge artifact may add Accuracy or Calibration here. Never commit `HF_TOKEN`, Kaggle tokens, or OAuth secrets.
