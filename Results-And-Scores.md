@@ -18,7 +18,7 @@ Agents run these via `bin/run-open-agi-harnesses.sh`. Deep harness manuals live 
 
 | Suite | Harness key | Affine status (this wiki) | What “score” would require |
 |:---|:---|:---|:---|
-| Humanity's Last Exam | `hle` | **MEASURED STEWARD GATE** — loopback restarted on `:8080`; `cais/hle` parquet **HTTP 401** (gated=auto); classic `HF_TOKEN` absent — Agree + export token required | [Live record](Humanitys-Last-Exam-Live): `reports/hle_live_20260721T103415Z/` |
+| Humanity's Last Exam | `hle` | **LOCAL mastery + steward gate** — drills **3/3** (`reports/hle_local_20260721T104720Z/`, main `c3cf4d3`); `official_hle_accuracy=null` (not a CAIS score); `HF_TOKEN` absent; parquet **HTTP 401** until Agree + classic token | [Live](Humanitys-Last-Exam-Live) · [HLE game](Language-Games-HLE) · doctrine `f983986` |
 | ARC Prize 2026 ARC-AGI-3 (Kaggle) | official starter → `submission.parquet` | **MEASURED** — publicScore **0.12** (COMPLETE, ref 54875048, 2026-07-21) | [Live record](ARC-Prize-Kaggle-Live): agent track parquet; not attempt_1/attempt_2 JSON |
 | ARC Prize 2026 ARC-AGI-2 (Kaggle) | `kaggle/arc-prize-2026-agi-2/` | **MEASURED** — publicScore **0.00** (COMPLETE, 2026-07-21) | [Live record](ARC-Prize-AGI-2-Kaggle-Live): kernel v1 submitted; `evidence/arc-prize-2026-agi-2/kaggle-submissions.csv` |
 | ARC-AGI / ARC-AGI-2 | `arc-agi` / `arc-agi-2` | **RUNNABLE** — no sample-task substitution | Checkout + task data + official scorer output |
@@ -54,6 +54,7 @@ LLVM CLI averages (same day) — see [Live Leaderboard](Live-Leaderboard) §1 or
 | Evidence | Label |
 |:---|:---|
 | `affine-earth-demo-ui-all-tests.*` + `ui-tests-*.png` | **UI FoT** — [In action](In-Action) |
+| `exam-ui-hle-*.png` + `exam-ui-hle-context-to-answer.gif`/`.mp4` | **HLE UI context→answer** — [HLE live](Humanitys-Last-Exam-Live) · [HLE game](Language-Games-HLE) (not signup video) |
 | Wallet · QFOT Profile **PROVEN 100/1** in demo | **UI FoT** (economics onboard) — not a coding benchmark |
 
 ---
