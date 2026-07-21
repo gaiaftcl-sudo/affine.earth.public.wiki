@@ -114,37 +114,54 @@ downloaded official environment, not a static grid surrogate:
 
 ### Live FoT metrics (local, 2026-07-21)
 
-Source: offline Arcade replay via `PlatformerPolicy` (`L1_OPS`…`L5_OPS`) +
-`reports/exam_reinjection/grammar/arc3/bp35.json`.
+Source: offline Arcade + owned policies (`--max-actions 500`) under
+`reports/exam_reinjection/grammar/arc3/`.
 
 | Metric | Value | Honest read |
 | --- | --- | --- |
 | Games played | 3 (`bp35`, `ar25`, `ls20`) | Official offline envs |
-| WIN terminals | **0** | Full WIN not yet sealed |
-| Levels cleared | **bp35 5/9**; ar25 0/8; ls20 0/7 | L1–L5 scripted + verified |
-| `bp35` grammar | `C4_BOUND_OWNED` / `level_clear_motion_click_grammar` | L1–L5 owned |
-| `ar25` / `ls20` | `PARTIAL_GRAMMAR` / `unreproduced_productive_delta` | REINJECT L1 |
-| Captures | MP4 + PNG under `affine_audit_logs/arc_agi3/` | UI trail kept |
+| WIN terminals | **3** | All three public games sealed |
+| Levels cleared | **bp35 9/9**; **ar25 8/8**; **ls20 7/7** | Full suite WIN |
+| `bp35` grammar | `C4_BOUND_OWNED` + WIN | L9 underfloor walk LOCKED |
+| `ar25` grammar | `C4_BOUND_OWNED` + WIN | `Ar25Policy` + `AR25_SOLUTIONS` |
+| `ls20` grammar | `C4_BOUND_OWNED` + WIN | `Ls20Policy` + `LS20_SOLUTIONS` |
+| Captures | `…/bp35/20260721T171435Z/bp35.mp4`, `…/ar25/20260721T171636Z/ar25.mp4`, `…/ls20/20260721T171724Z/ls20.mp4` | Re-verify WIN trails |
+| Parquet | `reports/arc_local_20260721T171426Z/submission.parquet` | Schema-valid; scores 9/8/7 |
 | Public probe | **0.12** (ref 54875048) | Process probe only; NO Kaggle |
+| Submit lock | `configs/NO_KAGGLE_SUBMIT.lock` **PRESENT** | No Kaggle |
 
 **Owned bp35 C4 grammar:**
 
-1. ACTION3/4 horizontal move; inverted gravity (`vivnprldht`) falls toward decreasing y.
-2. ACTION6 on `qclfkhjnaac` / `yuuqpmlxorv` / `oonshderxef` / `lrpkmzabbfa` (restore `GRAPH_BUILDER`).
-3. Off-camera gravity pads: ACTION6 via `grid*6 − camera` when outside `_get_valid_actions` viewport.
-4. Gem `fjlzdjxhant` → `next_level()`; spike / ~64-action budget → GAME_OVER → RESET.
-5. L5: keep row-8 XX landings above spike row; mid+bottom toggles; walk under landings onto gem.
+1. ACTION3/4 horizontal move; inverted gravity falls toward decreasing y when gUP.
+2. ACTION6 on `qclfkhjnaac` / `yuuqpmlxorv` / `oonshderxef` / `lrpkmzabbfa`; Y-block `etlsaqqtjvn` force-click spreads into empty neighbors (source cell consumed).
+3. Off-viewport pads: ACTION6 via `grid*6 − camera`; harness restores true `x/y` after clamp.
+4. Gem `fjlzdjxhant` → `next_level()` / WIN; spike / 128-action L9 budget → GAME_OVER → RESET.
+5. L7: soft ladder → `(8,6)` gUP → floor `(8,8)` → col9 gDN safe-drop → gem `(3,25)` (`L7_OPS`).
+6. L8: Y-bridge → col8 → soft1 chamber → stand-on-(7,17) clear-(8,17) → `G(5,2)` DN → gem `(9,19)` (`_choose_l8`).
+7. L9: defer breach; Y gap/cover/landing; col9 climb; col0; strip shaft grav pads; DN freefall; never R at y38; R at y39+ → gem `(2,40)` (`_choose_l9`) → **WIN**.
 
-Evidence: `reports/exam_reinjection/grammar/arc3/bp35.json`.
+Evidence: `bp35_L7_soft1_shaft_col9_safe_drop.json`,
+`bp35_L8_ybridge_col8_chamber_gDN_gem.json`,
+`bp35_L9_col0_underfloor_y39_gem_walk.json` (LOCKED).
 Module: `llm_llvm_bench/arc/agi3_platformer_policy.py`.
 
-### FoT note — agi3-trajectory-gap CLOSED (2026-07-21)
+### FoT note — agi3 suite CLOSED (2026-07-21)
 
-Meta miss `arc3:agi3-trajectory-gap` sealed **CLOSED / C4_BOUND_OWNED**. Franklin
-center-click / dominant-component REINJECT candidates discarded. Locked C4 =
-`PlatformerPolicy` / `level_clear_motion_click_grammar` — bp35 **5/9** (L1–L5
-verified), WIN=0. Remaining: bp35 L6–L9, ar25/ls20
-`unreproduced_productive_delta`. No Kaggle submit.
+Meta miss `arc3:agi3-trajectory-gap` sealed **CLOSED / C4_BOUND_OWNED**. Public
+games: bp35 **9/9 WIN**, ar25 **8/8 WIN** (`Ar25Policy` / reflection cover),
+ls20 **7/7 WIN** (`Ls20Policy` / waypoint shape-color-rotation).
+
+**Independent re-verify** (`reports/arc_local_20260721T171426Z`): one harness pass
+`--games bp35 ar25 ls20 --max-actions 500` → `win_terminals=3`,
+`levels_by_game={bp35:9,ar25:8,ls20:7}`, `game_over_events=0`,
+`submission_blocked=true`, lock intact. Validated
+`reports/arc_local_20260721T171426Z/submission.parquet` (3 rows;
+`row_id,game_id,end_of_game,score`; scores 9/8/7). Captures:
+`…/bp35/20260721T171435Z/bp35.mp4`, `…/ar25/20260721T171636Z/ar25.mp4`,
+`…/ls20/20260721T171724Z/ls20.mp4`. No Kaggle submit.
+
+ARC-2 coordination: eval **172/172 COMPLETE** already on `main` (`21b2924`);
+agi3 re-verify does not block that land.
 
 ## 9. Format from top scores
 
@@ -173,3 +190,17 @@ pscamillo starter, jeroencottaar simplified (same four columns).
 Schema green is serialization integrity. Closing 0.12 → ~1.8 is policy mastery,
 not a new column list. Local check:
 `python3 scripts/validate_arc_agi3_submission.py …/submission.parquet`.
+
+### Steward one-command (when unlocked — do not run while lock present)
+
+`configs/NO_KAGGLE_SUBMIT.lock` stays on disk. Agents must not remove it.
+When the steward intentionally opens submit:
+
+```bash
+ALLOW_KAGGLE_SUBMIT=1 bin/kaggle-competitions-submit.sh \
+  -c arc-prize-2026-arc-agi-3 \
+  -f reports/arc_local_20260721T171426Z/submission.parquet \
+  -m "local suite WIN bp35 9/9 ar25 8/8 ls20 7/7"
+```
+
+Without `ALLOW_KAGGLE_SUBMIT=1`, `bin/kaggle-submit-guard.sh` exits 99.
