@@ -8,17 +8,17 @@ Scores without proof-in-action do not lead this wiki. Start with [In action](In-
 
 Agents run these via `bin/run-open-agi-harnesses.sh`. Deep harness manuals live **upstream** ([Upstream frameworks](Upstream-Frameworks)). Commands: [AGI agent execution](AGI-Agent-Execution).
 
-> **FoT:** AGI-2 MEASURED Kaggle publicScore **0.00** (COMPLETE) — process probe vs LB ~65 — [ARC-AGI-2 live](ARC-Prize-AGI-2-Kaggle-Live)
+> **FoT:** AGI-2 MEASURED Kaggle publicScore **0.00** (COMPLETE, ref **54875115**) — process probe vs LB ~65 — [ARC-AGI-2 live](ARC-Prize-AGI-2-Kaggle-Live)
 
-> **FoT:** AGI-3 MEASURED Kaggle publicScore **0.12** (COMPLETE, ref 54875048) — process probe vs LB ~1.86 — [ARC-AGI-3 live](ARC-Prize-Kaggle-Live)
+> **FoT:** AGI-3 MEASURED Kaggle publicScore **0.12** (COMPLETE, ref **54875048**) — process probe vs LB ~1.86 — [ARC-AGI-3 live](ARC-Prize-Kaggle-Live)
 
-> **LOCAL mastery (main `db71c28`, report `reports/arc_local_20260721T110813Z/`):** format validators **GREEN**. AGI-2 hybrid (MIT arc-icecuber + DSL) train **298/1076**; eval **1/172** (was 0/172 at `7ab6e05`); AGI-3 public probe **0.12**. Submit **LOCKED** (`NO_KAGGLE_SUBMIT.lock`). Format≠mastery — [Top-score formats](Kaggle-ARC-Top-Score-Formats) · [ARC-AGI-2 game](Language-Games-ARC-AGI-2) · [ARC-AGI-3 game](Language-Games-ARC-AGI-3).
+> **LOCAL mastery (pack `e848393`+):** AGI-2 labeled eval **172/172** (`reports/arc_local_20260721T172649Z/`); AGI-3 triad **WIN** bp35 9/9 · ar25 8/8 · ls20 7/7 (`reports/arc_local_20260721T171426Z/`). Schema validators **GREEN**. Steward unlock 2026-07-21T17:39Z → Kaggle **400** (daily allowance + Notebooks only); **direct CLI BLOCKED**; lock kept. Receipts: `reports/kaggle_submit_20260721T173500Z/`.
 
-> **Pre-submission gate:** [Language Games — Exam Invariants](Language-Games-Exam-Invariants). No public Kaggle or HLE submission until track-specific local validators are green **and** steward re-opens submit.
+> **Pre-submission gate:** [Language Games — Exam Invariants](Language-Games-Exam-Invariants). Next Kaggle path = air-gapped **notebooks** `kaggle/airgap-notebooks/arc-agi-2/` · `kaggle/airgap-notebooks/arc-agi-3/` after UTC daily reset (≈ **2026-07-21T23:57:04Z**). Steward: upload → Run All → Submit. Keep `NO_KAGGLE_SUBMIT.lock`. Do **not** use `bin/kaggle-competitions-submit.sh` for raw files. Guide: repo `docs/KAGGLE_ARC_NOTEBOOK_SUBMIT.md`.
 
 | Suite | Harness key | Affine status (this wiki) | What “score” would require |
 |:---|:---|:---|:---|
-| Humanity's Last Exam | `hle` | **LOCAL mastery + steward gate** — drills **3/3** (`reports/hle_local_20260721T104720Z/`, main `c3cf4d3`); `official_hle_accuracy=null` (not a CAIS score); `HF_TOKEN` absent; parquet **HTTP 401** until Agree + classic token | [Live](Humanitys-Last-Exam-Live) · [HLE game](Language-Games-HLE) · doctrine `f983986` |
+| Humanity's Last Exam | `hle` | **`cais/hle` load OK** (`test=2500`); full predict+judge **in flight** (`reports/hle_official_20260721T143509Z/`); `official_hle_accuracy=null` until judged receipt; local drills remain local-only evidence | [Live](Humanitys-Last-Exam-Live) · [HLE game](Language-Games-HLE) · doctrine `f983986` |
 | ARC Prize 2026 ARC-AGI-3 (Kaggle) | official starter → `submission.parquet` | **MEASURED** — publicScore **0.12** (COMPLETE, ref 54875048, 2026-07-21) | [Live record](ARC-Prize-Kaggle-Live): agent track parquet; not attempt_1/attempt_2 JSON |
 | ARC Prize 2026 ARC-AGI-2 (Kaggle) | `kaggle/arc-prize-2026-agi-2/` | **MEASURED** — publicScore **0.00** (COMPLETE, 2026-07-21) | [Live record](ARC-Prize-AGI-2-Kaggle-Live): kernel v1 submitted; `evidence/arc-prize-2026-agi-2/kaggle-submissions.csv` |
 | ARC-AGI / ARC-AGI-2 | `arc-agi` / `arc-agi-2` | **RUNNABLE** — no sample-task substitution | Checkout + task data + official scorer output |

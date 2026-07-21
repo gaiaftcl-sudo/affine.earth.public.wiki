@@ -90,14 +90,17 @@ python3 scripts/validate_arc_agi3_submission.py fixtures/kaggle_arc_format/submi
 Verified AGI-3 suite parquet (2026-07-21 re-verify; lock still present):
 `reports/arc_local_20260721T171426Z/submission.parquet` — scores 9/8/7.
 
-Steward one-command when unlocked (`configs/NO_KAGGLE_SUBMIT.lock` stays;
-env override only — do not delete the lock):
+Direct CLI submit is **BLOCKED** (Notebooks-only; steward unlock → HTTP 400).
+Do **not** use `bin/kaggle-competitions-submit.sh` for raw files.
 
-```bash
-ALLOW_KAGGLE_SUBMIT=1 bin/kaggle-competitions-submit.sh \
-  -c arc-prize-2026-arc-agi-3 \
-  -f reports/arc_local_20260721T171426Z/submission.parquet \
-  -m "local suite WIN bp35 9/9 ar25 8/8 ls20 7/7"
-```
+Air-gap submit notebooks (internet off; emit `/kaggle/working` artifacts):
+
+| Track | Notebook |
+| --- | --- |
+| AGI-2 | `kaggle/airgap-notebooks/arc-agi-2/affine-agi2-airgap-submit.ipynb` |
+| AGI-3 | `kaggle/airgap-notebooks/arc-agi-3/affine-agi3-airgap-submit.ipynb` |
+
+Quota retry ≈ **2026-07-21T23:57:04Z UTC**. Steward checklist in repo
+`docs/KAGGLE_ARC_NOTEBOOK_SUBMIT.md`. Lock stays.
 
 Auth for status pulls only: `export KAGGLE_API_TOKEN=…` — never Keychain.
