@@ -7,6 +7,7 @@
 - [**In action**](In-Action)
 - [**Results & Scores**](Results-And-Scores)
 - [**AGI agent execution**](AGI-Agent-Execution)
+- [**ARC Prize Kaggle live**](ARC-Prize-Kaggle-Live)
 - [**Create account (once)**](Create-Account-Signup)
 
 ### Reference

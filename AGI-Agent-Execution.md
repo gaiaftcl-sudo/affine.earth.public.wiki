@@ -51,6 +51,20 @@ Artifacts land under `reports/third_party/open_agi/<suite>/`. A green launcher e
 
 ---
 
+## ARC Prize 2026 / ARC-AGI-3 — Kaggle
+
+The package at `kaggle/arc-prize-2026/` is a Kaggle script notebook with internet disabled. It emits exactly `submission.json` with `attempt_1` and `attempt_2` for each official test input, then validates the contract.
+
+```bash
+cp configs/arc-prize-kaggle.env.example /secure/path/arc-prize-kaggle.env
+# Export KAGGLE_API_TOKEN from that untracked secure file.
+./bin/run-arc-prize-kaggle.sh --push-notebook
+```
+
+Current run state and raw evidence: [ARC Prize Kaggle live execution](ARC-Prize-Kaggle-Live). No score is published until Kaggle returns one.
+
+---
+
 ## Status cheat sheet
 
 | Key | State |

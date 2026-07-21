@@ -39,6 +39,7 @@ Onboard → **all 12 LIVE Games** → Franklin replies in `#messageList` (Socrat
 | 4. Scores | [Results & Scores](Results-And-Scores) | What we ran, with provenance — AGI-executable suites front and center |
 | 5. Agents | [AGI agent execution](AGI-Agent-Execution) | Short commands (`bin/run-open-agi-harnesses.sh`); deep docs link upstream |
 | 6. Reproduce | [Create account (once)](Create-Account-Signup) | **Only** page with the signup / login walkthrough video |
+| ARC Prize 2026 | [Kaggle live execution](ARC-Prize-Kaggle-Live) | Air-gapped notebook package and current Kaggle execution evidence |
 
 → **Start here to reproduce:** [Create account (once)](Create-Account-Signup)
 
