@@ -24,8 +24,8 @@ official inputs
 `configs/NO_KAGGLE_SUBMIT.lock` is required to remain present during audit and
 ordinary local work. It blocks competition and kernel submission paths unless
 the steward deliberately supplies `ALLOW_KAGGLE_SUBMIT=1`. A local audit is
-GREEN only when its own evidence and artifact checks pass; it never removes the
-lock or authorizes a submission.
+GREEN only when its own evidence and artifact checks pass; it never removes
+the lock or authorizes a submission.
 
 ## Required macOS permissions
 
@@ -33,11 +33,11 @@ The operator running an interactive capture must confirm these capabilities
 before booting the orchestrator:
 
 - **Accessibility:** the terminal or host process used by `osascript` may
-  control Cursor. Enable it in **System Settings → Privacy & Security →
-  Accessibility**.
+  control Cursor. Enable it in System Settings → Privacy & Security →
+  Accessibility.
 - **Screen Recording:** the terminal/host process and the selected capture
-  tool may record the Cursor window. Enable them in **System Settings →
-  Privacy & Security → Screen Recording & System Audio Recording**.
+  tool may record the Cursor window. Enable them in System Settings → Privacy
+  & Security → Screen Recording & System Audio Recording.
 - **Cursor session:** Cursor is open, the intended workspace is active, and
   the command palette/editor focus is observable to the operator.
 - **VideoToolbox:** `ffmpeg` is installed with VideoToolbox support; record
@@ -68,8 +68,8 @@ unattributed recording.
 
 ### Phase 2 — orchestrator boot
 
-`bin/affine_audit_logs` is the single coordinator. It starts a bounded local
-run and writes its own structured lifecycle record:
+`bin/run-arc-ui-audit-orchestrator.sh` is the single coordinator. It starts a
+bounded local run and writes its own structured lifecycle record:
 
 ```text
 preflight
@@ -107,9 +107,9 @@ TASK_BOUND
 
 1. **`TASK_BOUND`:** retain the task or episode identifier, official input
    revision, and the target artifact location.
-2. **`CAPTURE_STARTED`:** start `ffmpeg` with the chosen VideoToolbox encoder.
-   Record the complete command, encoder, display/window target, PID, and
-   capture path in the event log.
+2. **`CAPTURE_STARTED`:** start `ffmpeg` with the chosen VideoToolbox
+   encoder. Record the complete command, encoder, display/window target, PID,
+   and capture path in the event log.
 3. **`CURSOR_PROMPT_INJECTED`:** inject the task-bound prompt into the active
    Cursor UI through `osascript`. Record the exact prompt digest, launch/exit
    status, and monotonic timestamps. Injection success does not imply an
@@ -121,11 +121,11 @@ TASK_BOUND
 5. **`RESULT_JSON_EXTRACTED`:** extract structured JSON from the audited
    response, parse it, bind it back to the task identifier, and retain both
    raw and canonical JSON digests. Parsing is not validation.
-6. **`TASK_RECORDED`:** append the task event record to the run manifest.
-   It states `complete`, `failed`, or `incomplete`; it does not infer a
-   Kaggle result.
-7. **`SIGINT_STOPPED`:** terminate the capture process with `SIGINT`, wait
-   for a bounded graceful exit, and record its status. A recording without a
+6. **`TASK_RECORDED`:** append the task event record to the run manifest. It
+   states `complete`, `failed`, or `incomplete`; it does not infer a Kaggle
+   result.
+7. **`SIGINT_STOPPED`:** terminate the capture process with `SIGINT`, wait for
+   a bounded graceful exit, and record its status. A recording without a
    recorded clean stop is incomplete evidence.
 
 The next task cannot inherit extracted state, response JSON, cells, or
@@ -162,8 +162,8 @@ a leaderboard value, or hidden-task success.
 
 ## Evidence layout
 
-The dry-run implementation owns the exact paths. Its receipt should make these
-classes independently inspectable:
+The dry-run implementation owns the exact paths. Its receipt should make
+these classes independently inspectable:
 
 ```text
 reports/arc_ui_audit/<run-id>/
@@ -177,25 +177,28 @@ reports/arc_ui_audit/<run-id>/
   receipt.json
 ```
 
+Raw ffmpeg MP4s are also mirrored under `affine_audit_logs/task_<ID>.mp4`
+(gitignored except README/.gitkeep).
+
 No file in this layout is an official score receipt. Only Kaggle can issue
 that receipt after an intentionally authorized submission.
 
 ## Why the earlier public probes are different
 
-The recorded ARC-AGI-2 **0.00** and ARC-AGI-3 **0.12** values are earlier
-Kaggle process probes: they established that a particular artifact was
-accepted and scored. They are neither evidence that a new local audit passed
-nor evidence of puzzle mastery. In particular:
+The recorded ARC-AGI-2 0.00 and ARC-AGI-3 0.12 values are earlier Kaggle
+process probes: they established that a particular artifact was accepted and
+scored. They are neither evidence that a new local audit passed nor evidence
+of puzzle mastery. In particular:
 
-- **0.00** is schema-valid artifact delivery with no exact hidden-grid matches
-  in that probe.
-- **0.12** is a scored starter-process probe, not a claim that the agent's
-  current task policy is locally audited or leaderboard-competitive.
+- 0.00 is schema-valid artifact delivery with no exact hidden-grid matches in
+  that probe.
+- 0.12 is a scored starter-process probe, not a claim that the agent's current
+  task policy is locally audited or leaderboard-competitive.
 
 The UI audit adds task-bound capture, prompt injection provenance, nine-cell
-reduction provenance, extracted JSON validation, and a clean capture stop.
-It prevents format-only or partial-process evidence from being mistaken for
-local readiness; it does not rewrite the historical public receipts.
+reduction provenance, extracted JSON validation, and a clean capture stop. It
+prevents format-only or partial-process evidence from being mistaken for local
+readiness; it does not rewrite the historical public receipts.
 
 ## Related doctrine
 
@@ -204,3 +207,5 @@ local readiness; it does not rewrite the historical public receipts.
 - [Language Games — ARC-AGI-3](Language-Games-ARC-AGI-3)
 - [AGI agent execution](AGI-Agent-Execution)
 - [ARC Prize Kaggle Live](ARC-Prize-Kaggle-Live)
+
+Implementation: [`docs/ARC_UI_AUDIT_ORCHESTRATOR.md`](../docs/ARC_UI_AUDIT_ORCHESTRATOR.md).
