@@ -81,6 +81,13 @@ understanding drift.
 serialization validation, and a saved preflight receipt are green.** Local
 results remain local until Kaggle issues a score receipt.
 
+The required ARC local preflight is documented in
+[ARC UI Audit Orchestrator](ARC-UI-Audit-Orchestrator). It binds each official
+task to VideoToolbox capture, Cursor prompt-injection provenance, a nine-cell
+reduction, extracted result JSON, a clean `SIGINT` capture stop, and
+`submission.json` validation. `configs/NO_KAGGLE_SUBMIT.lock` stays present:
+audit GREEN comes before, and never itself authorizes, any Kaggle submit.
+
 ## 9. Format from top scores
 
 Typed artifact after the language-game state change (full detail:
