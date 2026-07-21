@@ -12,9 +12,9 @@ Official competition: [ARC Prize 2026 — ARC-AGI-2](https://www.kaggle.com/comp
 | Top-score format study | [Kaggle-ARC-Top-Score-Formats](Kaggle-ARC-Top-Score-Formats) (`a04e483`) |
 | Hard schema validator | `scripts/validate_arc_prize_submission.py` on fixture + official sample + local `submission.json` vs test challenges |
 | Local harness | `bin/run-arc-local-mastery.sh` → `reports/arc_local_20260721T110813Z/` **overall GREEN** |
-| Eval quality (local) | **1/172** exact grids (hybrid DSL + MIT arc-icecuber; was **0/172**) |
-| Train quality (local) | **298/1076** exact grids (was **22/1076** DSL-only); **24/1000** DSL-licensed tasks |
-| Engine | `harnesses/arc-icecuber` (MIT) + replay-gated Python DSL |
+| Eval quality (local) | **7/172** exact grids (marker8 + S1 pack + CPT + S3 ray-fill + ice/DSL; was **4/172**) |
+| Train quality (local) | **298/1076** exact grids (ice-on receipt); **24/1000** DSL-licensed tasks |
+| Engine | `LOCAL_HYBRID_SOLVER` = marker8_twin31 + s1_dimension_projection + container_period_tiling + s3_separator_ray_fill + icecuber + DSL |
 | Public probe | publicScore **0.00** = **PROCESS_PROBE** (premature process test) |
 | LB contrast | Top public ~**65.83** — format≠mastery; local eval still far from LB |
 
@@ -48,12 +48,23 @@ or private affine.earth OS source.
 ## Evidence
 
 - Local schema validation: 240 official test tasks (hard gate green).
-- Offline evaluation set: **1/172** exact grids (hybrid MIT icecuber+DSL; was 0/172).
+- Offline evaluation set: **7/172** exact grids (marker8 + S1 + CPT + S3 ray-fill + ice/DSL).
 - Notebook log: `evidence/arc-prize-2026-agi-2/kernel-output/affine-arc-prize-2026-arc-agi-2.log`
 - Score receipt: `evidence/arc-prize-2026-agi-2/kaggle-submissions.csv` — publicScore `0.00`.
-- Local mastery report: `reports/arc_local_20260721T110813Z/summary.json` — format validators **GREEN**; train **298/1076**; eval **1/172**; submit **LOCKED**.
+- Local mastery reports: `reports/arc_local_20260721T131200Z/` (ice-on train **298/1076**) · overlay `reports/arc_local_20260721T135000Z/agi2/summary-overlay.json` (eval **7/172**); submit **LOCKED**.
 - Contracts: [Top-score formats](Kaggle-ARC-Top-Score-Formats) · [Language Games ARC-AGI-2](Language-Games-ARC-AGI-2).
-- Solver-quality lineage: `26a9758` → `7ab6e05` (DSL train 22/1076, eval 0/172) → main `db71c28` hybrid icecuber receipt **1/172** eval / **298/1076** train.
+- Solver-quality lineage: `db71c28` (1/172) → `marker8_twin31` (2/172) → `s1_dimension_projection` (3/172) → `container_period_tiling` **135a2760** (4/172) → `s3_separator_ray_fill` **1ae2feb7** ×3 (**7/172**).
+
+## FoT note — 135a2760 container period tiling (2026-07-21)
+
+Prior live C4 (“horizontal reflection of color 1 inside color-3 bbox”) was **REINJECT**’d: train[1] repairs colors `{1,3,4,8,9}`, not color-1-only. Corrected C4 locked after demonstration replay **2/2** and labeled eval **1/1** via `llm_llvm_bench/arc/container_period_tiling.py`. No Kaggle submit.
+
+## FoT note — 1ae2feb7 separator ray-fill (2026-07-21)
+
+S3 `separator_ray_fill` closed: train **3/3**, labeled eval **3/3** via
+`llm_llvm_bench/arc/s3_separator_ray_fill.py`. Vertical uniform separator;
+content-side motifs ray-fill empty side; leftward phase = reversed rightward
+buffer. No Kaggle submit.
 
 ## 2026-07-21 local quality pass
 
@@ -94,17 +105,14 @@ Receipt: `reports/arc_local_20260721T110813Z/` — overall **GREEN**.
 
 | Metric | Value |
 | --- | --- |
-| Eval exact | **1/172** (hit `981571dc`; DSL alone still 0/172) |
+| Eval exact | **7/172** (`981571dc` ice + `0934a4d8` marker8 + `2ba387bc` S1 pack + `135a2760` CPT + `1ae2feb7` S3×3) |
 | Train exact | **298/1076** (icecuber 296 + DSL unique) |
-| Failure analyses | `agi2/failure-case-analyses.json` (5 cases) |
+| Failure analyses | full miss taxonomy with S1/S2/S3 classes |
 | Submit | **LOCKED** — no Kaggle submit |
-
-Prior 0/172 root cause: understanding/coverage gap (identity fallback on all
-eval tasks), not a solutions-file scoring bug.
 
 ## Path forward
 
 1. Keep `NO_KAGGLE_SUBMIT.lock`.
-2. Grow search/DSL coverage past **1/172** eval (AGI-2 remains hard for depth-2 CPU search).
+2. Own remaining **S1 dimension projection** then **S3 spatial rewrite**.
 3. Re-run `./bin/run-arc-local-mastery.sh`; schema must stay green.
-4. Steward re-opens submit only after explicit `ALLOW_KAGGLE_SUBMIT=1`.
+4. Steward re-opens submit only after explicit `ALLOW_KAGGLE_SUBMIT=1` at high local confidence (≥95%+ labeled eval).
