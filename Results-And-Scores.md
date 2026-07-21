@@ -12,7 +12,7 @@ Agents run these via `bin/run-open-agi-harnesses.sh`. Deep harness manuals live 
 
 > **FoT:** AGI-3 MEASURED Kaggle publicScore **0.12** (COMPLETE, ref 54875048) — process probe vs LB ~1.86 — [ARC-AGI-3 live](ARC-Prize-Kaggle-Live)
 
-> **LOCAL mastery (`0af6775`, report `reports/arc_local_20260721T105200Z/`):** format validators **GREEN** (top-score hard gates). AGI-2 eval **0/172** (mastery gap); AGI-3 public probe **0.12**. Submit **LOCKED** (`NO_KAGGLE_SUBMIT.lock`). Format≠mastery — [Top-score formats](Kaggle-ARC-Top-Score-Formats) · [ARC-AGI-2 game](Language-Games-ARC-AGI-2) · [ARC-AGI-3 game](Language-Games-ARC-AGI-3).
+> **LOCAL mastery (`26a9758`, report `reports/arc_local_20260721T105500Z/`):** format validators **GREEN** (top-score hard gates). AGI-2 train **19/1076** (was 12); eval **0/172** (mastery gap); AGI-3 public probe **0.12**. Submit **LOCKED** (`NO_KAGGLE_SUBMIT.lock`). Format≠mastery — [Top-score formats](Kaggle-ARC-Top-Score-Formats) · [ARC-AGI-2 game](Language-Games-ARC-AGI-2) · [ARC-AGI-3 game](Language-Games-ARC-AGI-3).
 
 > **Pre-submission gate:** [Language Games — Exam Invariants](Language-Games-Exam-Invariants). No public Kaggle or HLE submission until track-specific local validators are green **and** steward re-opens submit.
 
