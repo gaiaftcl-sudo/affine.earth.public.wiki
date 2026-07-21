@@ -39,6 +39,11 @@ Docs: [`docs/OPEN_AGI_FRAMEWORKS.md`](https://github.com/gaiaftcl-sudo/affine.ea
 ./bin/run-open-agi-harnesses.sh --harness lm-eval-hard  # GPQA + BBH + MMLU-Pro
 ./bin/run-open-agi-harnesses.sh --harness hle           # needs HF_TOKEN + gated cais/hle; [record](Humanitys-Last-Exam-Live)
 ./bin/run-open-agi-harnesses.sh --harness arc-agi-2     # refuses sample substitution
+./bin/run-arc-prize-kaggle.sh                           # Kaggle ARC-AGI-3; needs rules accept — [record](ARC-Prize-Kaggle-Live)
+# ARC Prize 2026 ARC-AGI-2 — public package, network-disabled notebook:
+python3 kaggle/arc-prize-2026-agi-2/arc_agi_2_kaggle.py \
+  --input-root data/arc-prize-2026-agi-2 \
+  --output kaggle/arc-prize-2026-agi-2/submission.json
 ./bin/run-open-agi-harnesses.sh --harness gaia          # Inspect AI
 ./bin/run-open-agi-harnesses.sh --harness inspect-gpqa
 ./bin/run-open-agi-harnesses.sh --harness livecodebench # needs LiveCodeBench checkout
@@ -51,27 +56,15 @@ Artifacts land under `reports/third_party/open_agi/<suite>/`. A green launcher e
 
 ---
 
-## ARC Prize 2026 / ARC-AGI-3 — Kaggle
-
-The package at `kaggle/arc-prize-2026/` is a Kaggle script notebook with internet disabled. It emits exactly `submission.json` with `attempt_1` and `attempt_2` for each official test input, then validates the contract.
-
-```bash
-cp configs/arc-prize-kaggle.env.example /secure/path/arc-prize-kaggle.env
-# Export KAGGLE_API_TOKEN from that untracked secure file.
-./bin/run-arc-prize-kaggle.sh --push-notebook
-```
-
-Current run state and raw evidence: [ARC Prize Kaggle live execution](ARC-Prize-Kaggle-Live). No score is published until Kaggle returns one.
-
----
-
 ## Status cheat sheet
 
 | Key | State |
 |:---|:---|
 | `lm-eval-hard`, `gpqa`, `bbh`, `mmlu-pro` | RUNNABLE_WRAPPER (`lm-eval==0.4.7`) |
-| `hle` | MEASURED_BLOCKER — [CAIS + loopback record](Humanitys-Last-Exam-Live); local HF authorization required |
+| `hle` | MEASURED_STEWARD_GATE — [CAIS + loopback record](Humanitys-Last-Exam-Live); accept `cais/hle` terms + classic `HF_TOKEN` required |
 | `arc-agi`, `arc-agi-2` | RUNNABLE_WRAPPER |
+| ARC Prize Kaggle (`run-arc-prize-kaggle.sh`) | MEASURED_BLOCKER — [rules gate](ARC-Prize-Kaggle-Live); `userHasEntered` must be true |
+| ARC Prize Kaggle ARC-AGI-2 | MEASURED_LIVE_RUN — [entered package and notebook](ARC-Prize-AGI-2-Kaggle-Live); score pending |
 | `gaia`, `inspect`, `inspect-gpqa` | RUNNABLE_WRAPPER (Inspect) |
 | `livecodebench` | RUNNABLE_WRAPPER (`lcb_runner`) |
 | `swe-bench` | RUNNABLE_WRAPPER (needs predictions JSONL) |
