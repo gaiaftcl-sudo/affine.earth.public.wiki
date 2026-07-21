@@ -93,6 +93,63 @@ The audit validates local evidence and the native `submission.parquet`
 contract. `configs/NO_KAGGLE_SUBMIT.lock` remains in place until an explicit
 steward-authorized submit; an audit GREEN result is not authorization.
 
+### Live FoT local protocol
+
+The local executable is `scripts/arc_agi3_language_game.py`. It plays the
+downloaded official environment, not a static grid surrogate:
+
+- bind one `game_id` to its observation and action language (0–7; RESET on GAME_OVER);
+- choose one declared action; ACTION6 carries deterministic `(x,y)` probe data;
+- call the environment transition and retain its returned observation;
+- persist three Franklin UUM-8D wrapper messages per turn (system / user / assistant)
+  with S1–S4 phase tags toward a 29-turn closure budget;
+- build grammar from observed transitions; C4 requires reproduced productive effects
+  (state-conditioned `after_sha` or perfect qualitative productivity);
+- accept WIN / GAME_OVER / score only as returned by the environment;
+- write per-turn PNGs and an MP4 (PNG sequence → `h264_videotoolbox`) under
+  `affine_audit_logs/arc_agi3/<game_id>/<stamp>/`;
+- emit `reports/arc_local_*/agi3/` for exam reinjection; cluster misses by grammar class.
+
+`NO_KAGGLE_SUBMIT.lock` remains a hard requirement. Schema-valid parquet ≠ submit.
+
+### Live FoT metrics (local, 2026-07-21)
+
+Source: `reports/arc_agi3_language_game_levels_3/summary.json`.
+
+| Metric | Value | Honest read |
+| --- | --- | --- |
+| Games played | 3 (`bp35`, `ar25`, `ls20`) × 120 turns | Official offline envs |
+| WIN terminals | **0** | Full WIN not yet sealed |
+| Levels cleared | **bp35 1/9**; ar25 0; ls20 0 | Documented level-clear progress |
+| GAME_OVER events | 2 | Spike-aware RESET continue |
+| Mean confidence | **0.888** | bp35 conf 1.0 |
+| High-confidence WIN | **0** | Submit still blocked |
+| `bp35` grammar | `C4_BOUND` / `level_clear_motion_click_grammar` | Motion replay verified |
+| `ar25` / `ls20` | `PARTIAL_GRAMMAR` / `unreproduced_productive_delta` | Still open |
+| Captures | MP4 + PNG under `affine_audit_logs/arc_agi3/` | UI trail kept |
+| Public probe | **0.12** (ref 54875048) | Process probe only |
+
+**Owned grammar (closes prior `unreproduced_productive_delta` on bp35):**
+
+1. Relative avatar motion — ACTION3/4 horizontal Δ; replay-verified after fresh env.
+2. ACTION6 on `qclfkhjnaac` — remove block / open shaft (official click targets; restore `GRAPH_BUILDER`).
+3. Land on gem `fjlzdjxhant` → world `win()` → `nkuphphdgrp` → `next_level()`.
+4. Spike / action-budget lose → GAME_OVER → RESET continue.
+
+Evidence:
+`reports/exam_reinjection/grammar/arc3/unreproduced_productive_delta/evidence.json`.
+Reinjection consumes `reports/arc_local_20260721T134200Z/agi3/`.
+
+### FoT note — agi3-trajectory-gap CLOSED (2026-07-21)
+
+Meta miss `arc3:agi3-trajectory-gap` sealed **CLOSED / C4_BOUND_OWNED**. Franklin
+center-click / dominant-component REINJECT candidates discarded (failed
+`environment_step`). Locked C4 = harness `PlatformerPolicy` /
+`level_clear_motion_click_grammar` (bp35 L1 motion replay verified, **1/9**,
+WIN=0). Remaining heal under game ids: bp35 L2+ spikes, ar25/ls20
+`unreproduced_productive_delta`. Loader skips re-queue of the meta gap while
+evidence status is `OWNED_ON_BP35`. No Kaggle submit.
+
 ## 9. Format from top scores
 
 Typed artifact after the language-game state change (full detail:
