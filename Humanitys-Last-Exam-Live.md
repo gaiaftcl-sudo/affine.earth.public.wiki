@@ -14,7 +14,9 @@ export OPENAI_API_KEY="uum8d-hle-verifier"
 ./bin/run-local-hle-mastery.sh
 ```
 
-UI captures (interaction evidence, not scores): `wiki/assets/exam-ui-hle-*.png`.
+UI captures (interaction evidence, not scores): `wiki/assets/exam-ui-hle-*.png`,
+`exam-ui-hle-context-to-answer.gif` / `.mp4`. Local drill receipt:
+`reports/hle_local_20260721T104720Z/` (`official_hle_accuracy: null`).
 
 ## Recorded 2026-07-21 (steward reset redo)
 

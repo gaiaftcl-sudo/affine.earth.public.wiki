@@ -93,6 +93,17 @@ with missing context or invalid answers are understanding drift.
 UI captures under `wiki/assets/exam-ui-hle-*.png` are interaction evidence for
 context-setting → answer-state change. They are not CAIS judge output.
 
+| Layer | Still | Answer / state |
+| --- | --- | --- |
+| Access gate | `assets/exam-ui-hle-access-gate.png` | Sovereign entry before Games |
+| Games catalog | `assets/exam-ui-hle-games-catalog.png` | 12 LIVE context agents |
+| Linguistic membrane | `assets/exam-ui-hle-linguistic_membrane.png` | `…-answer.png` exam MCQ turn |
+| Formal manifold | `assets/exam-ui-hle-formal_manifold.png` | `…-answer.png` exact-token contract |
+| Coding | `assets/exam-ui-hle-coding.png` | `…-answer.png` harness drill |
+| Motion | `assets/exam-ui-hle-context-to-answer.gif` / `.mp4` | context → answer frames |
+
+Capture: `python3 scripts/capture_hle_exam_ui.py --record-video`.
+
 ## 8. Public-submission gate
 
 **No public HLE submission or score statement until authorized data access,
@@ -117,11 +128,16 @@ export OPENAI_API_KEY="uum8d-hle-verifier"
 | Exact match | exact token only |
 | Multimodal stub | exact token; modality recorded as unsupported text adapter |
 
-Receipts land in `reports/hle_local_<UTC>/`:
+Receipts land in `reports/hle_local_<UTC>/` (example:
+`reports/hle_local_20260721T104720Z/`):
 
 - `receipt.json` — endpoint/model manifest, per-question identity/format gates,
   `local_fixture_match_ratio`, and `official_hle_accuracy: null`
 - `language-game-turns.jsonl` — OPEN → CONTEXT → ANSWER → GATE turns
+
+Measured local drill on loopback `qwen/qwen3.6-35b-a3b`: fixture matches 3/3,
+`official_hle_accuracy=null`, `official_claim_permitted=false`,
+`hf_token_status=absent`, `keychain_accessed=false`.
 
 Hard rules:
 
