@@ -182,3 +182,67 @@ Canonical submission fragment:
 
 Linked: [ARC UI Audit Orchestrator](ARC-UI-Audit-Orchestrator). Submit remains
 **LOCKED** (`configs/NO_KAGGLE_SUBMIT.lock`).
+
+
+## 13. FoT: S1 dimension projection — `2ba387bc` (hollow_solid_object_pack)
+
+**MEASURED local** (2026-07-21): evaluation lifts to **18/172** exact grids
+(overlay `reports/arc_local_20260721T140811Z/agi2/summary-overlay.json`;
+train ice-on baseline remains **298/1076**). Lineage: 14/172 → **+2**
+`269e22fb` fixed-canvas → **+2** `13e47133` wall-tree = **18/172**.
+
+| Owned grammar | Engine | Train replay | Eval |
+| --- | --- | --- | --- |
+| marker-8 twin-S | `marker8_twin31` | 4/4 on `0934a4d8` | exact |
+| hollow/solid object pack | `s1_dimension_projection` | 4/4 on `2ba387bc` | exact |
+| digit-separator snake | `s1_digit_separator_snake` | 3/3 on `136b0064` | exact |
+| seven-tab merge | `s1_seven_tab_merge` | 4/4 on `20270e3b` | exact ×2 |
+| panel odd-one-out | `s1_panel_odd_one_out` | 2/2 on `38007db0` | exact ×2 |
+| marker-frame motif | `s1_marker_frame_motif` | 3/3 on `20a9e565` | exact ×2 |
+| fixed-canvas template | `s1_fixed_canvas_template` | 5/5 on `269e22fb` | exact ×2 |
+| wall-tree nested frames | `s1_wall_tree_nested_frames` | 3/3 on `13e47133` | exact ×2 |
+| container period tiling | `container_period_tiling` | 2/2 on `135a2760` | exact |
+| separator ray-fill | `s3_separator_ray_fill` | 3/3 on `1ae2feb7` | exact ×3 |
+| ice+DSL residual | `arc-icecuber` hybrid | n/a | +1 prior (`981571dc`) |
+
+**S1 grammar (`hollow_solid_object_pack`):**
+
+- **S1:** output canvas size ≠ input (packed object grid).
+- **S2:** equal-size connected components partition into hollow frames vs solid fills.
+- **S3:** each partition sorted by source row; packed two columns wide.
+- **S4:** left = hollow, right = solid.
+- **C4:** exact packed grid; licensed only when every training pair replays.
+
+**S1 grammar (`digit_separator_snake` / `136b0064`):**
+
+- **S1:** drop sep+right → 7-wide canvas; marker `5` preserved.
+- **S2:** left panels = paired 3×3 digits; sequence = left-column then right-column.
+- **C4:** typed port attachment snake (1→right port; 2/3/6→left/sole; seat 1/6 on
+  port, 2/3 right-aligned on port). Train **3/3**.
+
+**S1 grammar (`wall_tree_nested_frames` / `13e47133`):**
+
+- **S1:** majority color = room fill background; full-height/width uniform non-bg
+  separator = wall tree that partitions rooms.
+- **S2:** each 4-connected non-wall component is a room (may be C-shaped).
+- **S3:** room depth = Chebyshev distance from the 8-neighbor boundary.
+- **S4:** non-bg seeds at depth `d` set `period[d]`; missing depth-0 seed injects bg;
+  contiguous period from 0 cycles for deeper rings.
+- **C4:** walls preserved; every room cell colored by `period[depth % len]`;
+  train-replay gated. Train **3/3**, labeled eval **2/2**.
+
+Franklin REINJECT root cause: typed candidates reused truncated `expected_preview`
+(8×12) / shape confusion vs 30×30 inputs — rejected by `demonstration_replay`.
+
+**S3 grammar (`separator_ray_fill` / `1ae2feb7`):**
+
+- **S2:** vertical uniform separator column.
+- **S3:** content-side motifs ray-fill the empty side (leftward = reversed buffer).
+- **C4:** single-color period; near singleton → solid; far singleton → reverse collapse;
+  both counts > 1 → B0 templates by near/far count comparison. Train **3/3**.
+
+Failure taxonomy retains all misses with classes `S3_spatial_rewrite` /
+`S1_dimension_projection` / `S2_palette_rewrite` (`scripts/arc_local_mastery.py`).
+Remaining S1/S3 tasks queued at
+`reports/exam_reinjection/arc_agi2_s1_miss_queue.jsonl` and
+`reports/exam_reinjection/arc_agi2_s3_miss_queue.jsonl`. Submit **LOCKED**.
