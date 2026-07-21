@@ -1,0 +1,134 @@
+# Language Games — Humanity's Last Exam
+
+Pre-submission specification for [Humanity's Last Exam](https://agi.safe.ai/),
+the [CAIS evaluator](https://github.com/centerforaisafety/hle), and gated
+[`cais/hle`](https://huggingface.co/datasets/cais/hle). This page does not
+claim Accuracy or Calibration.
+
+Canonical doctrine: [`docs/LANGUAGE_GAMES_HLE.md`](../docs/LANGUAGE_GAMES_HLE.md)
+· shared invariants: [Exam language-game invariants](Language-Games-Exam-Invariants)
+· live harness record: [Humanity’s Last Exam — live](Humanitys-Last-Exam-Live).
+
+## 1. Game, moves, and win condition
+
+HLE is an exact-answer game over official, multi-domain question records. The
+harness loads one question and its answer contract; the model consumes its
+complete context and supported modality payload, emits one normalized final
+answer, and the CAIS judge evaluates the complete prediction artifact. The win
+condition is the official judge's result, never a plausible explanation or
+partial sample run.
+
+## 2. Input/output state
+
+- Input: official question record, prompt/context, expected response type, and
+  supported multimodal references.
+- State: question ID, dataset revision, complete context, modality payload,
+  response format, model/prompt/decoding configuration.
+- Output: one normalized final answer per official ID in the CAIS prediction
+  artifact.
+- Evaluation: official CAIS judging over the designated run.
+
+Dataset authorization and successful parquet retrieval are prerequisites; they
+are not a score.
+
+## 3. Affine communication invariants
+
+The membrane preserves official question identity, the full question and
+instructions, modality fidelity, expected answer language, and run
+configuration. A final-answer field remains separate from reasoning. Only the
+CAIS judge may turn predictions into Accuracy or Calibration.
+
+## 4. Context-setting protocol
+
+1. Verify authorized official-dataset access and load the actual record.
+2. Bind ID, revision, all text and modality references, and the answer-format
+   contract.
+3. Determine the judge-accepted answer form before generation.
+4. Resolve using all supplied context; record any unsupported modality gap
+   rather than inventing an answer state.
+5. Emit exactly one normalized final answer and validate its ID and format.
+
+## 5. Formal state transition
+
+For `q = (id, c, m, f)` with textual context `c`, modality `m`, and answer
+contract `f`:
+
+```text
+context(q) = (id, c, m, f, dataset_revision, run_configuration)
+a = normalize_f(model(context(q)))
+prediction = (id, a, run_configuration)
+```
+
+The official transition is:
+
+```text
+full prediction artifact → CAIS judge → metrics and receipts
+```
+
+An HTTP success, explanation, or confidence estimate is not the answer state.
+
+## 6. Local drift checks
+
+| Check | Distinguishes |
+| --- | --- |
+| Authorization plus `PAR1` probe | Access prerequisite failure |
+| Dataset revision/schema manifest | Exam-spec change |
+| ID coverage/uniqueness validator | Prediction misbinding |
+| Prompt/modality receipt | Missing or truncated question context |
+| Answer-format validator | Judge-incompatible output |
+| Model/decoding manifest | Run configuration drift |
+| CAIS artifact and judge receipt | Only bridge to official metrics |
+
+Schema, format, or judge-interface changes are exam-spec drift. Stable inputs
+with missing context or invalid answers are understanding drift.
+
+## 7. Affine UI mapping
+
+- **Linguistic membrane:** preserves question language, modality references,
+  and output instructions.
+- **Formal:** binds identity, answer type, coverage, and judge constraints.
+- **Coding:** loads the dataset, invokes the configured endpoint, and produces
+  a validated CAIS artifact.
+
+UI captures under `wiki/assets/exam-ui-hle-*.png` are interaction evidence for
+context-setting → answer-state change. They are not CAIS judge output.
+
+## 8. Public-submission gate
+
+**No public HLE submission or score statement until authorized data access,
+schema validation, complete coverage, context capture, answer-format checks,
+artifact validation, and a successful official CAIS judge receipt are green.**
+
+## 9. Local ownership drills (pre-`cais/hle`)
+
+While classic `HF_TOKEN` is absent or parquet resolve returns 401, this workspace
+still owns the language-game surface via synthetic fixtures that mirror HLE move
+types. Local evidence is labeled local (shared invariant 5).
+
+```bash
+export OPENAI_BASE_URL="http://127.0.0.1:8080/v1"
+export OPENAI_API_KEY="uum8d-hle-verifier"
+./bin/run-local-hle-mastery.sh
+```
+
+| Fixture move | Answer contract |
+| --- | --- |
+| MCQ | option letter only |
+| Exact match | exact token only |
+| Multimodal stub | exact token; modality recorded as unsupported text adapter |
+
+Receipts land in `reports/hle_local_<UTC>/`:
+
+- `receipt.json` — endpoint/model manifest, per-question identity/format gates,
+  `local_fixture_match_ratio`, and `official_hle_accuracy: null`
+- `language-game-turns.jsonl` — OPEN → CONTEXT → ANSWER → GATE turns
+
+Hard rules:
+
+- No Keychain / `security` CLI.
+- `HF_TOKEN` is read from the process environment only when present; local drills
+  do not require it and do not use it.
+- Never present `local_fixture_match_ratio` as Accuracy, Calibration, or a
+  leaderboard claim.
+- Official CAIS predict+judge remains the only path that may fill
+  `official_hle_accuracy`.
