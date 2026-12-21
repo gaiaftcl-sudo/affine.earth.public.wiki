@@ -26,12 +26,14 @@
 | **Act IV (`1:55–2:30`)**<br>`81.144B .. 105.840B` Flicks | `forensicAuditIrony` (Mode `4`) | `S4[0]` = failing float line -> `S4[1]` = exact `Int64` `BigRat` counterproof | **`rackFocusInPlace`** (unbroken shot; plane shifts from avatar gaze to Zed diff!) | Zero-cut rack focus exposes the exact `Float64` cancellation vs. `BigRat` `0`-residual patch. Live negative check attempts closing early -> **blocked by `-32810`**; phantom ticket `#999` -> **blocked by `-32811`**; duplicate `#701` -> **blocked by `-32813`**. |
 | **Act V (`2:30–3:00`)**<br>`105.840B .. 127.008B` Flicks | `rapidSnapCoDesign` (Mode `3`) | `ΔK = 0x00` · `unpaidCount = 0` · **`debtQuadrance == 0`** | Beat-3 `6-Frame Snap` + `canCloseEpisodeCleanly == true` | `Affy Studio` compiles & verifies the zero-float fix (`FLOAT_OPCODES == 0`), `Affy PA` confirms `cell-07` green on iPhone, Causal Debt bar snaps **mint (`Q = 0`)**, and both Cobots co-sign the final `"LNGGAME6"` `AMB-128` receipt. |
 
-## 3. Reproducible Verification Commands (Run Alongside Screen Recording)
+## 3. Live Interactive Zero-MP4 `.m8wasm` AV Stream Verifier & Reproducible CLI Commands
+Open `https://affine.earth/in-action-stream/index.html` (locally `PublicStatic/in-action-stream/index.html`, `0` cookies, `0` server history retention) to run the exact **64-slot (`1,576 B` cursor -> `64 B` frame) Ephemeral ZDR Stream Transducer** directly inside your browser via `affine-world-studio.m8wasm` (`24/24` exports, `WASM_FLOAT_OPCODES == 0`), stepping CAD H7/g6 plant (`Q=144`) -> `rackFocusInPlace` -> `20/1` `24_000` cross-cut -> Beat-3 `176.4M` Flicks payoff (`Q=0`) -> `-32632` instant volatile RAM wipe, with stationary `isqrt` `1/f` variance verified at `streamTick = 10,000,000,000`.
+
 ```bash
-# 1. Verify 19/19 lazy cartridge (m8_narrative_score_murch_bps + m8_narrative_route_turn, WASM_FLOAT_OPCODES == 0)
+# 1. Verify 24/24 lazy cartridge (incl. m8_narrative_stream_init/plant/payoff/step/zeroize_ephemeral, WASM_FLOAT_OPCODES == 0)
 zsh scripts/build_world_studio_cartridge_m8wasm.zsh
 
-# 2. Verify 49/49 core courts at 100.00% llvm-cov (incl. 16-octave 1/f + -32809..-32813 traps)
+# 2. Verify 50/50 core courts at 100.00% llvm-cov (incl. 64B frame layout & 10^10 isqrt 1/f proof)
 ./scripts/audit_genesis1_36files_postmerge.zsh
 ```
 

@@ -6,7 +6,7 @@
   <text x="46" y="100" fill="#93c5fd" font-family="ui-monospace,monospace" font-size="11">168,987 B Frozen · 32 Exports</text>
   <rect x="32" y="128" width="260" height="54" rx="8" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="2"/>
   <text x="46" y="150" fill="#ede9fe" font-family="ui-monospace,monospace" font-size="12" font-weight="700">affine-world-studio.m8wasm</text>
-  <text x="46" y="170" fill="#c4b5fd" font-family="ui-monospace,monospace" font-size="11">Lazy RISC Cartridge · 19 Exports</text>
+  <text x="46" y="170" fill="#c4b5fd" font-family="ui-monospace,monospace" font-size="11">Lazy RISC Cartridge · 24 Exports</text>
   <rect x="32" y="194" width="260" height="50" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
   <text x="46" y="216" fill="#d1fae5" font-family="ui-monospace,monospace" font-size="12" font-weight="700">64B LLVM IOSurface C-ABI</text>
   <text x="46" y="234" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="11">Mac == iPhone == Linux Wayland</text>
