@@ -59,6 +59,7 @@
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix"><b>13. Unified affy / vqzip CLI &amp; Zed ACP v1</b></a> — Zero-float terminal Cobot, <code>4 MiB</code> <code>VQZ2</code> Git LFS filter, 10-SDK manager, native Zed/JetBrains <code>ACP v1</code> (<code>Gate -32837</code>) &amp; 7 vendor package targets.</li>
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Ontology-Architecture-ISO21838-BFO-CCO-And-ODK-Standard"><b>14. ISO/IEC 21838-2 (BFO), CCO &amp; ODK Ontologies</b></a> — Canonical <code>08-Ontologies/</code> folder standard, offline <code>catalog-v001.xml</code>, <code>SSSOM</code> crosswalks &amp; <code>Gate -32872</code> <code>owl:rational</code> zero-float OWL2 profile.</li>
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/FDA-21CFR-Part11-eTMF-And-eCTD-Clinical-Trial-Architecture"><b>15. FDA 21 CFR Part 11, S4 Team Sharing &amp; Regulator Room</b></a> — 11-Zone eTMF, eCTD v3.2.2/v4.0, 6-level bilateral <code>affine.share.json</code>, role-separated <code>affine.team.json</code> multi-signoff &amp; <code>expiresAtFlicks</code> regulator leases.</li>
+        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/CLI-And-Workspace-UI-Guided-Manual"><b>16. Declarative Drive-JSON Control Plane &amp; 5-Tab Workspace</b></a> — Strict <code>GUI == CLI == Drive JSON</code> isomorphism (<code>Gate -32906</code>), <code>/00-Control-Plane/</code> intent spool &amp; contextual CoW Wiki guides.</li>
       </ul>
     </td>
   </tr>
