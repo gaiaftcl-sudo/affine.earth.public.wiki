@@ -9,4 +9,8 @@ Unlike LLM Python-CAD script generators (`CadQuery` / `OpenCASCADE` float64 scri
 - **Zero-Egress ISO-10303-21 `STEP AP242`, ASCII `DXF` & `OpenUSD`:** Formatted directly from integer nanometers (`20_021_000 nm` -> `"20.021000"`) straight into `/dav/live/cad/` (`VQZ2` ITAR/defense-safe local airlock) + iPhone LiDAR `3D-JEPA` scan-to-STEP!
 - **Kaggle `BenchCAD 2.1 Core` (Channel `#20`):** Wired into `CORPORATE_MOE_V1` Seat 3 (`--run-benchcad-21`).
 
-See also: [[9. Global Evaluators (AA / Vals / AECI)|Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL]] · [[Home|Home]]
+## Connecticut Defense & Aerospace Zero-Egress Manufacturing Brief (ITAR / CMMC Ready)
+
+Defense primes and precision machine shops across Connecticut (submarine, rotorcraft, jet-propulsion, and medical-device suppliers) cannot upload proprietary STEP, DWG, or tolerance-stack assemblies to cloud LLM connectors operating under 30-day default retention. `M8SovereignZeroFloatCADCourt` runs 100% locally in `< 50 ms` inside `AffyStudioPro.app`, `AffyiOSApp`, and `earth.affine/language-invariant-mcp` with **zero external egress**, **zero IEEE-754 float opcodes**, **`VQZ2` signer-locus storage (`-32632` instant unmount)**, and deterministic **`AMB-128` manufacturing receipts** verifying watertight `Euler-Poincare == 0` geometry and worst-case `ISO-286` clearance fits before cutting metal.
+
+See also: [[9. Global Evaluators (AA / Vals / AECI)|Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL]] · [[11. Industry Repo Forks: Before & After|Industry-Fork-Benchmarks-Before-And-After]] · [[Home|Home]]

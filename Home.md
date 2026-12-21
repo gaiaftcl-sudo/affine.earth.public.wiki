@@ -55,6 +55,7 @@
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Zero-Float-4K-Video-12Stem-Loxi-And-3D-Studio"><b>4K Video, 12-Stem, Loxi-Edit &amp; 3D Studio</b></a> — <code>[0.1s]</code> Flicks 64-shot timeline, <code>Residual == 0</code> stem separation, <code>3D-JEPA</code> &amp; <code>/v1/decisions</code>.</li>
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Results-And-Scores"><b>Results &amp; Scores</b></a> · <a href="/gaiaftcl-sudo/affine.earth.public/wiki/How-We-Tested"><b>How We Tested</b></a> · <a href="/gaiaftcl-sudo/affine.earth.public/wiki/In-Action"><b>In Action</b></a> — Sealed Day-1 Lima <code>.m8proof.json</code> receipts.</li>
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone"><b>How-To: Mount Affine vQbit Drive</b></a> — Finder (<code>:8085/dav/</code>), Linux <code>davfs2</code>/GVFS &amp; native iOS <code>Files.app</code>.</li>
+        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Industry-Fork-Benchmarks-Before-And-After"><b>10 Industry Forks: Before &amp; After</b></a> — Permissive MIT/Apache-2.0/BSD-3 float-drift autopsies (<code>Boltz</code>, <code>pymatgen</code>, <code>three.js</code>, <code>build123d</code>, <code>Orekit</code>, <code>Strata</code>, <code>Lean</code>, <code>RustQuant</code>, <code>blnk/gonum</code>, <code>cmdstanr</code>).</li>
       </ul>
     </td>
   </tr>

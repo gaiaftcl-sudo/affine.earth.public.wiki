@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="10 Permissive Industry Repo Forks Before vs After Float Drift (Dark)">
+  <rect width="880" height="280" rx="14" fill="#070d19"/>
+  <rect x="14" y="14" width="852" height="252" rx="10" fill="#0d1729" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="34" y="42" fill="#fbbf24" font-family="ui-monospace,monospace" font-size="14" font-weight="700">10 PERMISSIVE INDUSTRY FORKS (MIT / APACHE-2.0 / BSD-3 · 0 COPYLEFT)</text>
+  <rect x="34" y="58" width="400" height="168" rx="8" fill="#1b1018" stroke="#ef4444" stroke-width="2"/>
+  <text x="48" y="80" fill="#fca5a5" font-family="ui-monospace,monospace" font-size="12" font-weight="700">BEFORE: UPSTREAM IEEE-754 FLOAT DRIFT</text>
+  <text x="48" y="102" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10">• Boltz / pymatgen: f32 SE(3) &amp; symprec shear</text>
+  <text x="48" y="120" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10">• three.js / build123d: 10^6m jitter + solid ducts</text>
+  <text x="48" y="138" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10">• Orekit / Strata / Lean: epoch &amp; penny leaks</text>
+  <text x="48" y="156" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10">• RustQuant / blnk+gonum: FMA &amp; 7-way fee leak</text>
+  <text x="48" y="174" fill="#fca5a5" font-family="ui-monospace,monospace" font-size="10">• cmdstanr (BSD-3) PK/PD: float mass leak</text>
+  <rect x="448" y="58" width="398" height="168" rx="8" fill="#06281f" stroke="#10b981" stroke-width="2"/>
+  <text x="462" y="80" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="12" font-weight="700">AFTER: AFFINE ZERO-FLOAT (RESIDUAL == 0)</text>
+  <text x="462" y="102" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="10">• Cayley SE(3,Q) &amp; Bravais Quadrance Res==0</text>
+  <text x="462" y="120" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="10">• Int64 nm 0-jitter + Euler-Poincare STEP AP242</text>
+  <text x="462" y="138" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="10">• 705.6 MHz Flicks + Split-Sweep 0-cent leak</text>
+  <text x="462" y="156" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="10">• x86==arm64==wasm32 AMB-128 exact parity</text>
+  <text x="462" y="174" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="10">• Exact picogram conservation (0 pg residual)</text>
+  <text x="34" y="250" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="10">CORE_WASM_SHA256: ca810c32314b... (168,987 B FROZEN) · 10/10 FORKS VERIFIED · GATE -32231 STAGED</text>
+</svg>

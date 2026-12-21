@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="14/14 Live SDK and SQL Validation Matrix (Dark)">
+  <rect width="880" height="260" rx="14" fill="#070d19"/>
+  <rect x="14" y="14" width="852" height="232" rx="10" fill="#0d1729" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="34" y="42" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="14" font-weight="700">14/14 LIVE SDK &amp; ACID SQL VALIDATION MATRIX (0 DESKTOP OFFICE · FP=0)</text>
+  <rect x="34" y="58" width="400" height="148" rx="8" fill="#0a2220" stroke="#10b981" stroke-width="2"/>
+  <text x="48" y="80" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="12" font-weight="700">10 POLYGLOT SDKS &amp; WEB EXCEL (10/10 PASS)</text>
+  <text x="48" y="102" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="10">1. Python (-32501) · 2. R (wasm2c) · 3. Web Excel</text>
+  <text x="48" y="122" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="10">4. JS/TS (32/32) · 5. MCP Server · 6. Rust no_std</text>
+  <text x="48" y="142" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="10">7. Go wazero · 8. Java Chicory · 9. C# AFF32501</text>
+  <text x="48" y="162" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="10">10. GH Action Drift-Gate · ALL LOCKED ca810c32...</text>
+  <rect x="448" y="58" width="398" height="148" rx="8" fill="#172554" stroke="#3b82f6" stroke-width="2"/>
+  <text x="462" y="80" fill="#bfdbfe" font-family="ui-monospace,monospace" font-size="12" font-weight="700">4 ACID SQL COURTS &amp; EXCEL SANDBOX (4/4 PASS)</text>
+  <text x="462" y="102" fill="#dbeafe" font-family="ui-monospace,monospace" font-size="10">11. PostgreSQL (Split-Sweep Res==0)</text>
+  <text x="462" y="122" fill="#dbeafe" font-family="ui-monospace,monospace" font-size="10">12. DuckDB (O(1) Streaming Parquet Res==0)</text>
+  <text x="462" y="142" fill="#dbeafe" font-family="ui-monospace,monospace" font-size="10">13. SQL Server SQLCLR SAFE (AFF32501)</text>
+  <text x="462" y="162" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="10">14. Oracle OJVM 23ai · /excel-sandbox 0 Cookies</text>
+  <text x="34" y="232" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="10">CORE_WASM_SHA256: ca810c32314b... (168,987 B FROZEN) · FLOAT_OPCODES == 0 · AMB-128 SEALED</text>
+</svg>
