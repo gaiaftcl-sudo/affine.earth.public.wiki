@@ -24,6 +24,9 @@
 * [[14. ISO/IEC 21838-2 BFO, CCO & ODK Ontologies|Ontology-Architecture-ISO21838-BFO-CCO-And-ODK-Standard]]
 * [[15. FDA 21 CFR Part 11, S4 Team Sharing & Regulator Room|FDA-21CFR-Part11-eTMF-And-eCTD-Clinical-Trial-Architecture]]
 * [[16. Declarative Drive-JSON Control Plane & 5-Tab Workspace|CLI-And-Workspace-UI-Guided-Manual]]
+* [[17. Constructive Math Proofs vs. Lean Slop|Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]
+* [[18. Validation Language Games & 25-Lang WebDAV|Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]]
+* [[19. Ecosystem Addendum (WebMCP, DAG, Sensors, Cold Kit)|Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]]
 
 ---
 
@@ -34,7 +37,3 @@
 * [[Results & Scores|Results-And-Scores]]
 * [[Fault Gate Troubleshooting|Fault-Gate-Troubleshooting]]
 * [[Canonical Golden Vectors|Canonical-Golden-Test-Vectors]]
-
-- [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]
-
-- [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]]

@@ -3,7 +3,25 @@
   <img alt="Affine.Earth 25-Language Validation Language Game and Sovereign WebDAV Hero" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/validation-language-game-25lang-webdav.svg" width="100%">
 </picture>
 
-> **Live Sovereign Surface (`74/74` Core Courts `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0`):** Explore [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]] and [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]] — 25-language zero-LLM Validation Language Games over hardened `RFC 4331`/`RFC 6578` Sovereign WebDAV (`/Volumes/Affine.Earth`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
+> **Live Sovereign Surface (`77/77` Core Courts `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0`):** Explore [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]], [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]], and [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]] — 25-language zero-LLM Validation Language Games over hardened `RFC 4331`/`RFC 6578` Sovereign WebDAV (`/Volumes/Affine.Earth`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
+
+### Live 25-Language Holographic WebDAV Projection (`Gate -32941` Observer-Independence)
+
+Flipping `affy lang set <bcp47>` projects the entire mounted `/Volumes/Affine.Earth` filesystem across **25 Study 51 natural languages** in real time while preserving the exact `AMB-128` `VQZ2` physics hash (`Mutation Delta == 0`) and keeping regulatory wire filenames (`index.xml`, `ts.xpt`, `define.xml`, `crystal.cif`, `b2mml-mbom.xml`, `part.step`) 100% immutable (`Gate -32942`):
+
+| Study 51 Locale | `09-FDA-Clinical-Trials` | `11-Materials-And-Public-Flourishing` | `12-Sovereign-Math-Proofs` | Physics `AMB-128` Delta |
+|---|---|---|---|---|
+| **`en` (English)** | `09-FDA-Clinical-Trials` | `11-Materials-And-Public-Flourishing` | `12-Sovereign-Math-Proofs` | `0` (Canonical) |
+| **`de` (Deutsch)** | `09-FDA-Klinische-Studien` | `11-Werkstoffe-Und-Gemeinwohl` | `12-Souveräne-Mathematik-Beweise` | `0` (Invariant) |
+| **`ja` (日本語)** | `09-FDA-臨床試験` | `11-材料科学と公共繁栄` | `12-主権数学証明` | `0` (Invariant) |
+| **`grc` (Ἀρχαία Ἑλληνική)** | `09-FDA-Κλινικαί-Δοκιμαί` | `11-Ὕλη-καὶ-Κοινὴ-Εὐδαιμονία` | `12-Ἀποδείξεις-Μαθηματικαί` | `0` (Invariant) |
+
+### Playable 4-Move `vQbit` Validation Language Game (`Gate -32935..-32939`)
+
+Every discovery across **`09-FDA-Clinical-Trials/`** (`419,291` candidates), **`11-Materials-And-Public-Flourishing/`** (`172` unique materials), and **`12-Sovereign-Math-Proofs/`** (`936` constructive proofs) embeds a live `00-Validation-Language-Game/` folder where three adversarial personas probe the exact integer physics laws (baseline `Residual == 0`, non-vacuity proven):
+- **Scientist Probe (`+1`):** Perturbs exact `Int128` dosing/stoichiometry/witness invariants -> refuted immediately (`-32863` / `-32916` / `-32924`).
+- **Manufacturer Probe (`-1`):** Perturbs `ANSI/ISA-95` B2MML mBOM mass balance (`COMP_A_ug + COMP_B_ug == TOTAL_MASS_ug`) -> refuted immediately (`-32916`).
+- **Regulator Probe (`+1000`):** Audits FDA Feb 3, 2026 7-element CSA assurance record & `21 CFR Part 11` seals -> zero-login offline verification via `affy game play <discovery-id>`.
 
 <div align="center">
   <picture>
@@ -117,3 +135,5 @@ flowchart LR
 ```
 
 - **Pillar 17 — Sovereign Constructive Math Proofs vs. Lean Slop:** [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]
+- **Pillar 18 — Wittgensteinian Validation Language Games & 25-Language WebDAV:** [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]]
+- **Pillar 19 — Sovereign Ecosystem Addendum (WebMCP, DAG Royalties, Edge Sensors & Cold Recovery):** [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]]
