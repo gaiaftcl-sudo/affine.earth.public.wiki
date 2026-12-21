@@ -21,6 +21,7 @@
 * [[11. Industry Repo Forks: Before & After|Industry-Fork-Benchmarks-Before-And-After]]
 * [[12. Universal Embodied Cobots (Cars/Drones/Arms/Humanoids)|Universal-Embodied-Cobots-Vehicles-Drones-Robotics-And-Humanoids]]
 * [[13. Unified affy / vqzip CLI & Zed ACP v1|Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix]]
+* [[14. ISO/IEC 21838-2 BFO, CCO & ODK Ontologies|Ontology-Architecture-ISO21838-BFO-CCO-And-ODK-Standard]]
 
 ---
 
