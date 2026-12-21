@@ -108,3 +108,5 @@ flowchart LR
     class SDK,SQL sdkBox
     class APP,DAV,EVAL surfBox
 ```
+
+- **Pillar 17 — Sovereign Constructive Math Proofs vs. Lean Slop:** [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]

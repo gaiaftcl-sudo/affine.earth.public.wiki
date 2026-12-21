@@ -34,3 +34,5 @@
 * [[Results & Scores|Results-And-Scores]]
 * [[Fault Gate Troubleshooting|Fault-Gate-Troubleshooting]]
 * [[Canonical Golden Vectors|Canonical-Golden-Test-Vectors]]
+
+- [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]
