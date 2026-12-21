@@ -3,7 +3,7 @@
   <img alt="Affine.Earth 25-Language Validation Language Game and Sovereign WebDAV Hero" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/validation-language-game-25lang-webdav.svg" width="100%">
 </picture>
 
-> **Live Sovereign Surface (`81/81` Core Courts `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0` · `Gate -32656/-32750` Verified Real PNGs):** Explore [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]], [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]], [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]], and our **8-Page Visual Walkthrough** ([[WebDAV-Visual-Guide-Overview]]) — 25-language zero-LLM Validation Language Games over hardened `RFC 4331`/`RFC 6578` Sovereign WebDAV (`/Volumes/Affine.Earth`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
+> **Live Sovereign Surface (`85/85` Core Courts `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0` · `Gate -32656/-32750` Verified Real PNGs):** Explore [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]], [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]], [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]], and our **8-Page Visual Walkthrough** ([[WebDAV-Visual-Guide-Overview]]) — 25-language zero-LLM Validation Language Games over hardened `RFC 4331`/`RFC 6578` Sovereign WebDAV (`/Volumes/Affine.Earth`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
 
 ### Live 25-Language Holographic WebDAV Projection (`Gate -32941` Observer-Independence)
 
@@ -155,4 +155,11 @@ Every `Affine.Earth` mount enforces deterministic 3-Ring `$S^4$` scope partition
 
 ### Delegated Cobot Admin Actuation (`M8DelegatedCobotAdminActuationCourt`, Court #81, `-32958..-32963`)
 - `@mac.affy_cobot` + `CORPORATE_MOE_V1` actuate already-enrolled vendor portals directly via `affy corp actuate-portal` under `chairman-delegation.corp.json` (hard-banning manual chore punting `-32960`, hard-locking `>= 90%` equity & zero bank wires `-32961`, zero secret/cookie logging `-32958`, and `< 5 ms` `BG-02` human preemption `-32962`).
-- Core `affine-hologram-client.m8wasm` remains **100% bit-frozen at `168,987 B`** (`ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`); `affine-vqbit-webdavd` and `affy` are verified `OBJ_FLOAT_OPCODES == 0` and `NON_ARITH_BITCOPY == 0` across **81/81** `100.00%` `llvm-cov` core courts.
+- Core `affine-hologram-client.m8wasm` remains **100% bit-frozen at `168,987 B`** (`ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`); `affine-vqbit-webdavd` and `affy` are verified `OBJ_FLOAT_OPCODES == 0` and `NON_ARITH_BITCOPY == 0` across **85/85** `100.00%` `llvm-cov` core courts.
+
+## ⚕️ GAMP 5 Zero-Float Clinical Trial Wasm Suite & Validated Binder (`Gate -32973 PASS`)
+- [[Affine-Clinical-Trial-Wasm-Suite-EDC-RTSM-RBQM-And-eCTDv4]] — 8-Tab Wasm Studio (EDC/FHIR, Rational BOIN, 25-Lang eConsent, E2B(R3), RBQM, Pure-Integer XPT & eCTD v4.0)
+- [[GAMP5-Validation-Master-Plan-And-Lifecycle]] — ISPE GAMP 5 (2nd Ed.) VMP & Dual-Tier Public-Flourishing FDA 419,291 Charter
+- [[GAMP5-Clinical-URS-FS-DS-Specifications]] — Backward `MUST/SHALL` URS / FS / DS & Integer FMEA Specifications
+- [[GAMP5-Requirements-Traceability-Matrix]] — Bidirectional RTM Locked to Live Binary & PNG SHA-256 Digests
+- [[GAMP5-IQ-OQ-PQ-And-CSA-Validation-Summary-Report]] — Live `85/85` `100.00%` `llvm-cov` IQ/OQ/PQ & FDA Feb 2026 CSA VSR (`amb128:c4dabfee42e4c32924c84b69c377eb1a`)

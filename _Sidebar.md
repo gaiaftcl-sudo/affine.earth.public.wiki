@@ -49,3 +49,10 @@
 * [[Android & ChromeOS|WebDAV-Guide-Android-And-ChromeOS]]
 * [[Validation Games: FDA, Materials & Math|WebDAV-Guide-Validation-Games-FDA-Materials-Math]]
 * [[Team Sharing, Sign-Off & Regulators|WebDAV-Guide-Team-Sharing-MultiSignoff-And-Regulators]]
+
+**Clinical Wasm & GAMP 5 Binder**
+- [[Affine-Clinical-Trial-Wasm-Suite-EDC-RTSM-RBQM-And-eCTDv4]]
+- [[GAMP5-Validation-Master-Plan-And-Lifecycle]]
+- [[GAMP5-Clinical-URS-FS-DS-Specifications]]
+- [[GAMP5-Requirements-Traceability-Matrix]]
+- [[GAMP5-IQ-OQ-PQ-And-CSA-Validation-Summary-Report]]
