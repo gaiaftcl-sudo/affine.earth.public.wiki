@@ -19,3 +19,13 @@
 - **Native iOS `Files.app` Location (`AffyVQZipFileProvider`):** `16 KiB` APFS page-aligned single-chunk hydration strictly `<= 4.5 MiB` working RAM (`Gate -32792`) + instant `-32632` revocation.
 
 See also: [[Mount Affine vQbit Drive|HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone]] · [[13. Unified affy / vqzip CLI & Zed ACP v1|Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix]] · [[Home|Home]]
+
+## Visual Platform & Workflow Guides (Gate `-32656` / `-32750` Verified Real PNGs)
+- [[WebDAV-Visual-Guide-Overview]]
+- [[WebDAV-Guide-macOS-Finder-And-Studio]]
+- [[WebDAV-Guide-iOS-Files-And-AffyPA]]
+- [[WebDAV-Guide-Linux-Debian-FUSE-And-CLI]]
+- [[WebDAV-Guide-Windows-11-Explorer-And-WinFsp]]
+- [[WebDAV-Guide-Android-And-ChromeOS]]
+- [[WebDAV-Guide-Validation-Games-FDA-Materials-Math]]
+- [[WebDAV-Guide-Team-Sharing-MultiSignoff-And-Regulators]]
