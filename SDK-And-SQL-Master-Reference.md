@@ -2,7 +2,7 @@
 
 <p align="center"><img alt="Dual Cartridge 10-SDK 4-SQL Fan-Out" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/dual-cartridge-10sdk-4sql-fanout.svg" width="860"></p>
 
-All 10 polyglot SDKs and 4 ACID SQL database extensions run the exact same bit-frozen `168,987 B` **`affine-hologram-client.m8wasm`** kernel (`SHA-256 ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`, `WASM_FLOAT_OPCODES == 0`), governed by **`LicenseRef-Affine-Earth-Sovereign-1.0`** (zero user tracking, entropy-tiered commercial licensing via `STUDIO_MOE_V1`) and validated inside Lima `debian13-trixie` (`[0/10]..[17/17]`):
+All 10 polyglot SDKs and 4 ACID SQL database extensions run the exact same bit-frozen `168,987 B` **`affine-hologram-client.m8wasm`** kernel (`SHA-256 ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`, `WASM_FLOAT_OPCODES == 0`), governed by **`LicenseRef-Affine-Earth-Sovereign-1.0`** and validated inside Lima `debian13-trixie` (`[0/10]..[17/17]`):
 
 | # | Ecosystem | Public Repository (`gaiaftcl-sudo`) | Zero-Float Guarantee |
 |---:|---|---|---|

@@ -2,21 +2,8 @@
 
 <p align="center"><img alt="3-Root vQbit WebDAV Architecture" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/vqbit-3root-webdav-and-ios-files-architecture.svg" width="860"></p>
 
-## 1. macOS Finder (One-Click or Terminal)
-- Click **`💾`** inside `AffyStudioPro.app` Observatory Stage, or press **`Cmd+K`** in Finder and connect to:
-  `http://127.0.0.1:8085/dav/`
-- Or run via CLI: `./scripts/git-affine-webdav.zsh mount`
+- **macOS Finder:** Click `💾` in `AffyStudioPro.app`, press `Cmd+K` -> `http://127.0.0.1:8085/dav/`, or run `./scripts/git-affine-webdav.zsh mount`.
+- **Linux Debian 13:** Run `./scripts/git-affine-webdav.zsh mount` (`davfs2` / GVFS) or probe via `curl -X PROPFIND -H "Depth: 1" http://127.0.0.1:8085/dav/fleet/`.
+- **iPhone (`Affy PA` / `Files.app`):** Open `Files.app -> Locations -> Affine vQbit Drive` (`<= 4.5 MiB` Jetsam-safe RAM) or open the `vQbit Drive` stage in `AffyiOSApp` for live browsing and 1-tap `-32632` revocation.
 
-## 2. Linux Debian 13 (`davfs2` / GNOME GVFS)
-```bash
-./scripts/git-affine-webdav.zsh mount
-# Or directly inspect via curl:
-curl -i -X OPTIONS http://127.0.0.1:8085/dav/
-curl -s -X PROPFIND -H "Depth: 1" http://127.0.0.1:8085/dav/fleet/
-```
-
-## 3. Native iPhone `Files.app` & In-App Explorer (`AffyiOSApp`)
-- Open Apple's built-in **`Files.app` -> Locations -> Affine vQbit Drive** (`AffyVQZipFileProvider`, `16 KiB` page-aligned, `<= 4.5 MiB` Jetsam-safe RAM, zero plaintext persisted to flash).
-- Or open the **`vQbit Drive`** stage inside `AffyiOSApp` to inspect `/dav/live`, `/dav/snapshots`, and `/dav/fleet/cell-01..11`, or trigger the instant **`-32632` Signer-Locus Kill-Switch** across all devices.
-
-See also: [[4. vQbit WebDAV & iPhone Drive|Sovereign-vQbit-WebDAV-And-Live-Recovery]] · [[Home|Home]]
+See also: [[4. vQbit 3-Root WebDAV & iOS Drive|Sovereign-vQbit-WebDAV-And-Live-Recovery]] · [[Home|Home]]

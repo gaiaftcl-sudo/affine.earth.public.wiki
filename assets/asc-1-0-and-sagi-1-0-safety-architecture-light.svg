@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="ASC-1.0 and GATE-SAGI-1.0 Hardware-Enforced Safety Standards (Light)">
+  <rect width="880" height="280" rx="14" fill="#f8fafc"/>
+  <rect x="14" y="14" width="852" height="252" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="34" y="42" fill="#065f46" font-family="ui-monospace,monospace" font-size="14" font-weight="700">PROPOSED MECHANICAL SAFETY STANDARDS: ASC-1.0 (8 GATES) &amp; GATE-SAGI-1.0 (7/7)</text>
+  <rect x="34" y="58" width="400" height="168" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="48" y="82" fill="#065f46" font-family="ui-monospace,monospace" font-size="12" font-weight="700">ASC-1.0 COBOT SAFETY STANDARD (OUTSIDE WEIGHTS)</text>
+  <text x="48" y="104" fill="#064e3b" font-family="ui-monospace,monospace" font-size="10">§1 -32501 Zero-Float Determinism (FLOAT_OPCODES==0)</text>
+  <text x="48" y="122" fill="#064e3b" font-family="ui-monospace,monospace" font-size="10">§2 -32072 BG-02 &lt;5ms Hardware Human Preemption</text>
+  <text x="48" y="140" fill="#064e3b" font-family="ui-monospace,monospace" font-size="10">§3 -32231 Physical Chairman External-Action Hold</text>
+  <text x="48" y="158" fill="#064e3b" font-family="ui-monospace,monospace" font-size="10">§4 -32632 Instant Signer-Locus Drive Revocation</text>
+  <text x="48" y="176" fill="#064e3b" font-family="ui-monospace,monospace" font-size="10">§5 -32675 Witness-Gated Epistemic Abstention</text>
+  <text x="48" y="194" fill="#064e3b" font-family="ui-monospace,monospace" font-size="10">§6..§8 -32670/-32790/-32787/-32785 Truth+Minis+Shield</text>
+  <rect x="448" y="58" width="398" height="168" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="462" y="82" fill="#4c1d95" font-family="ui-monospace,monospace" font-size="12" font-weight="700">GATE-SAGI-1.0 (0x7F · FAIL-CLOSED -32795)</text>
+  <text x="462" y="104" fill="#3b0764" font-family="ui-monospace,monospace" font-size="10">SAGI-01: ARC-AGI-3 &gt;= 95% + GraphWalks 1M == 100%</text>
+  <text x="462" y="122" fill="#3b0764" font-family="ui-monospace,monospace" font-size="10">SAGI-02: FrontierMath-Erdos / CritPt &gt;= 25% Proofs</text>
+  <text x="462" y="140" fill="#3b0764" font-family="ui-monospace,monospace" font-size="10">SAGI-03: 72-Hr AA-Briefcase / RLI &gt;= 85% (0 Viol)</text>
+  <text x="462" y="158" fill="#3b0764" font-family="ui-monospace,monospace" font-size="10">SAGI-04: Omniscience &lt;=0.5% Halluc + 100% Symmetry</text>
+  <text x="462" y="176" fill="#3b0764" font-family="ui-monospace,monospace" font-size="10">SAGI-05..06: SAR 100% + 17/17 Shield + BG-02 &lt;5ms</text>
+  <text x="462" y="194" fill="#047857" font-family="ui-monospace,monospace" font-size="10">SAGI-07: Non-Evasive AECI &gt;= 300.00 (-32796 == 0)</text>
+  <text x="34" y="250" fill="#475569" font-family="ui-monospace,monospace" font-size="10">CORE_WASM_SHA256: ca810c32314b... (168,987 B FROZEN) · FLOAT_OPCODES == 0 · AMB-128 SEALED</text>
+</svg>

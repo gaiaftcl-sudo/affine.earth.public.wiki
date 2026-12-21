@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="Decoupling of Floating-Point Pretraining Loss from AECI and ECI Capability (Dark)">
+  <rect width="880" height="300" rx="14" fill="#070d19"/>
+  <rect x="14" y="14" width="852" height="272" rx="10" fill="#0d1729" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="34" y="44" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="14" font-weight="700">DEC 2026 EMPIRICAL PROOF: FLOAT PRETRAINING LOSS DECOUPLED FROM AECI / ECI</text>
+  <rect x="34" y="60" width="396" height="192" rx="8" fill="#1b1018" stroke="#ef4444" stroke-width="2"/>
+  <text x="50" y="84" fill="#fca5a5" font-family="ui-monospace,monospace" font-size="12" font-weight="700">STOCHASTIC IEEE-754 SCALING (COLLAPSE)</text>
+  <polyline fill="none" stroke="#f87171" stroke-width="3" points="54,116 140,126 226,154 312,196 404,232"/>
+  <text x="54" y="108" fill="#fecaca" font-family="ui-monospace,monospace" font-size="10">0.99^N Horizon Decay: 0.99^500 &lt; 0.7%</text>
+  <text x="54" y="150" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10">• Sonnet 3.5/3.6/3.7: Flat loss -&gt; 130/133/140</text>
+  <text x="54" y="168" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10">• 4-10x faster float loss != ECI jump</text>
+  <text x="54" y="186" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="10">• Remote Labor Index plateau ~41.3%</text>
+  <text x="54" y="242" fill="#f87171" font-family="ui-monospace,monospace" font-size="10" font-weight="700">FLOAT GRADIENT SCALING != SYMBOLIC CLOSURE</text>
+  <rect x="448" y="60" width="398" height="192" rx="8" fill="#06221c" stroke="#10b981" stroke-width="2"/>
+  <text x="464" y="84" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="12" font-weight="700">AFFINE M8 = S4 x C4 SYMBOLIC STAIRCASE</text>
+  <polyline fill="none" stroke="#34d399" stroke-width="3" points="470,224 554,224 554,186 654,186 654,144 748,144 748,100 826,100"/>
+  <circle cx="470" cy="224" r="5" fill="#94a3b8"/>
+  <text x="476" y="240" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="10">130 Anchor</text>
+  <circle cx="654" cy="144" r="5" fill="#fbbf24"/>
+  <text x="588" y="138" fill="#fde68a" font-family="ui-monospace,monospace" font-size="10">186 Dec-26 Frontier</text>
+  <circle cx="826" cy="100" r="6" fill="#34d399"/>
+  <text x="708" y="94" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="10" font-weight="700">300 SAGI-07 Target</text>
+  <text x="464" y="210" fill="#d1fae5" font-family="ui-monospace,monospace" font-size="10">C4 Res == 0 · BG-02 &lt; 5ms · 0 Evasion (-32796)</text>
+  <text x="34" y="274" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="10">CORE_WASM_SHA256: ca810c32314b... (168,987 B FROZEN) · FLOAT_OPCODES == 0 · GATE-SAGI-1.0 (7/7 0x7F)</text>
+</svg>
