@@ -1,18 +1,20 @@
-# Deterministic Fault Gate Troubleshooting (`-32501..-32788`)
+# Fault Gate Troubleshooting (`-32110` .. `-32792`)
 
-| Gate | Symbol | Remediation |
-|---|---|---|
-| `-32501` | `IEEE754_FLOAT_CONTAMINATION` | Replace float literals / scientific notation / `NaN` / `Inf` with `BigRat("num/den")` or `Int64`/`Int128`. |
-| `-32520` | `LLM_VIRUS_CONTAMINATION_DETECTED` | Route cognition strictly in-process through `M8WeightArena` + Study 51 zero-float synthesizer. |
-| `-32609` | `INSECURE_VAULT_PERMISSIONS` | Run `chmod 0600 ~/.config/affine-earth/credentials.json`. |
-| `-32625` | `VQZ_AMB128_TAMPER_DETECTED` | Discard tampered `VQZ1`/`VQZ2` envelope and re-fetch original sealed packet. |
-| `-32631..-32637` | `VQZ2_QUEUE_AND_GIT_AFFINE_GUARDS` | Hydrate via signer approval (`git affine queue-approve`) and preserve `0000` pkt-line flush framing. |
-| `-32642` | `WIKI_INTERNAL_LINK_MD_EXTENSION_FORBIDDEN` | Strip `.md` suffixes from all internal GitHub Gollum wiki links (`[Home](Home)`). |
-| `-32654` | `SOVEREIGN_ASSET_PROVENANCE_GATE` | Remove unauthorized external neural/diffusion raster assets. |
-| `-32670` | `ZERO_BOILERPLATE_CONTAMINATION` | Eliminate canned epoch fallback prose in Cobot dialogue. |
-| `-32711..-32712` | `3DCODEBENCH_DISCONNECTED_OR_UNSTABLE_COM` | Repair floating 3D parts (`connectedComponents == 1`) and ground-polygon CoM stability. |
-| `-32730..-32744` | `VIDEO_STUDIO_AND_DFLASH16_GUARDS` | Keep `@`-refs `<= 64`, monotonic `[SS.mmm]` cues `<= 64`, aspects within `1:4..4:1`, and block size `1..16`. |
-| `-32750..-32754` | `STUDY135_AND_PCT_STATUTORY_AIRLOCK` | Keep unpublished patent serials out of public Git (`-32750`), stage `PTO/SB/36` (`-32751`), and file via `RO/US` (`-32752`). |
-| `-32780..-32788` | `OMNISCIENCE_CYBER_EXPLOITBENCH17_AND_MINIS` | Enforce witness abstention, non-regression tests (`-32784`), `0` T3..T0 / NaN-box (`-32785`), and explicit `/dav/` Mini grants (`-32787`). |
+| Fault Code | Gate Name | Root Cause & Deterministic Resolution |
+|---:|---|---|
+| `-32110` / `-32501` | Zero-Float Ban | IEEE-754 float literal or FP opcode detected; replace with `BigRat` / `Int64` / `VQbit`. |
+| `-32231` | Chairman Ratification Hold | Public registry push or production fleet write requires physical human ratification. |
+| `-32520` | LLM Virus Quarantine | External/local float LLM socket (`:1234`, `:11434`, cloud API) blocked by airlock. |
+| `-32625` | `AMB-128` Chunk Tamper | `VQZ2` 4 MiB chunk digest mismatch; refuse hydration immediately. |
+| `-32632` | Signer-Locus Kill-Switch | Hardware signer lease revoked; unmount WebDAV & iOS `Files.app` with `0 B` plaintext on flash. |
+| `-32642` | Gollum Wiki Link Integrity | `.md` suffix detected in internal wiki link; strip extension or use `[[Label|Slug]]`. |
+| `-32654` | Sovereign Asset Provenance | Unauthorized diffusion PNG/asset or bilabial mandible leak detected. |
+| `-32750` | Private Patent / PII Airlock | Unpublished serial, confirmation code, or personal address blocked from public push. |
+| `-32763` | Immutable Snapshot Write | Attempted mutation under `/dav/snapshots/`; copy file to `/dav/live/` instead. |
+| `-32764` | RFC 4918 `HTTP 423 Locked` | Exclusive Flicks write lock held by another token; present matching `opaquelocktoken`. |
+| `-32765` | Fleet Cell Write Guard | Production `/dav/fleet/cell-01..11/` is read-only without `Gate -32231` patch grant. |
+| `-32785` | `ExploitBench-17` / NaN-Box | Surviving `T3..T0` exploit primitive or `Float64` NaN-box pointer detected. |
+| `-32790` | Anti-Cartoon Avatar Gate | Rendered avatar had `< 64` luma gradient buckets; route through `64B` LLVM `IOSurface`. |
+| `-32792` | iOS FileProvider Jetsam Gate | Partial fetch exceeded `4.5 MiB` working RAM or missed `16 KiB` page alignment. |
 
-See also: [Home](Home) · [Release Validation Test Suite](Release-Validation-Test-Suite)
+See also: [[Home|Home]] · [[Canonical Golden Vectors|Canonical-Golden-Test-Vectors]]

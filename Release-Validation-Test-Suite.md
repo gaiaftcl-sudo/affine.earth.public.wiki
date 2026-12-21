@@ -1,15 +1,23 @@
-# Pillar 2b — Executable 7-Gate Release Validation Test Suite (`G1..G7`)
+# Release Validation Test Suite
 
-Every release build across all 10 SDKs and 4 SQL engines is gated inside Lima `debian13-trixie` against all 7 deterministic verification gates (`gatePassMask == 0x7F`):
+Reproducible zero-float verification checks across the dual-cartridge `.m8wasm` artifacts, 10 external SDKs, 4 SQL engines, 3-root WebDAV drive, and live HTTP endpoints:
 
-- **`G1` Binary & Wasm Lock:** Core `affine-courts.m8wasm` SHA-256 == `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`, `WASM_FLOAT_OPCODES == 0`, `32/32` core exports (+ `12/12` lazy cartridge exports).
-- **`G2` 256-Bit Exact `BigRat` Cancellation:** `(10^16 + 1) - 10^16 == 1` and `1/10 + 2/10 == 3/10` with zero IEEE-754 drift.
-- **`G3` Float Quarantine (`Gate -32501`):** Host floats, scientific notation (`1.5e-7`), `NaN`, and `Infinity` fail closed.
-- **`G4` `VQbit` Quadrance & Split-Sweep:** `Q([3,4,0,0]) == 25` and 3-way Split-Sweep conservation `Residual == 0`.
-- **`G5` CRT Gram Reasoner & Zero-Persist Streaming:** `1,000,000` CERN events folded in `O(1)` RAM (`0 B` persisted to disk).
-- **`G6` `VQZ1`/`VQZ2` Bijective Codec & `git-affine`:** 1-bit tamper rejected (`-32625`), signer kill-switch (`-32632`), zero plaintext in `.git`.
-- **`G7` `0600` Vault Permissions (`Gate -32609`):** Enforces POSIX `0600` on `~/.config/affine-earth/credentials.json`.
+```bash
+# 1. Verify bit-frozen core .m8wasm SHA-256 & 0 float opcodes
+shasum -a 256 PublicStatic/wasm/affine-hologram-client.m8wasm
+# Expected: ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472 (168,987 B, 32/32 exports, WASM_FLOAT_OPCODES=0)
 
-Run locally: `affine wiki verify-release --platform affine-earth-js` · `affine wiki verify-study-135`.
+# 2. Verify secondary lazy RISC cartridge (15/15 exports, WASM_FLOAT_OPCODES=0)
+./scripts/build_world_studio_cartridge_m8wasm.zsh
 
-See also: [Canonical Golden Test Vectors](Canonical-Golden-Test-Vectors) · [SDK and SQL Master Reference](SDK-And-SQL-Master-Reference)
+# 3. Run 46/46 100.00% llvm-cov core court suite & zero-fake audit
+./scripts/audit_genesis1_36files_postmerge.zsh
+./scripts/audit_zero_fakes_no_allowlists.zsh
+./scripts/verify_zero_llm_airlock.zsh
+
+# 4. Live 3-Root WebDAV round-trip check
+curl -i -X OPTIONS http://127.0.0.1:8085/dav/
+curl -s -X PROPFIND -H "Depth: 1" http://127.0.0.1:8085/dav/fleet/
+```
+
+See also: [[Home|Home]] · [[Fault Gate Troubleshooting|Fault-Gate-Troubleshooting]]

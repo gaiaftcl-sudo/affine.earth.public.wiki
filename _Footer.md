@@ -1,1 +1,3 @@
-Affine.Earth Zero-Float ASC-1.0 · Core `.m8wasm` SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472` · Lazy Cartridge SHA-256 `99c024ba48e9091448fb229292c745549bd13dc94cca45e825451b46ab8a091a` · Contact: `rick_gillespie@affine.earth` · [Home](Home) · [Fault Gates](Fault-Gate-Troubleshooting) · [Release Suite](Release-Validation-Test-Suite)
+<div align="center">
+  <sub><b>Affine.Earth</b> · <code>M8 = S4 × C4</code> · <code>FLOAT_OPCODES == 0</code> · <code>Core .m8wasm: 168,987 B (ca810c32314b...)</code> · <code>LicenseRef-Affine-Earth-Sovereign-1.0</code> · <a href="https://affine.earth/llms.txt">llms.txt</a> · Zero Cookies / Zero User Tracking · Multi-Ring Sovereign Patent Pending</sub>
+</div>

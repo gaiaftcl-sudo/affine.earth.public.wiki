@@ -1,10 +1,11 @@
-# Pillar 7b — Zero-Float 4K Video, 12-Stem, Loxi-Edit & 3D Studio
+# Pillar 9 — Zero-Float 4K Video, 12-Stem Audio, Loxi-Edit, 3D-JEPA & `/v1/decisions`
 
-Compiled into secondary lazy RISC cartridge `affine-world-studio.m8wasm` (`4,025 B`, `12/12` exports, `WASM_FLOAT_OPCODES == 0`, SHA-256 `99c024ba48e9091448fb229292c745549bd13dc94cca45e825451b46ab8a091a`):
+Exported via the secondary lazy-loaded RISC cartridge **`affine-world-studio.m8wasm`** (`6324 B`, `15/15` exports, `WASM_FLOAT_OPCODES == 0`, SHA-256 `616f355c7692027e3c14b6944f5e5e959065d10bd23e8da4347ef16084cb3c01`):
 
-- **Kling 4.5 + Seedance 2.6 Surpass (`M8StoryboardDirectorAndMultiRefVideoStudioCourt`):** `Director` vs `Precision` mode, up to `64` `@`-tagged multimodal bindings, deterministic `480p -> 1080p -> Native 4K (3840x2160)` promotion (`crossResolutionFramingIoUBps == 10,000`, `extraPaddingFramesBilled == 0`), 25-language code-switching, and silent-plate mute toggle.
-- **PixVerse V7 + Muse Image/Video 2 + `Muse-Glimmer-1.5` Surpass (`M8PixVerseMuse2AndGlimmer15SurpassCourt`):** Pure-integer `[SS.mmm]` -> `705.6 MHz` Flicks cue compiler (`64` continuous shots), 4-angle `SE(3, Q)` character turnaround + `1:4..4:1` aspect composer + integer `16mm` grain, and `DFlash-16` 16-opcode speculative RISC drafter (`8 MiB` RAM vs `25.6 GiB`).
-- **12-Stem Null-Sum De-Mix & WebRTC Arena (`M8WebRTCStreamingArenaAndAffineDeFormer12Court`):** Exact `Master - Sum(12 Stems) == 0 LSB` and RFC 3550 RTP `0`-leading-silence TTFA.
-- **Loxi-Edit, PoCoRA, JiT-World, `3DCodeBench` & Affine `3D-JEPA` / `LocAvatar`:** `0`-byte complement pixel drift DAG, SMPL-free bone-splat skinning, `1.000` projective Box IoU, `connectedComponentsCount == 1` (`-32711`) + CoM stability (`-32712`), and `3 ms` TTFF / `0 um^2` IPD drift over `36,000+` frames.
+- **`[0.1s]` Flicks 64-Shot Storyboard & 64 `@`-Ref `Draft -> 4K` Promotion:** Exact rational homography maintaining **`IoU == 10,000 bps` (1.000)** across `480p -> 4K` with `0` token-padding fees.
+- **`12-Stem` Integer Split-Sweep De-Mix:** Exact conservation guaranteeing **`Residual == 0 LSB`** when summing all stems back to the master PCM bus.
+- **`Loxi-Edit` 4D Edit-DAG:** Locus-isolated frame/region edits proving **`complementCollateralDriftBytes == 0`**.
+- **`3D-JEPA`, `PoCoRA` `LocAvatar` & `3DCodeBench`:** Exact integer IPD identity lock (`0 um^2` drift) and `9 m` humanoid reflex safety core (`Q = dx^2 + dy^2 + dz^2`).
+- **`/v1/decisions` Exact Simplex API:** `0` output tokens, `10,000 bps` Split-Sweep conservation (`Residual == 0`).
 
-See also: [Architecture: Zero-Float M8 Substrate](Architecture-Zero-Float-M8-Substrate) · [Home](Home)
+See also: [[1. Zero-Float M8 Substrate|Architecture-Zero-Float-M8-Substrate]] · [[Home|Home]]
