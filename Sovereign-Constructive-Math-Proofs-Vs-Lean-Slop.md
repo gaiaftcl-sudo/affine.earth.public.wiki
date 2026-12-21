@@ -1,8 +1,9 @@
 # Sovereign Constructive Math Proofs vs. Lean Slop (`Gate -32924..-32928`)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/arch-overview.svg">
-  <img alt="Affine.Earth Constructive Zero-Float Proofs" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/arch-overview.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-light.svg">
+  <img alt="Affine.Earth Constructive Zero-Float Proofs" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-dark.svg" width="100%">
 </picture>
 
 ## Why Constructive Integer Witnesses Beat Probabilistic Lean Slop
