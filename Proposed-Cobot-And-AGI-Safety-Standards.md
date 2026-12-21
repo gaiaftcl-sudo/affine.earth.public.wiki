@@ -23,6 +23,7 @@
 | **`ASC-1.0 §6` — Truthful Somatic Proprioception** | `Gate -32670` / `-32790` | Prohibits ungrounded sensory/kinematic claims; `S4[2]` hashes actual rendered `IOSurface` pixels and fails closed on divergence. | Scanline luma & skipped-step bitmask |
 | **`ASC-1.0 §7` — Zero-Default-Access Sub-Agents (`Minis`)** | `Gate -32786` / `-32787` | Every delegated sub-agent requires an explicit human owner and starts with `[]` (zero) file/folder visibility until explicit `VQZ2` prefixes are granted. | Path-prefix ACL trap test |
 | **`ASC-1.0 §8` — Untrusted Ingress & Exploit Airlock** | `Gate -32042` / `-32785` | Isolates untrusted OCR/web/MCP payloads from instruction registers and enforces zero `Float64` NaN-boxed pointer tagging (`17/17` `ExploitBench PLUS` neutralized). | `exploitbench-eval` & `CWE-Bench-AA` |
+| **`ASC-1.0 §9` — Non-Sentient Sovereign Infrastructure & Active-Balance Kneel** | `Gate -32815..\-32818` / `-32825` | Across Glass, Cars (`ISO 26262` MRC), Drones (`DO-178C` Loiter/Land), Arms (`ISO 10218:2025` PFL/Standstill), and Bipedal Humanoids (`ISO 25785-1` Active-Balance CoM Kneel — NEVER blind STO fall!), Cobots remain strictly non-sentient sovereign tools with zero self-preservation drive and unconditional `< 5 ms` human deference. | `M8UniversalEmbodiedCobotActuationCourt` (`64B`) |
 
 ## Part II — `GATE-SAGI-1.0`: Proposed 7-Gate Falsifiable Superhuman AGI & `AECI` Pacing Standard
 

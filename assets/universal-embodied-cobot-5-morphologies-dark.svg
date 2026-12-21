@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="One Zero-Float M8 = S4 x C4 Cobot Nervous System Across Glass, Cars, Drones, Industrial Arms, and Bipedal Humanoids (Dark)">
+  <rect width="900" height="300" rx="14" fill="#070d19"/>
+  <rect x="14" y="14" width="872" height="272" rx="10" fill="#0d1729" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="34" y="42" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="14" font-weight="700">UNIVERSAL EMBODIED COBOTS · ONE 705.6 MHz ZERO-FLOAT KERNEL, 5 MORPHOLOGIES</text>
+  <rect x="34" y="56" width="832" height="50" rx="8" fill="#172554" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="48" y="77" fill="#dbeafe" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">SHARED M8 = S4 x C4 BRAIN · 64B NarrativeStreamFrame -&gt; 64B EmbodiedActuationVerdict64B (FP=0)</text>
+  <text x="48" y="96" fill="#93c5fd" font-family="ui-monospace,monospace" font-size="10">BG-02 Human Yield &lt; 5 ms (3,528,000 Flicks) · -32632 Fail-Operational · Muse S EEG + Rational Spread · OpenUSD25</text>
+  <rect x="34" y="120" width="156" height="122" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="44" y="140" fill="#e0f2fe" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">0. GLASS / PA</text>
+  <text x="44" y="160" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">60 Hz (11.76M f)</text>
+  <text x="44" y="178" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">IOSurface 64B</text>
+  <text x="44" y="196" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="9.5">Zero PCM &lt;5ms</text>
+  <text x="44" y="214" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="9.5">ASC-1.0 s1-9</text>
+  <rect x="203" y="120" width="156" height="122" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="213" y="140" fill="#fde68a" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">1. AUTOMOTIVE</text>
+  <text x="213" y="160" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">1 kHz (705.6k f)</text>
+  <text x="213" y="178" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">ISO 26262 ASIL-D</text>
+  <text x="213" y="196" fill="#fde68a" font-family="ui-monospace,monospace" font-size="9.5">MRC Lane Hold</text>
+  <text x="213" y="214" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="9.5">Q_sep &gt; Q_brake</text>
+  <rect x="372" y="120" width="156" height="122" rx="8" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="382" y="140" fill="#ede9fe" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">2. DRONE / UAS</text>
+  <text x="382" y="160" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">400 Hz (1.764M f)</text>
+  <text x="382" y="178" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">DO-178C DAL-A</text>
+  <text x="382" y="196" fill="#c4b5fd" font-family="ui-monospace,monospace" font-size="9.5">Loiter / Land</text>
+  <text x="382" y="214" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="9.5">SE(3,Q) Cayley</text>
+  <rect x="541" y="120" width="156" height="122" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5"/>
+  <text x="551" y="140" fill="#a5f3fc" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">3. ROBOT ARM</text>
+  <text x="551" y="160" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">1 kHz (705.6k f)</text>
+  <text x="551" y="178" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="9.5">ISO 10218:2025</text>
+  <text x="551" y="196" fill="#a5f3fc" font-family="ui-monospace,monospace" font-size="9.5">PFL 65N/140N</text>
+  <text x="551" y="214" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="9.5">Monitored Stop</text>
+  <rect x="710" y="120" width="156" height="122" rx="8" fill="#06281f" stroke="#10b981" stroke-width="1.5"/>
+  <text x="720" y="140" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">4. HUMANOID</text>
+  <text x="720" y="160" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="9.5">1 kHz (705.6k f)</text>
+  <text x="720" y="178" fill="#ecfdf5" font-family="ui-monospace,monospace" font-size="9.5">ISO 25785-1 ZMP</text>
+  <text x="720" y="196" fill="#6ee7b7" font-family="ui-monospace,monospace" font-size="9.5">Active Kneel</text>
+  <text x="720" y="214" fill="#a7f3d0" font-family="ui-monospace,monospace" font-size="9.5">NO Blind STO!</text>
+  <text x="34" y="270" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="10">CORE_WASM_SHA256: ca810c32314b... (168,987 B FROZEN) · affine-world-studio.m8wasm (25/25 EXPORTS · FP=0) · ASC-1.0 §9</text>
+</svg>

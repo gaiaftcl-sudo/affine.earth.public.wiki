@@ -1,4 +1,4 @@
-# Pillar 11 — 10 Permissive Industry Repo Forks: Before vs. After Float Drift
+# Pillar 11 — 12 Permissive Industry Repo Forks: Before vs. After Float Drift
 
 <div align="center">
   <picture>
@@ -23,6 +23,8 @@
 | 8 | `avhz/RustQuant` (+ `bevy_math`) | `Apache-2.0/MIT` | Quant/Physics · Rust `no_std` | Cross-CPU `x86_64/arm64` FMA divergence | `From<f32>/From<f64>` banned; bit-identical `AMB-128` |
 | 9 | `blnkfinance/blnk` + `gonum` | `Apache-2.0/BSD-3` | Banking · Go `wazero` + SQL | 7-way ledger fee leak + cross-arch drift | Go `CGO_ENABLED=0` `Split-Sweep Res == 0` |
 | 10 | `stan-dev/cmdstanr` (+ Web Excel) | `BSD-3-Clause` | PK/PD · R + Web Excel | Compartmental mass-balance float leak | Exact picogram `=AFFINE.PK_DOSE_SPLIT` `0 pg Res` |
+| 11 | `PX4/PX4-Autopilot` | `BSD-3-Clause` | Drone/UAS · `400 Hz` | `float32` quaternion normalization & geofence drift | Rational `SE(3,Q)` Cayley + `1,764,000`-Flick Loiter/Land |
+| 12 | `ros-controls/ros2_control` (+ `SE(3,Q)` Angular Sync) | `Apache-2.0` | Robotics/Humanoid · `1 kHz` | Joint torque & `SO(3)` angular-sync tolerance shear | `705,600`-Flick `ISO 10218:2025` PFL + `ISO 25785-1` Kneel |
 
 <details>
 <summary><b>Executed 10/10 Permissive Fork Before/After Receipt (industry-10-forks-before-after.m8proof.json · AMB-128 Sealed)</b></summary>

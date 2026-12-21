@@ -1,6 +1,6 @@
 # What Is Affine.Earth
 
-> **Zero-Float `vQbit` Substrate (`M8 = S4 x C4`), `Affy PA` & `Affy Studio` Cobots** · `FLOAT_OPCODES == 0` · Core `.m8wasm` `168,987 B` (`ca810c32314b...`) · Lazy RISC Cartridge `10159 B` (`24/24` exports, `05b4cc20c982...`).
+> **Zero-Float `vQbit` Substrate (`M8 = S4 x C4`), `Affy PA` & `Affy Studio` Cobots** · `FLOAT_OPCODES == 0` · Core `.m8wasm` `168,987 B` (`ca810c32314b...`) · Lazy RISC Cartridge `11292 B` (`25/25` exports, `271b700144b2...`).
 
 ## Why Floating-Point Pretraining Loss Decoupled From Real Capability (Dec 2026 Frontier Evidence)
 
