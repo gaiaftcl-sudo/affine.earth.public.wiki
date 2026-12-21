@@ -33,3 +33,17 @@ Every visual control in `00-Affine-Workspace.html` (`http://127.0.0.1:8085/works
 - [[WebDAV-Guide-Android-And-ChromeOS]]
 - [[WebDAV-Guide-Validation-Games-FDA-Materials-Math]]
 - [[WebDAV-Guide-Team-Sharing-MultiSignoff-And-Regulators]]
+
+## 3-Ring $S^4$ Role-Lens Isolation & Public Flourishing Architecture (Courts #79–#81)
+
+Every `Affine.Earth` mount enforces deterministic 3-Ring `$S^4$` scope partitioning (`M8WebDAVScopeFilterAndNonEmptyHydrationCourt` & `M8SovereignFinalCutoverAndLensCourt`, Gates `-32951..-32956`) with **zero empty skeleton folders** and strict `GUI == CLI == Drive JSON` parity (`affy vault view-as <customer|team|regulator|chairman>`):
+
+| Ring | Mounted Roots | Who Sees It | Key Contents |
+| :--- | :--- | :--- | :--- |
+| **Ring 1 — Public & Customer Baseline** | `00-Apps-And-Clients/`, `00-Wiki-And-Licenses/`, `01-My-Drive/`, `02-Work-Queues/`, `03-Ontologies/`, `04-Materials-And-Public-Flourishing/`, `05-Sovereign-Math-Proofs/`, `00-Affine-Workspace.html` | **Everyone** (`customer`, `team`, `regulator`, `chairman`) | All 7 OS client kits, 81+ local Wiki docs, ISO/IEC 21838-2 BFO/CCO/ODK ontologies, **Public Flourishing FDA 419,291 Therapeutic Portfolio (`04-Materials-And-Public-Flourishing/01-FDA-Therapeutic-Portfolio-419291/`)** + 172 ISA-95 Materials + 936 Constructive Math Proofs, each with offline `VERIFY-OFFLINE.sh` & 25-language Validation Language Games |
+| **Ring 2 — Bilateral Team & Regulator Overlay** | `06-Shared-With-Team/`, `07-Regulator-Inspection-Room/` | Bilateral 2-party team members (`team`) & time-boxed Flicks-lease inspectors (`regulator`) | CoW delta diffs, 3-role multi-signoff queues, `expiresAtFlicks` FDA/EMA/CMMC inspection room |
+| **Ring 3 — Chairman Sovereign Vault** | `99-Chairman-Sovereign-Vault/` | **Owner Hardware-Signed `S^4` Origin Only** (`chairman` + verified Gate `-32231` Keychain HMAC; returns `HTTP 404` / `-32952` in all other lenses) | Control plane (`chairman-delegation.corp.json`, `webmcp.manifest.json`), live Mac/Lima/Hetzner bare-metal mirrors (`eu-hel-01..05`, `eu-nbg-01..04`, `s3-affine-earth-blob-transit`), DAG royalties, and Civic Shield forensic logs (`-32955`) |
+
+### Delegated Cobot Admin Actuation (`M8DelegatedCobotAdminActuationCourt`, Court #81, `-32958..-32963`)
+- `@mac.affy_cobot` + `CORPORATE_MOE_V1` actuate already-enrolled vendor portals directly via `affy corp actuate-portal` under `chairman-delegation.corp.json` (hard-banning manual chore punting `-32960`, hard-locking `>= 90%` equity & zero bank wires `-32961`, zero secret/cookie logging `-32958`, and `< 5 ms` `BG-02` human preemption `-32962`).
+- Core `affine-hologram-client.m8wasm` remains **100% bit-frozen at `168,987 B`** (`ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`); `affine-vqbit-webdavd` and `affy` are verified `OBJ_FLOAT_OPCODES == 0` and `NON_ARITH_BITCOPY == 0` across **81/81** `100.00%` `llvm-cov` core courts.

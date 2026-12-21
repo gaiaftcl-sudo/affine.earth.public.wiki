@@ -3,7 +3,7 @@
   <img alt="Affine.Earth 25-Language Validation Language Game and Sovereign WebDAV Hero" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/validation-language-game-25lang-webdav.svg" width="100%">
 </picture>
 
-> **Live Sovereign Surface (`78/78` Core Courts `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0` · `Gate -32656/-32750` Verified Real PNGs):** Explore [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]], [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]], [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]], and our **8-Page Visual Walkthrough** ([[WebDAV-Visual-Guide-Overview]]) — 25-language zero-LLM Validation Language Games over hardened `RFC 4331`/`RFC 6578` Sovereign WebDAV (`/Volumes/Affine.Earth`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
+> **Live Sovereign Surface (`81/81` Core Courts `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0` · `Gate -32656/-32750` Verified Real PNGs):** Explore [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]], [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]], [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]], and our **8-Page Visual Walkthrough** ([[WebDAV-Visual-Guide-Overview]]) — 25-language zero-LLM Validation Language Games over hardened `RFC 4331`/`RFC 6578` Sovereign WebDAV (`/Volumes/Affine.Earth`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
 
 ### Live 25-Language Holographic WebDAV Projection (`Gate -32941` Observer-Independence)
 
@@ -22,7 +22,7 @@ Flipping `affy lang set <bcp47>` projects the entire mounted `/Volumes/Affine.Ea
 
 ![Affine.Earth Playable 3-Persona Validation Language Game Arena](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/screenshots/webdav/hero-02-validation-game-3persona.png)
 
-Every discovery across **`09-FDA-Clinical-Trials/`** (`419,291` candidates), **`11-Materials-And-Public-Flourishing/`** (`172` unique materials), and **`12-Sovereign-Math-Proofs/`** (`936` constructive proofs) embeds a live `00-Validation-Language-Game/` folder where three adversarial personas probe the exact integer physics laws (baseline `Residual == 0`, non-vacuity proven):
+Every discovery across **`04-Materials-And-Public-Flourishing/01-FDA-Therapeutic-Portfolio-419291/`** (`419,291` candidates), **`11-Materials-And-Public-Flourishing/`** (`172` unique materials), and **`12-Sovereign-Math-Proofs/`** (`936` constructive proofs) embeds a live `00-Validation-Language-Game/` folder where three adversarial personas probe the exact integer physics laws (baseline `Residual == 0`, non-vacuity proven):
 - **Scientist Probe (`+1`):** Perturbs exact `Int128` dosing/stoichiometry/witness invariants -> refuted immediately (`-32863` / `-32916` / `-32924`).
 - **Manufacturer Probe (`-1`):** Perturbs `ANSI/ISA-95` B2MML mBOM mass balance (`COMP_A_ug + COMP_B_ug == TOTAL_MASS_ug`) -> refuted immediately (`-32916`).
 - **Regulator Probe (`+1000`):** Audits FDA Feb 3, 2026 7-element CSA assurance record & `21 CFR Part 11` seals -> zero-login offline verification via `affy game play <discovery-id>`.
@@ -142,3 +142,17 @@ flowchart LR
 - **Pillar 18 — Wittgensteinian Validation Language Games & 25-Language WebDAV:** [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]]
 - **Pillar 19 — Sovereign Ecosystem Addendum (WebMCP, DAG Royalties, Edge Sensors & Cold Recovery):** [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]]
 - **Visual Walkthroughs (Gate `-32656` / `-32750` Verified Real PNGs):** [[WebDAV-Visual-Guide-Overview]] · [[WebDAV-Guide-macOS-Finder-And-Studio]] · [[WebDAV-Guide-iOS-Files-And-AffyPA]] · [[WebDAV-Guide-Linux-Debian-FUSE-And-CLI]] · [[WebDAV-Guide-Windows-11-Explorer-And-WinFsp]] · [[WebDAV-Guide-Android-And-ChromeOS]] · [[WebDAV-Guide-Validation-Games-FDA-Materials-Math]] · [[WebDAV-Guide-Team-Sharing-MultiSignoff-And-Regulators]]
+
+## 3-Ring $S^4$ Role-Lens Isolation & Public Flourishing Architecture (Courts #79–#81)
+
+Every `Affine.Earth` mount enforces deterministic 3-Ring `$S^4$` scope partitioning (`M8WebDAVScopeFilterAndNonEmptyHydrationCourt` & `M8SovereignFinalCutoverAndLensCourt`, Gates `-32951..-32956`) with **zero empty skeleton folders** and strict `GUI == CLI == Drive JSON` parity (`affy vault view-as <customer|team|regulator|chairman>`):
+
+| Ring | Mounted Roots | Who Sees It | Key Contents |
+| :--- | :--- | :--- | :--- |
+| **Ring 1 — Public & Customer Baseline** | `00-Apps-And-Clients/`, `00-Wiki-And-Licenses/`, `01-My-Drive/`, `02-Work-Queues/`, `03-Ontologies/`, `04-Materials-And-Public-Flourishing/`, `05-Sovereign-Math-Proofs/`, `00-Affine-Workspace.html` | **Everyone** (`customer`, `team`, `regulator`, `chairman`) | All 7 OS client kits, 81+ local Wiki docs, ISO/IEC 21838-2 BFO/CCO/ODK ontologies, **Public Flourishing FDA 419,291 Therapeutic Portfolio (`04-Materials-And-Public-Flourishing/01-FDA-Therapeutic-Portfolio-419291/`)** + 172 ISA-95 Materials + 936 Constructive Math Proofs, each with offline `VERIFY-OFFLINE.sh` & 25-language Validation Language Games |
+| **Ring 2 — Bilateral Team & Regulator Overlay** | `06-Shared-With-Team/`, `07-Regulator-Inspection-Room/` | Bilateral 2-party team members (`team`) & time-boxed Flicks-lease inspectors (`regulator`) | CoW delta diffs, 3-role multi-signoff queues, `expiresAtFlicks` FDA/EMA/CMMC inspection room |
+| **Ring 3 — Chairman Sovereign Vault** | `99-Chairman-Sovereign-Vault/` | **Owner Hardware-Signed `S^4` Origin Only** (`chairman` + verified Gate `-32231` Keychain HMAC; returns `HTTP 404` / `-32952` in all other lenses) | Control plane (`chairman-delegation.corp.json`, `webmcp.manifest.json`), live Mac/Lima/Hetzner bare-metal mirrors (`eu-hel-01..05`, `eu-nbg-01..04`, `s3-affine-earth-blob-transit`), DAG royalties, and Civic Shield forensic logs (`-32955`) |
+
+### Delegated Cobot Admin Actuation (`M8DelegatedCobotAdminActuationCourt`, Court #81, `-32958..-32963`)
+- `@mac.affy_cobot` + `CORPORATE_MOE_V1` actuate already-enrolled vendor portals directly via `affy corp actuate-portal` under `chairman-delegation.corp.json` (hard-banning manual chore punting `-32960`, hard-locking `>= 90%` equity & zero bank wires `-32961`, zero secret/cookie logging `-32958`, and `< 5 ms` `BG-02` human preemption `-32962`).
+- Core `affine-hologram-client.m8wasm` remains **100% bit-frozen at `168,987 B`** (`ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`); `affine-vqbit-webdavd` and `affy` are verified `OBJ_FLOAT_OPCODES == 0` and `NON_ARITH_BITCOPY == 0` across **81/81** `100.00%` `llvm-cov` core courts.
