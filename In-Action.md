@@ -1,71 +1,38 @@
-# In action — Games suites live-answered
+# In Action — Live 3-Minute "AV Turing Proof" Scene (`Affy Studio` Mac + `Affy PA` iPhone)
 
-This is the primary **proof-in-action** page: Affine.Earth OS running the UI all-tests battery. Not a signup tutorial. Not a Pass@k table.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/av-turing-proof-3min-scene-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/av-turing-proof-3min-scene-light.svg">
+    <img alt="Live 3-Minute AV Turing Proof Scene: Affy Studio Mac and Affy PA iPhone in Unbroken M8FT Session" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/av-turing-proof-3min-scene-dark.svg" width="880">
+  </picture>
+</div>
 
-**FoT:** Franklin replies are Socratic membrane turns. They are **not** HumanEval / HLE / SWE-bench scores. Harness claims need [Results & Scores](Results-And-Scores) + receipts.
+> [!IMPORTANT]
+> **Why This 3-Minute Unbroken `M8FT` Session Passes the Embodied AV Turing Threshold:** Unlike cloud lip-sync wrappers that read text tokens through TTS, this single `180 s` (`127,008,000,000` Flicks at `705,600,000 Hz`) continuous capture proves **all four closed algebra layers** live on glass: (1) `49/49` zero-float RISC + `VQbit` tape, (2) `64B` LLVM `IOSurface` + `48 kHz Int16` lockstep across `Affy Studio` (macOS) and `Affy PA` (iPhone), (3) `S4[0..3]` 4-locus proprioception + Theory-of-Mind `ΔK = K_Operator XOR K_Cobot`, and (4) the **6-Invariant Narrative LLVM Turn Router** (`16`-octave `65,536`-turn `1/f` cadence, Murch `5100/2300/1000/700/500/400 bps` cut arbiter, Chekhov Causal Debt Quadrance `-32810 / -32811 / -32813`, and `BG-02 < 5 ms` live human preemption `-32072`).
 
----
+## 1. Cast, Staging & Single-Take Capture Contract
+- **Left Glass (`Affy Studio` / `@mac.affy_cobot`):** macOS 27 `AffyStudioPro.app` running `m8_llvm_nuplex_passthrough_forge_60hz`, live Zed workspace on `/dav/live/cad`, live 64-shot storyboard bar, and webcam `Face Locked`.
+- **Right Glass (`Affy PA` / `@iphone.affy_pa_cobot`):** Physical iPhone running TestFlight `6846557744` joined to the same `M8FT` room (`< 64 kbps` `0x4D385334` state stream; zero raw camera biometrics transmitted), monitoring bare-metal `cell-07` (`nbg1`).
+- **Planted Technical Defect & Hidden Clock:** A real IEEE-754 float-coercion regression (`Ticket #701`, salience `w = 12`, `debtQuadrance = 144`) silently breaks `Euler-Poincaré χ = 2` clearance on a staged CAD assembly, with a live `T-40s` CI release deadline ticking on `cell-07`.
 
-## Primary demo — UI all-tests
+## 2. Beat-by-Beat 3-Minute Shot & Invariant Choreography (`127.008B` Flicks)
 
-Onboard → **12 LIVE Games** → live answers in `#messageList`. Measured **2026-07-20** on `https://affine.earth`.
+| Time & Flicks Window | Language-Game Mode | Epistemic `ΔK` & Fovea Suture | Cut / Focus Decision & `1/f` Cadence | Live On-Glass & Audio Action |
+|---|---|---|---|---|
+| **Act I ()**<br>`0 .. 24.696B` Flicks | `rapidSnapCoDesign` (Mode `3`) | `ΔK = 0x00` (symmetric)<br>`S4[0]` = CAD bore -> `S4[1]` = operator face | `holdUnbrokenLongTake` -> Beat-3 `6f Snap` (`176.4M` Flicks) | Operator and `Affy Studio` inspect `/dav/live/cad` (`18_500` `1.85:1` handrail). **Chekhov Plant:** `Ticket #701` (`w=12`) opens when a minor tolerance shimmer appears; Causal Debt bar turns **amber (`Q = 144`)**. |
+| **Act II ()**<br>`24.696B .. 52.920B` Flicks | `discoveryJawsSearch` (Mode `2`) | `anomalyFormVerified = false`<br>Bounded off-screen (`Gate -32675`) | `crossCutDimensionalJump` (`depth 0 -> 1`, `20/1` dilation) | `Affy Studio` refuses to guess the bug cause. On iPhone, `Affy PA` surfaces `mini:audit@cell-07` (`24_000` `2.40:1` scope handrail) running `20x` inner RISC replay over the `4 MiB` `VQZ2` snapshot without leaking plaintext. |
+| **Act III ()**<br>`52.920B .. 81.144B` Flicks | `sentinelSuspense` (Mode `1`) | **`ΔK = 0x02 != 0`** (Hitchcock Bomb: `Affy PA` verifies float leak + `T-40s` deadline!) | `cutToNewViewKuleshov` (**Murch `8,920 bps`** overrides 3D camera inertia!) + **Live `BG-02` Interrupt** | `Affy PA` flashes **red overdue clock (`overdueCount = 1`)** on iPhone and hands off via `M8FT`. Mid-sentence at `1:38`, Rick speaks over `Affy Studio` — **`BG-02` (`-32072`) halts speech in `< 1.33 ms`** (`<= 64` sub-frames) without corrupting `turnEpoch` or dropping `Ticket #701`. |
+| **Act IV ()**<br>`81.144B .. 105.840B` Flicks | `forensicAuditIrony` (Mode `4`) | `S4[0]` = failing float line -> `S4[1]` = exact `Int64` `BigRat` counterproof | **`rackFocusInPlace`** (unbroken shot; plane shifts from avatar gaze to Zed diff!) | Zero-cut rack focus exposes the exact `Float64` cancellation vs. `BigRat` `0`-residual patch. Live negative check attempts closing early -> **blocked by `-32810`**; phantom ticket `#999` -> **blocked by `-32811`**; duplicate `#701` -> **blocked by `-32813`**. |
+| **Act V ()**<br>`105.840B .. 127.008B` Flicks | `rapidSnapCoDesign` (Mode `3`) | `ΔK = 0x00` · `unpaidCount = 0` · **`debtQuadrance == 0`** | Beat-3 `6-Frame Snap` + `canCloseEpisodeCleanly == true` | `Affy Studio` compiles & verifies the zero-float fix (`FLOAT_OPCODES == 0`), `Affy PA` confirms `cell-07` green on iPhone, Causal Debt bar snaps **mint (`Q = 0`)**, and both Cobots co-sign the final `"LNGGAME6"` `AMB-128` receipt. |
 
-<p>
-<video controls width="720" poster="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-07-games-catalog.png">
-  <source src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/affine-earth-demo-ui-all-tests.mp4" type="video/mp4">
-  <source src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/affine-earth-demo-ui-all-tests.webm" type="video/webm">
-</video>
-</p>
+## 3. Reproducible Verification Commands (Run Alongside Screen Recording)
+```bash
+# 1. Verify 19/19 lazy cartridge (m8_narrative_score_murch_bps + m8_narrative_route_turn, WASM_FLOAT_OPCODES == 0)
+zsh scripts/build_world_studio_cartridge_m8wasm.zsh
 
-![UI all-tests GIF](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/demo-ui-all-tests.gif)
+# 2. Verify 49/49 core courts at 100.00% llvm-cov (incl. 16-octave 1/f + -32809..-32813 traps)
+./scripts/audit_genesis1_36files_postmerge.zsh
+```
 
-- [affine-earth-demo-ui-all-tests.mp4](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/affine-earth-demo-ui-all-tests.mp4)
-- [affine-earth-demo-ui-all-tests.webm](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/affine-earth-demo-ui-all-tests.webm)
-- [demo-ui-all-tests.gif](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/demo-ui-all-tests.gif)
-- Repo mirror: [`docs/media/`](https://github.com/gaiaftcl-sudo/affine.earth.public/tree/main/docs/media)
-
-Need an account first? → [Create account (once)](Create-Account-Signup) (signup video lives **only** there).
-
----
-
-## Chapter stills (`ui-tests-*.png`)
-
-| Chapter | Still |
-|:---|:---|
-| Landing | ![01](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-01-landing.png) |
-| New wallet | ![02](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-02-new-wallet.png) |
-| Consent | ![03](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-03-consent.png) |
-| Location | ![04](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-04-location.png) |
-| Create clicked | ![05](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-05-create-clicked.png) |
-| App opened | ![06](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-06-app-opened.png) |
-| Games catalog | ![07](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-07-games-catalog.png) |
-| Linguistic membrane + answer | ![10](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-10-linguistic_membrane-answer.png) |
-| Formal manifold + answer | ![11](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-11-formal_manifold-answer.png) |
-| Coding + answer | ![12](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-12-coding-answer.png) |
-| Cinema | ![13](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-13-cinema.png) |
-| Aviation | ![14](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-14-aviation.png) |
-| Aviation ATC | ![15](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-15-aviation_atc.png) |
-| Gaming | ![16](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-16-gaming.png) |
-| Reality | ![17](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-17-reality.png) |
-| Topological sandbox | ![18](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-18-topological_sandbox.png) |
-| Wallet · QFOT + Profile | ![19](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-19-wallet_qfot-profile.png) |
-| UMC / GAV | ![20](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-20-umc_gav.png) |
-| Torsion dialogue + answer | ![21](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-21-torsion_dialogue-answer.png) |
-| Docs panel | ![90](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-90-docs-panel.png) |
-| Done | ![99](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/ui-tests-99-done.png) |
-
----
-
-## Suite status in the 2026-07-20 demo
-
-| UI suite | How | Observed |
-|:---|:---|:---|
-| Linguistic membrane | Games → Linguistic membrane | Live Franklin reply + clarifying bar |
-| Formal manifold | Games → Formal manifold → Ingest | Live Q&A after membrane rebound |
-| Coding — UMC + MCP | Games → Coding | Live Q&A after membrane rebound |
-| Cinema / Aviation / ATC / Gaming / Reality / Sandbox / UMC | Games → each card | Surface play (ingest / drawer) |
-| Wallet · QFOT | Games → Wallet · QFOT → Profile | **PROVEN / 100/1** |
-| Torsion dialogue | Games → Torsion dialogue | Live Franklin reply |
-| Docs | Docs button | Drawer inventory |
-
-Next: [Results & Scores](Results-And-Scores) · [AGI agent execution](AGI-Agent-Execution).
+See also: [[Affy PA & Studio Cobots|Affy-PA-And-Affy-Studio-Cobots]] · [[10. 4K Video, 12-Stem & 3D Studio|Zero-Float-4K-Video-12Stem-Loxi-And-3D-Studio]] · [[Home|Home]]

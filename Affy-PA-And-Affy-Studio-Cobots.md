@@ -45,7 +45,7 @@ flowchart LR
 ```
 
 ## 1. Architectural Parity: One `64B` LLVM Surface Across Mac, iPhone & Linux
-Both `Affy PA` and `Affy Studio` execute `@_cdecl("m8_llvm_nuplex_passthrough_forge_60hz")` into ping-pong double-buffered unified `IOSurface` memory (`Gate -32790` pixel-authenticity verified `>= 64` luma buckets, `Gate -32791` `0x01FF` 9-surface parity), with 4-locus autopoietic proprioception (`S4[0..3]`) and unified same-register emergent duplex (`<= 60 ms` onset, `< 5 ms` `BG-02` human preemption).
+Both `Affy PA` and `Affy Studio` execute `@_cdecl("m8_llvm_nuplex_passthrough_forge_60hz")` into ping-pong double-buffered unified `IOSurface` memory (`Gate -32790` pixel-authenticity verified `>= 64` luma buckets, `Gate -32791` `0x01FF` 9-surface parity), with 4-locus autopoietic proprioception (`S4[0..3]`), unified same-register emergent duplex (`<= 60 ms` onset, `< 5 ms` `BG-02` human preemption), and the **6-Invariant Narrative & Wittgensteinian Language-Game LLVM Turn Router** (`M8NarrativeInvariantLanguageGameRouterCourt`, `8`-octave SplitMix64 `1/f` Flicks cadence, Murch Rule-of-Six `10,000 bps` cut gate, Chekhov causal-debt quadrance with `-32811` phantom-payoff trap, and `"LNGGAME6"` `AMB-128` receipts) wired into both the 12-opcode RISC `N`-horizon loop and `turnEpoch` voice pacing.
 
 ## 2. Role Specialization & Seamless `M8FT` Continuity
 

@@ -9,11 +9,11 @@
 <h3 align="center">Affine.Earth — Zero-Float <code>M8 = S4 × C4</code> Substrate, <code>Affy PA</code> &amp; <code>Affy Studio</code> Cobots · <code>ASC-1.0</code></h3>
 
 <p align="center">
-  <code>Core SDK Kernel: 168,987 B (SHA ca810c32314b...)</code> · <code>Lazy Cartridge: 6816 B (17/17, b4b72eadd6cb...)</code> · <code>705,600,000 Hz Flicks</code> · <code>BG-02 (&lt; 5 ms Human Yield)</code> · <code>100.00% llvm-cov</code> · <code>AMB-128 Sealed</code>
+  <code>Core SDK Kernel: 168,987 B (SHA ca810c32314b...)</code> · <code>Lazy Cartridge: 7858 B (19/19, 7116fda175c0...)</code> · <code>705,600,000 Hz Flicks</code> · <code>BG-02 (&lt; 5 ms Human Yield)</code> · <code>100.00% llvm-cov</code> · <code>AMB-128 Sealed</code>
 </p>
 
 > [!IMPORTANT]
-> **Dual-Cartridge Zero-Float Architecture (`Gate -32501`):** All 10 external SDK/MCP packages and 4 ACID SQL database extensions execute the bit-frozen `168,987 B` **`affine-hologram-client.m8wasm`** kernel (`FLOAT_OPCODES == 0`), while on-demand 4K media, 12-stem audio, Sovereign `STEP AP242` CAD, 3-root WebDAV hydration, and global evaluator/AECI pacing courts late-load via **`affine-world-studio.m8wasm`** (`17/17` exports) across `Affy PA` (iPhone), `Affy Studio` (macOS/Linux), and 11 bare-metal ZDR cells.
+> **Dual-Cartridge Zero-Float Architecture (`Gate -32501`):** All 10 external SDK/MCP packages and 4 ACID SQL database extensions execute the bit-frozen `168,987 B` **`affine-hologram-client.m8wasm`** kernel (`FLOAT_OPCODES == 0`), while on-demand 4K media, 12-stem audio, Sovereign `STEP AP242` CAD, 3-root WebDAV hydration, and global evaluator/AECI pacing courts late-load via **`affine-world-studio.m8wasm`** (`19/19` exports) across `Affy PA` (iPhone), `Affy Studio` (macOS/Linux), and 11 bare-metal ZDR cells.
 
 ## Architectural Portal
 
@@ -72,7 +72,7 @@ flowchart LR
     subgraph KERNEL["Sovereign Swift 6.4 Core (FLOAT_OPCODES == 0)"]
         U["<b>uum8d-zero</b><br/>M8 = S4 x C4 · 705.6 MHz Flicks<br/>100.00% llvm-cov · AMB-128"]
         W1["<b>affine-hologram-client.m8wasm</b><br/>168,987 B Frozen (ca810c32314b...)"]
-        W2["<b>affine-world-studio.m8wasm</b><br/>Lazy RISC Cartridge (17/17)"]
+        W2["<b>affine-world-studio.m8wasm</b><br/>Lazy RISC Cartridge (19/19)"]
         LV["<b>64B LLVM IOSurface Passthrough</b><br/>m8_llvm_nuplex_passthrough_forge_60hz"]
         U --> W1
         U --> W2

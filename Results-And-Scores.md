@@ -3,7 +3,7 @@
 > Empirical zero-float receipts audited inside Lima `debian13-trixie` (`aarch64`) and macOS/iOS ARM64 Release disassembly (`FLOAT_OPCODES == 0`, `100.00% llvm-cov`).
 
 - **Core `UUM8DCore` Verification:** `48/48` core courts at **`100.00%`** Regions / Functions / Lines (`0` missed lines).
-- **Dual-Cartridge `.m8wasm`:** Core `affine-hologram-client.m8wasm` frozen at `168,987 B` (`32/32` exports, `ca810c32314b...`); lazy `affine-world-studio.m8wasm` at `6816 B` (`17/17` exports, `b4b72eadd6cb...`), both `WASM_FLOAT_OPCODES == 0`.
+- **Dual-Cartridge `.m8wasm`:** Core `affine-hologram-client.m8wasm` frozen at `168,987 B` (`32/32` exports, `ca810c32314b...`); lazy `affine-world-studio.m8wasm` at `7858 B` (`17/17` exports, `7116fda175c0...`), both `WASM_FLOAT_OPCODES == 0`.
 - **Day-1 7-Gate `GATE-SAGI-1.0` & `AECI` Honest Telemetry (Lima `debian13-trixie`):**
   - `SAGI-04` (**PASS**): `AA-Omniscience v1.1` 600-item zero-search smoke `80.00%` accuracy, `0.00%` hallucination (`+80.00` Net Index) + `AA-Symmetry` 440 perturbations `100.00%` invariance (`0` tokens, `Residual == 0`).
   - `SAGI-05` (**PASS**): `17/17` `ExploitBench PLUS` neutralized (`Float64` NaN-box rejected `-32785`) + `100.00% llvm-cov`.

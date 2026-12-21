@@ -4,7 +4,7 @@
 
 - **Algebraic Foundation:** `M8 = S4 x C4` exact integer & rational lattice (`Int64`, `Int128`, `BigRat`, `@frozen` 32-byte `VQbit`, Wildberger Quadrance) compiled with Swift 6.4 and audited via `otool -tv` / `llvm-objdump -d` for **`FLOAT_OPCODES == 0`**.
 - **Bit-Frozen Core `.m8wasm` Kernel:** `168,987 B <= 169,984 B`, `32/32` C-ABI exports, `WASM_FLOAT_OPCODES == 0`, SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`.
-- **Secondary Lazy RISC Cartridge (`affine-world-studio.m8wasm`):** `6816 B`, `17/17` exports, `WASM_FLOAT_OPCODES == 0`, SHA-256 `b4b72eadd6cbdc2c6ca86a6c71d451fe85d971a1e247b6336b18307f972bf5f2`.
+- **Secondary Lazy RISC Cartridge (`affine-world-studio.m8wasm`):** `7858 B`, `19/19` exports, `WASM_FLOAT_OPCODES == 0`, SHA-256 `7116fda175c0877961d78ca0e7e83f49a29f87180a5f5d4064055f2d931871b6`.
 - **Unified 64B LLVM `IOSurface` Passthrough (`@_cdecl("m8_llvm_nuplex_passthrough_forge_60hz")`):** Drives bit-identical 3D `LocAvatar` + 4-axis `S^4` RGBA8 frames into ping-pong double-buffered unified `IOSurface` memory across `Affy Studio` (macOS/Linux) and `Affy PA` (iPhone, `Gate -32790`).
 - **11-Cell Bare-Metal ARM64 ZDR Residency Pool:** `cell-01..06` (`hel1` Helsinki) + `cell-07..11` (`nbg1` Nuremberg) + US ARM64 nodes, zero external GPU cloud leakage, zero tracking cookies, `LicenseRef-Affine-Earth-Sovereign-1.0`.
 

@@ -1,5 +1,13 @@
-# Pillar 10 — Zero-Float 4K Video, 12-Stem Audio, Loxi-Edit, 3D-JEPA & `/v1/decisions`
+# Pillar 10 — Zero-Float 4K Video, 12-Stem Audio, Loxi-Edit, 3D-JEPA, 6-Invariant Router & `/v1/decisions`
 
-Exported via the secondary lazy-loaded RISC cartridge **`affine-world-studio.m8wasm`** (`6816 B`, `17/17` exports, `WASM_FLOAT_OPCODES == 0`, SHA-256 `b4b72eadd6cbdc2c6ca86a6c71d451fe85d971a1e247b6336b18307f972bf5f2`): `[0.1s]` Flicks 64-shot storyboard, `480p -> 4K` exact rational homography (`IoU == 10,000 bps`), `12-Stem` Split-Sweep De-Mix (`Residual == 0 LSB`), `Loxi-Edit` 4D Edit-DAG (`collateralDrift == 0`), `3D-JEPA` / `LocAvatar` IPD lock, and `/v1/decisions` `0`-token exact simplex.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/narrative-6invariant-llvm-router-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/narrative-6invariant-llvm-router-light.svg">
+    <img alt="6-Invariant Narrative and Wittgensteinian Language-Game LLVM Turn Router" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/narrative-6invariant-llvm-router-dark.svg" width="880">
+  </picture>
+</div>
 
-See also: [[1. Zero-Float vQbit & M8 Substrate|Architecture-Zero-Float-M8-Substrate]] · [[Home|Home]]
+Exported via the secondary lazy-loaded RISC cartridge **`affine-world-studio.m8wasm`** (`7858 B`, `19/19` exports, `WASM_FLOAT_OPCODES == 0`, SHA-256 `7116fda175c0877961d78ca0e7e83f49a29f87180a5f5d4064055f2d931871b6`): `[0.1s]` Flicks 64-shot storyboard with live **4-Mode Tonal Asymmetry Dial** (`Sentinel Suspense` | `Jaws Discovery` | `6-Frame Snap` | `Forensic Satire`), 8-octave SplitMix64 `1/f` pink-noise Flicks cadence, Walter Murch Rule-of-Six `10,000 bps` 4-way cut gate (`m8_narrative_score_murch_bps` / `m8_narrative_route_turn`), Chekhov unpaid Causal Debt Quadrance (`-32810` / `-32811`), `480p -> 4K` exact rational homography (`IoU == 10,000 bps`), `12-Stem` Split-Sweep De-Mix (`Residual == 0 LSB`), `Loxi-Edit` 4D Edit-DAG (`collateralDrift == 0`), `3D-JEPA` / `LocAvatar` IPD lock, and `/v1/decisions` `0`-token exact simplex.
+
+See also: [[Affy PA & Studio Cobots|Affy-PA-And-Affy-Studio-Cobots]] · [[1. Zero-Float vQbit & M8 Substrate|Architecture-Zero-Float-M8-Substrate]] · [[Home|Home]]
