@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Unified affy and vqzip Sovereign Text Cobot CLI, 10-SDK Manager and Native ACP v1 Ecosystem (Light)">
+  <rect width="900" height="300" rx="14" fill="#f8fafc"/>
+  <rect x="14" y="14" width="872" height="272" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="34" y="42" fill="#0f172a" font-family="ui-monospace,monospace" font-size="14" font-weight="700">UNIFIED AFFY / VQZIP TEXT-COBOT CLI · NATIVE ACP v1 · 10-SDK + 4-SQL · FP=0</text>
+  <rect x="34" y="56" width="832" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="48" y="77" fill="#1e3a8a" font-family="ui-monospace,monospace" font-size="11.5" font-weight="700">ONE ZERO-FLOAT BINARY (darwin-arm64 · linux-aarch64) · CORE WASM 168,987 B (ca810c32314b...)</text>
+  <text x="48" y="96" fill="#1e40af" font-family="ui-monospace,monospace" font-size="10">Morphology #5 terminalTextCobot · 64-Slot NarrativeStream · BG-02 SIGINT &lt;5ms · Ephemeral ZDR · 0 Daemons</text>
+  <rect x="34" y="120" width="200" height="122" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="44" y="140" fill="#1e3a8a" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">1. TEXT COBOT &amp; ACP</text>
+  <text x="44" y="160" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">affy -p "..." --json</text>
+  <text x="44" y="178" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">affy acp (Zed/JetBrains)</text>
+  <text x="44" y="196" fill="#047857" font-family="ui-monospace,monospace" font-size="9.5">Gate -32837 Config Lock</text>
+  <text x="44" y="214" fill="#475569" font-family="ui-monospace,monospace" font-size="9.5">GHSA-v428-q8gr-cfpg SAFE</text>
+  <rect x="245" y="120" width="200" height="122" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="255" y="140" fill="#065f46" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">2. VQZIP &amp; GIT LFS</text>
+  <text x="255" y="160" fill="#064e3b" font-family="ui-monospace,monospace" font-size="9.5">vqzip pack|unpack|seek</text>
+  <text x="255" y="178" fill="#064e3b" font-family="ui-monospace,monospace" font-size="9.5">4 MiB HTTP 206 Chunks</text>
+  <text x="255" y="196" fill="#047857" font-family="ui-monospace,monospace" font-size="9.5">git-clean / git-smudge</text>
+  <text x="255" y="214" fill="#065f46" font-family="ui-monospace,monospace" font-size="9.5">AMB-128 Cross-Arch Exact</text>
+  <rect x="456" y="120" width="200" height="122" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="466" y="140" fill="#4c1d95" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">3. ON-DEMAND VAULT</text>
+  <text x="466" y="160" fill="#3b0764" font-family="ui-monospace,monospace" font-size="9.5">Affine Sovereign Vault</text>
+  <text x="466" y="178" fill="#3b0764" font-family="ui-monospace,monospace" font-size="9.5">macOS 27 TCC + Bookmarks</text>
+  <text x="466" y="196" fill="#5b21b6" font-family="ui-monospace,monospace" font-size="9.5">Debian 13 Portal/Polkit</text>
+  <text x="466" y="214" fill="#475569" font-family="ui-monospace,monospace" font-size="9.5">0 LaunchAgents/Timers</text>
+  <rect x="667" y="120" width="199" height="122" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="677" y="140" fill="#92400e" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">4. 10-SDK + 7 DISTROS</text>
+  <text x="677" y="160" fill="#78350f" font-family="ui-monospace,monospace" font-size="9.5">affy sdk verify all (14)</text>
+  <text x="677" y="178" fill="#78350f" font-family="ui-monospace,monospace" font-size="9.5">brew · apt .deb · curl|sh</text>
+  <text x="677" y="196" fill="#b45309" font-family="ui-monospace,monospace" font-size="9.5">ACP Reg · npx · uvx · OCI</text>
+  <text x="677" y="214" fill="#475569" font-family="ui-monospace,monospace" font-size="9.5">affy mcp · cad · shield</text>
+  <text x="34" y="270" fill="#475569" font-family="ui-monospace,monospace" font-size="10">CORE_WASM_SHA256: ca810c32314b... (168,987 B FROZEN) · OBJ_FLOAT_OPCODES == 0 · Gate -32837 / -32846 ARMED</text>
+</svg>

@@ -56,6 +56,7 @@
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Results-And-Scores"><b>Results &amp; Scores</b></a> · <a href="/gaiaftcl-sudo/affine.earth.public/wiki/How-We-Tested"><b>How We Tested</b></a> · <a href="/gaiaftcl-sudo/affine.earth.public/wiki/In-Action"><b>In Action</b></a> — Sealed Day-1 Lima <code>.m8proof.json</code> receipts.</li>
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone"><b>How-To: Mount Affine vQbit Drive</b></a> — Finder (<code>:8085/dav/</code>), Linux <code>davfs2</code>/GVFS &amp; native iOS <code>Files.app</code>.</li>
         <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Industry-Fork-Benchmarks-Before-And-After"><b>10 Industry Forks: Before &amp; After</b></a> — Permissive MIT/Apache-2.0/BSD-3 float-drift autopsies (<code>Boltz</code>, <code>pymatgen</code>, <code>three.js</code>, <code>build123d</code>, <code>Orekit</code>, <code>Strata</code>, <code>Lean</code>, <code>RustQuant</code>, <code>blnk/gonum</code>, <code>cmdstanr</code>).</li>
+        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix"><b>13. Unified affy / vqzip CLI &amp; Zed ACP v1</b></a> — Zero-float terminal Cobot, <code>4 MiB</code> <code>VQZ2</code> Git LFS filter, 10-SDK manager, native Zed/JetBrains <code>ACP v1</code> (<code>Gate -32837</code>) &amp; 7 vendor package targets.</li>
       </ul>
     </td>
   </tr>

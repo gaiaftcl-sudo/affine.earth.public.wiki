@@ -20,6 +20,7 @@
 * [[10. 4K Video, 12-Stem & 3D Studio|Zero-Float-4K-Video-12Stem-Loxi-And-3D-Studio]]
 * [[11. Industry Repo Forks: Before & After|Industry-Fork-Benchmarks-Before-And-After]]
 * [[12. Universal Embodied Cobots (Cars/Drones/Arms/Humanoids)|Universal-Embodied-Cobots-Vehicles-Drones-Robotics-And-Humanoids]]
+* [[13. Unified affy / vqzip CLI & Zed ACP v1|Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix]]
 
 ---
 

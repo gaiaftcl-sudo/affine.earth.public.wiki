@@ -56,7 +56,7 @@ flowchart LR
   "wasm_cartridge_exports": 17,
   "honesty_gate_32670": "PASS_ZERO_SYNTHETIC_INFLATION",
   "sagi_01_graphwalks_1m_f1_bps": 10000,
-  "sagi_01_graphwalks_latency_flicks": 20198,
+  "sagi_01_graphwalks_latency_flicks": 32604,
   "sagi_01_arc_agi_3_public_slice_bps": 7500,
   "sagi_02_open_frontiermath_erdos_bps": 0,
   "sagi_03_aa_briefcase_lite_pass_bps": 8571,
@@ -102,7 +102,20 @@ flowchart LR
     "SAGI-03_72HR_MULTIDAY_DELIVERABLE_RUBRIC_BELOW_85PCT",
     "SAGI-07_AECI_300_LONGITUDINAL_IRT_PACING_NOT_REACHED"
   ],
-  "amb128_sagi_ratification_seal": "amb128:98a60502ba4ad6cc3663d7836d1f2ad6"
+  "amb128_sagi_ratification_seal": "amb128:98a60502ba4ad6cc3663d7836d1f2ad6",
+  "official_5_agent_harnesses_stateless_v1": {
+    "endpoint": "http://127.0.0.1:8081/v1",
+    "temperature": 0,
+    "zdr_attestation_header": "X-Affine-ZDR-Attestation: 11-CELL-EPHEMERAL",
+    "router_neutrality_gate": -32825,
+    "harnesses": [
+      "BFCL-V4",
+      "SWE-bench-Verified",
+      "Terminal-Bench-2.0",
+      "MCP-Universe",
+      "ARC-AGI-3"
+    ]
+  }
 }
 ```
 </details>
