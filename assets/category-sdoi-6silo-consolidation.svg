@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" role="img" aria-label="Sovereign Deterministic Operating Infrastructure (SDOI) — 6-Silo Enterprise Consolidation on Affine.Earth">
+  <title>Sovereign Deterministic Operating Infrastructure (SDOI) — 6-Silo Consolidation</title>
+  <style>
+    :root {
+      --bg: #071122;
+      --bg2: #0d1d38;
+      --card: #102445;
+      --stroke: #2c5282;
+      --accent: #38bdf8;
+      --emerald: #10b981;
+      --violet: #a78bfa;
+      --amber: #f59e0b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --chip-bg: #082f49;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --bg2: #eef4fb;
+        --card: #ffffff;
+        --stroke: #cbd5e1;
+        --accent: #0284c7;
+        --emerald: #059669;
+        --violet: #7c3aed;
+        --amber: #d97706;
+        --text: #0f172a;
+        --muted: #475569;
+        --chip-bg: #e0f2fe;
+      }
+    }
+    .canvas { fill: var(--bg); }
+    .panel { fill: var(--bg2); stroke: var(--stroke); stroke-width: 1.5; rx: 14; }
+    .card { fill: var(--card); stroke: var(--stroke); stroke-width: 1.4; rx: 10; }
+    .core { fill: var(--chip-bg); stroke: var(--accent); stroke-width: 2; rx: 12; }
+    .title { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--text); }
+    .sub { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--muted); }
+    .h2 { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--text); }
+    .body { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--muted); }
+    .mono { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: var(--accent); }
+    .tam { font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: var(--emerald); }
+    .moat { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--violet); }
+    .wire { stroke: var(--accent); stroke-width: 1.6; fill: none; stroke-dasharray: 4 3; opacity: 0.78; }
+  </style>
+
+  <rect class="canvas" width="1120" height="620" rx="16"/>
+
+  <!-- Header -->
+  <text x="36" y="42" class="title">Sovereign Deterministic Operating Infrastructure (SDOI) — Six-Silo Consolidation</text>
+  <text x="36" y="64" class="sub">Probabilistic floating-point AI guesses; Affine.Earth proves, secures, and ships on one zero-float M8 = S4 x C4 WebDAV filesystem.</text>
+  <text x="36" y="84" class="mono">CORE_WASM: 168,987 B (ca810c32314bab96...) · FLOAT_OPCODES == 0 · GUI == CLI == DRIVE JSON (-32906) · 87/87 COURTS 100.00% llvm-cov</text>
+
+  <!-- Six Enterprise Silo Cards (2 rows x 3 cols) -->
+  <g transform="translate(36, 104)">
+    <rect class="card" x="0" y="0" width="336" height="118"/>
+    <text x="16" y="24" class="h2">1. Sovereign 25-Language Cloud Drive</text>
+    <text x="16" y="42" class="tam">Illustrative Spend Pool: $100B+ / yr</text>
+    <text x="16" y="62" class="body">Replaces Box, Dropbox, Egnyte, SharePoint, Nextcloud</text>
+    <text x="16" y="80" class="body">O(1) Study 51 25-lang WebDAV · 2-party affine.share.json</text>
+    <text x="16" y="98" class="mono">Gate -32941 (AMB-128 Delta == 0) · 7 OS Sidebar Native</text>
+  </g>
+
+  <g transform="translate(392, 104)">
+    <rect class="card" x="0" y="0" width="336" height="118"/>
+    <text x="16" y="24" class="h2">2. GAMP 5 Clinical Trials &amp; eCTD Suite</text>
+    <text x="16" y="42" class="tam">Illustrative Spend Pool: $20B-$30B+ / yr</text>
+    <text x="16" y="62" class="body">Replaces Medidata Rave, Veeva Vault, Oracle, Pinnacle 21</text>
+    <text x="16" y="80" class="body">0-float .xpt + BOIN + eCTD v4.0 + 419,291 FDA library</text>
+    <text x="16" y="98" class="mono">Gate -32973 (MUST/SHALL Doc == Executable Lockstep)</text>
+  </g>
+
+  <g transform="translate(748, 104)">
+    <rect class="card" x="0" y="0" width="336" height="118"/>
+    <text x="16" y="24" class="h2">3. Materials Discovery, PLM &amp; Factory</text>
+    <text x="16" y="42" class="tam">Illustrative Spend Pool: $35B-$50B+ / yr</text>
+    <text x="16" y="62" class="body">Replaces Teamcenter, BIOVIA, Ansys Granta, Schrodinger</text>
+    <text x="16" y="80" class="body">CIF + MatML + ISA-95 Int128 mBOM + ISA-88 + STEP AP242</text>
+    <text x="16" y="98" class="mono">Gate -32916 (Mass-Balance Residual == 0)</text>
+  </g>
+
+  <g transform="translate(36, 238)">
+    <rect class="card" x="0" y="0" width="336" height="118"/>
+    <text x="16" y="24" class="h2">4. Zero-Trust Cyber Appliance &amp; CMMC</text>
+    <text x="16" y="42" class="tam">Illustrative Spend Pool: $180B-$220B+ / yr</text>
+    <text x="16" y="62" class="body">Replaces CrowdStrike, Palo Alto, Proofpoint, SentinelOne</text>
+    <text x="16" y="80" class="body">0-syscall Wasm detonator · BiDi guard · STIX 2.1 + OSCAL</text>
+    <text x="16" y="98" class="mono">Gates -32983..-32992 (mode 0000 XOR Quarantine)</text>
+  </g>
+
+  <g transform="translate(392, 238)">
+    <rect class="card" x="0" y="0" width="336" height="118"/>
+    <text x="16" y="24" class="h2">5. Embodied RPA &amp; Zero-GPU Enterprise AI</text>
+    <text x="16" y="42" class="tam">Illustrative Spend Pool: $30B-$60B+ / yr</text>
+    <text x="16" y="62" class="body">Replaces UiPath, Automation Anywhere, Cloud CU Agents</text>
+    <text x="16" y="80" class="body">Int32 AX+DOM+IOSurface affy hand · CPU/Wasm bare-metal</text>
+    <text x="16" y="98" class="mono">Gate -32072 (&lt; 5 ms BG-02 Human HID Preemption)</text>
+  </g>
+
+  <g transform="translate(748, 238)">
+    <rect class="card" x="0" y="0" width="336" height="118"/>
+    <text x="16" y="24" class="h2">6. Formal Verification &amp; Engineering IV&amp;V</text>
+    <text x="16" y="42" class="tam">Illustrative Spend Pool: $10B-$20B+ / yr</text>
+    <text x="16" y="62" class="body">Replaces bespoke IV&amp;V &amp; non-computable LLM Lean Slop</text>
+    <text x="16" y="80" class="body">Constructive integer proofs + 3-Persona Language Games</text>
+    <text x="16" y="98" class="mono">Gate -32924/-32935 (Proof == Production Binary)</text>
+  </g>
+
+  <!-- Convergence Wires -->
+  <path class="wire" d="M 204 356 L 204 388 L 560 388"/>
+  <path class="wire" d="M 560 356 L 560 404"/>
+  <path class="wire" d="M 916 356 L 916 388 L 560 388"/>
+
+  <!-- Unified Core Substrate -->
+  <g transform="translate(36, 404)">
+    <rect class="core" x="0" y="0" width="1048" height="92"/>
+    <text x="20" y="28" class="h2">Unified Sovereign Substrate: Affine.Earth Mounted WebDAV / FileProvider (VQZ2 CoW + 705.6 MHz Flicks)</text>
+    <text x="20" y="50" class="mono">Frozen Kernel: affine-hologram-client.m8wasm (168,987 B, ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472)</text>
+    <text x="20" y="72" class="body">Lazy Cartridges: affine-world-studio.m8wasm · affine-clinical-studio.m8wasm (2,725 B) · affine-cyber-appliance.m8wasm (1,591 B) · 0 External Float LLMs (-32520) · ZDR 11-Cell ARM64</text>
+  </g>
+
+  <!-- 4 Structural Moats Strip -->
+  <g transform="translate(36, 514)">
+    <rect class="panel" x="0" y="0" width="1048" height="82"/>
+    <text x="20" y="24" class="h2">Four Structural Moats &amp; Three Immediate Commercial Wedges</text>
+    <text x="20" y="45" class="moat">1. Zero-GPU / Zero-Float Economics   ·   2. Two-Tier Public Flourishing (PolyForm Noncommercial -> Bilateral affine.share.json)   ·   3. O(1) 25-Language Sovereignty   ·   4. GAMP 5 Doc==Exe Lockstep</text>
+    <text x="20" y="66" class="body">Wedges: [Biopharma &amp; Clinical CROs]  |  [Defense, Aerospace &amp; CT Submarine/Manufacturing CMMC 2.0]  |  [Sovereign Multilingual R&amp;D Consortia]   ·   Gate -32642 &amp; -32750 PASS</text>
+  </g>
+</svg>

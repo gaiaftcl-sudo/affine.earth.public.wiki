@@ -1,5 +1,6 @@
 ### Affine.Earth Central Wiki
 * **[[Home|Home]]**
+* **[[🚀 Category Thesis & 6-Market TAM|Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]]**
 * **[[What Is Affine.Earth|What-Is-Affine-Earth]]**
 * **[[Affy PA & Studio Cobots|Affy-PA-And-Affy-Studio-Cobots]]**
 * **[[Proposed Safety Standards (ASC-1.0)|Proposed-Cobot-And-AGI-Safety-Standards]]**

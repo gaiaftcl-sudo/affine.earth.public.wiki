@@ -27,6 +27,10 @@ Every discovery across **`04-Materials-And-Public-Flourishing/01-FDA-Therapeutic
 - **Manufacturer Probe (`-1`):** Perturbs `ANSI/ISA-95` B2MML mBOM mass balance (`COMP_A_ug + COMP_B_ug == TOTAL_MASS_ug`) -> refuted immediately (`-32916`).
 - **Regulator Probe (`+1000`):** Audits FDA Feb 3, 2026 7-element CSA assurance record & `21 CFR Part 11` seals -> zero-login offline verification via `affy game play <discovery-id>`.
 
+> [!TIP]
+> ### 🚀 Why SDOI: Six Enterprise Categories Unified on One Zero-Float Drive
+> **Probabilistic floating-point AI guesses; `Affine.Earth` proves, secures, and ships.** Read the full commercial & architectural thesis in **[[Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]]** — showing how one bit-frozen `168,987 B` kernel (`ca810c32...`) and mounted `VQZ2` WebDAV filesystem consolidates **(1) Sovereign 25-Language Cloud Drive**, **(2) GAMP 5 Clinical Trial Suite & `419,291` Public-Flourishing Candidates**, **(3) `ISA-95`/`STEP AP242` Materials & Factory Travelers**, **(4) `CivicShield` Zero-Float Cyber Appliance (`STIX 2.1` + `CMMC 2.0 OSCAL`)**, **(5) `affy hand` Embodied RPA (`< 5 ms` `BG-02`)**, and **(6) Constructive Non-Slop Proofs** under `GUI == CLI == Drive JSON` (`Gate -32906`).
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-dark.svg">
