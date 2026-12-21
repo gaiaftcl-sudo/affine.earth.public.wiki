@@ -1,44 +1,35 @@
-## Affine.Earth OS
+### Affine.Earth Master Wiki
 
-### Story
-- [**Home**](Home)
-- [**What is Affine.Earth OS**](What-Is-Affine-Earth-OS)
-- [**How we tested**](How-We-Tested)
-- [**In action**](In-Action)
-- [**Results & Scores**](Results-And-Scores)
-- [**Humanity’s Last Exam**](Humanitys-Last-Exam-Live)
-  - Local drills **3/3** · `official_hle_accuracy=null` · `HF_TOKEN` absent · `hle_local_20260721T104720Z`
-- [**ARC Prize Kaggle Live**](ARC-Prize-Kaggle-Live)
-  - Local suite **WIN** · probe **0.12** · next = **notebook** after **23:57Z UTC** · `airgap-notebooks/arc-agi-3`
-- [**ARC Prize ARC-AGI-2 Live**](ARC-Prize-AGI-2-Kaggle-Live)
-  - Local eval **172/172** · probe **0.00** · next = **notebook** after **23:57Z UTC** · `airgap-notebooks/arc-agi-2`
-- [**Kaggle ARC top-score formats**](Kaggle-ARC-Top-Score-Formats)
-- [**Kaggle ARC notebook submit**](Kaggle-ARC-Notebook-Submit)
-  - Notebooks-only · wait ≈ **23:57Z UTC** · lock kept
-- [**Exam language-game invariants**](Language-Games-Exam-Invariants)
-  - [Exam miss → reinject → closure](Exam-Miss-Reinjection-Loop)
-  - [ARC-AGI-2 language game](Language-Games-ARC-AGI-2)
-  - [ARC UI audit orchestrator](ARC-UI-Audit-Orchestrator)
-  - [ARC-AGI-3 language game](Language-Games-ARC-AGI-3)
-  - [HLE language game](Language-Games-HLE)
-- [**AGI agent execution**](AGI-Agent-Execution)
-- [**Create account (once)**](Create-Account-Signup)
+**Start Here**
+- [Home](Home)
 
-### Reference
-- [Hardest Tests](Hardest-Tests)
+**Pillar 1 · Core Substrate & ZDR**
+- [Architecture: Zero-Float M8 Substrate](Architecture-Zero-Float-M8-Substrate)
+
+**Pillar 2 · 10 SDKs, 4 SQL & MCP**
+- [SDK and SQL Master Reference](SDK-And-SQL-Master-Reference)
+- [Release Validation Test Suite](Release-Validation-Test-Suite)
+
+**Pillar 3 · Cobot, RISC & Minis**
+- [Cobot 4-Locus Autopoiesis, RISC and Minis](Cobot-4Locus-Autopoiesis-RISC-And-Minis)
+
+**Pillar 4 · vQbit WebDAV & Recovery**
+- [Sovereign vQbit WebDAV and Live Recovery](Sovereign-vQbit-WebDAV-And-Live-Recovery)
+
+**Pillar 5 · Studies & Y2K Remediation**
+- [Study 135: OpenAI ATG vs Affine UUM-8D](Study-135-OpenAI-ATG-vs-Affine-UUM8D)
+- [Y2K Float-Shear Remediation Playbook](Y2K-Float-Shear-Remediation-Playbook)
+
+**Pillar 6 · Civic Shield Defense**
+- [Civic Shield: ExploitBench-17 and Zero-Day Defense](Civic-Shield-ExploitBench17-And-ZeroDay-Defense)
+
+**Pillar 7 · Global Evals & 4K Studio**
+- [Global Evaluator Exam Matrix: AA, Vals AI, Epoch ECI and SEAL](Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL)
+- [Zero-Float 4K Video, 12-Stem, Loxi-Edit and 3D Studio](Zero-Float-4K-Video-12Stem-Loxi-And-3D-Studio)
+
+**Reference & Existing Live Docs**
+- [Fault Gate Troubleshooting](Fault-Gate-Troubleshooting)
+- [Canonical Golden Test Vectors](Canonical-Golden-Test-Vectors)
+- [Live Leaderboard](Live-Leaderboard)
 - [Getting Started](Getting-Started)
 - [FAQ](FAQ)
-- [Reports & Artifacts](Reports-And-Artifacts)
-- [Human Test Bank](Human-Verifiable-Test-Bank-and-Answers)
-- [Live Leaderboard](Live-Leaderboard) *(baseline demoted)*
-- [Upstream frameworks](Upstream-Frameworks)
-
-### ATC / OpenUSD
-- [**ATC live map (FR24-class)**](ATC-OpenUSD-Airport-App)
-  - Dark map · yellow heading sprites · live ADS-B · KJFK/EGLL zoom
-
-### Deprecated / slim
-- [Capabilities → OS page](Capabilities)
-- [Open AGI Frameworks → Agents](Open-AGI-Frameworks)
-- [Examples Cookbook](Examples-Cookbook)
-- [Third-Party Harness Reproduction](Third-Party-Harness-Reproduction)
