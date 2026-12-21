@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="FDA 21 CFR Part 11, S4 Origin Bilateral Share and Time-Boxed Regulator Inspection Room (Light)">
+  <rect width="900" height="300" rx="14" fill="#f8fafc"/>
+  <rect x="14" y="14" width="872" height="272" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="34" y="42" fill="#0f172a" font-family="ui-monospace,monospace" font-size="13.5" font-weight="700">FDA 21 CFR PART 11 · S4 BILATERAL SHARE · MULTI-SIGNOFF &amp; REGULATOR ROOM (FP=0)</text>
+  <rect x="34" y="56" width="832" height="48" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="48" y="76" fill="#1e3a8a" font-family="ui-monospace,monospace" font-size="11" font-weight="700">S4 ORIGIN GENESIS (-32891) · 6-LEVEL affine.share.json (-32892/-32893) · affine.team.json (-32898/-32902)</text>
+  <text x="48" y="94" fill="#1e40af" font-family="ui-monospace,monospace" font-size="10">0 Shared Accounts (-32876) · CoW Non-Obscuring Audit (-32877) · 0 Self-Co-Sign (-32899) · Auto-Expire Lease (-32897)</text>
+  <rect x="34" y="118" width="268" height="124" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="46" y="138" fill="#1e3a8a" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">09-FDA-Clinical-Trials/</text>
+  <text x="46" y="158" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">21 CFR §11.50/11.70 Links</text>
+  <text x="46" y="176" fill="#334155" font-family="ui-monospace,monospace" font-size="9.5">11-Zone CDISC/DIA eTMF</text>
+  <text x="46" y="194" fill="#1d4ed8" font-family="ui-monospace,monospace" font-size="9.5">eCTD v3.2.2 + v4.0 m1..m5</text>
+  <text x="46" y="214" fill="#047857" font-family="ui-monospace,monospace" font-size="9.5">Int128 Km MRSD · -32879</text>
+  <rect x="316" y="118" width="268" height="124" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="328" y="138" fill="#065f46" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">MULTI-SIGNOFF ENGINE</text>
+  <text x="328" y="158" fill="#064e3b" font-family="ui-monospace,monospace" font-size="9.5">affine.team.json Policies</text>
+  <text x="328" y="176" fill="#064e3b" font-family="ui-monospace,monospace" font-size="9.5">Distinct Human S4 Signers</text>
+  <text x="328" y="194" fill="#047857" font-family="ui-monospace,monospace" font-size="9.5">Reviewer -&gt; QA -&gt; Sponsor</text>
+  <text x="328" y="214" fill="#065f46" font-family="ui-monospace,monospace" font-size="9.5">affy team | signoff | share</text>
+  <rect x="598" y="118" width="268" height="124" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="610" y="138" fill="#4c1d95" font-family="ui-monospace,monospace" font-size="10.5" font-weight="700">10-Regulator-Room/</text>
+  <text x="610" y="158" fill="#3b0764" font-family="ui-monospace,monospace" font-size="9.5">FDA·EMA·DoD·SEC·ISO Leases</text>
+  <text x="610" y="176" fill="#3b0764" font-family="ui-monospace,monospace" font-size="9.5">Level 2 Read-Only (-32901)</text>
+  <text x="610" y="194" fill="#5b21b6" font-family="ui-monospace,monospace" font-size="9.5">expiresAtFlicks (-32897)</text>
+  <text x="610" y="214" fill="#b45309" font-family="ui-monospace,monospace" font-size="9.5">affy regulator verify-bundle</text>
+  <text x="34" y="270" fill="#475569" font-family="ui-monospace,monospace" font-size="10">CORE_WASM_SHA256: ca810c32314b... (168,987 B FROZEN) · 68/68 Courts 100.00% cov · Gate -32876..-32902</text>
+</svg>

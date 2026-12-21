@@ -22,6 +22,7 @@
 * [[12. Universal Embodied Cobots (Cars/Drones/Arms/Humanoids)|Universal-Embodied-Cobots-Vehicles-Drones-Robotics-And-Humanoids]]
 * [[13. Unified affy / vqzip CLI & Zed ACP v1|Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix]]
 * [[14. ISO/IEC 21838-2 BFO, CCO & ODK Ontologies|Ontology-Architecture-ISO21838-BFO-CCO-And-ODK-Standard]]
+* [[15. FDA 21 CFR Part 11, S4 Team Sharing & Regulator Room|FDA-21CFR-Part11-eTMF-And-eCTD-Clinical-Trial-Architecture]]
 
 ---
 
