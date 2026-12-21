@@ -36,3 +36,5 @@
 * [[Canonical Golden Vectors|Canonical-Golden-Test-Vectors]]
 
 - [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]
+
+- [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]]

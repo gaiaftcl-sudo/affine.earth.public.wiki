@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340" role="img" aria-label="Affine.Earth 25-Language Validation Language Game & Sovereign WebDAV Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="100%" stop-color="#0f213d"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="340" rx="16" fill="url(#bg)" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="36" y="46" fill="#f8fafc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="22" font-weight="700">Affine.Earth — Wittgensteinian Validation Language Games &amp; 25-Language WebDAV</text>
+  <text x="36" y="72" fill="#93c5fd" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">M8 = S4 x C4 · 705,600,000 Hz Flicks · FLOAT_OPCODES == 0 · Core .m8wasm: 168,987 B (ca810c32) · GUI == CLI == Drive JSON (-32906)</text>
+  <rect x="36" y="96" width="320" height="206" rx="12" fill="#0d1729" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="54" y="126" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="15" font-weight="700">1. 25-Language Surface</text>
+  <text x="54" y="152" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="12">Study 51 Zero-LLM Morphology</text>
+  <text x="54" y="174" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">EN · ES · FR · DE · JA · KO · ZH</text>
+  <text x="54" y="196" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">AR · HI · PT · IT · NL · TR · PL</text>
+  <text x="54" y="218" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">+ 11 More · NFC Enforced (-32931)</text>
+  <text x="54" y="248" fill="#34d399" font-family="ui-monospace,monospace" font-size="12">Zero Float LLMs (Gate -32520)</text>
+  <text x="54" y="274" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">168 KB .m8wasm &lt; 16 MiB RAM</text>
+
+  <rect x="400" y="96" width="320" height="206" rx="12" fill="#0d1729" stroke="#34d399" stroke-width="1.5"/>
+  <text x="418" y="126" fill="#34d399" font-family="ui-monospace,monospace" font-size="15" font-weight="700">2. Validation Language Game</text>
+  <text x="418" y="152" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="12">Finite Integer Witness == 0</text>
+  <text x="418" y="174" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">74/74 Core Courts (100% llvm-cov)</text>
+  <text x="418" y="196" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">Lean Slop Auditor (-32924..-32928)</text>
+  <text x="418" y="218" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">Int128 Mass Balance (-32916)</text>
+  <text x="418" y="248" fill="#38bdf8" font-family="ui-monospace,monospace" font-size="12">Abstains on Missing Proof (-32675)</text>
+  <text x="418" y="274" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">AMB-128 Sealed Every Turn</text>
+
+  <rect x="764" y="96" width="320" height="206" rx="12" fill="#0d1729" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="782" y="126" fill="#c4b5fd" font-family="ui-monospace,monospace" font-size="15" font-weight="700">3. Sovereign WebDAV Drive</text>
+  <text x="782" y="152" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="12">/Volumes/Affine.Earth (Class-2)</text>
+  <text x="782" y="174" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">RFC 4331 Quota · RFC 6578 Sync</text>
+  <text x="782" y="196" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">XXE (-32929) · 0B LOCK (-32930)</text>
+  <text x="782" y="218" fill="#cbd5e1" font-family="ui-monospace,monospace" font-size="12">09-FDA (419k) · 11-Mat · 12-Math</text>
+  <text x="782" y="248" fill="#34d399" font-family="ui-monospace,monospace" font-size="12">ARITH_FP=0 · NON_ARITH_BITCOPY=0</text>
+  <text x="782" y="274" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="11">7-Platform Native Clients</text>
+
+  <path d="M 356 198 L 400 198" stroke="url(#acc)" stroke-width="3" fill="none"/>
+  <path d="M 720 198 L 764 198" stroke="url(#acc)" stroke-width="3" fill="none"/>
+</svg>

@@ -1,3 +1,10 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/validation-language-game-25lang-webdav.svg">
+  <img alt="Affine.Earth 25-Language Validation Language Game and Sovereign WebDAV Hero" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/validation-language-game-25lang-webdav.svg" width="100%">
+</picture>
+
+> **Live Sovereign Surface (`74/74` Core Courts `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0`):** Explore [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]] and [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]] — 25-language zero-LLM Validation Language Games over hardened `RFC 4331`/`RFC 6578` Sovereign WebDAV (`/Volumes/Affine.Earth`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-dark.svg">
