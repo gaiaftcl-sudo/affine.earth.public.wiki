@@ -5,7 +5,7 @@
 > - `CORE_WASM_SHA256`: `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472` (`168,987 B`)
 > - `CLINICAL_WASM_SHA256`: `e80b7cf6d4d9a95daf0cbaad5580ba3c70682bc9f7666ee75a6b9b81e1a41f7f` (`2725 B`)
 > - `AFFY_CLI_SHA256`: `359d118c4a23da290aa2ac40b597612d99dfa13069975f4ed1c8118215374e07`
-> - `WEBDAVD_SHA256`: `651c0699a0d8f4a9ec108a3cf324d55e0381e5165c20e70b499305aedac13908`
+> - `WEBDAVD_SHA256`: `84271375dcc53cfa0e166aea14e1ea49539032cfdc384fdf06e5486d60c04c8d`
 
 | URS ID | FS ID | DS Court & Enforced Trap | 1:1 `affy` CLI Command (`-32906`) | OQ Test (`10,000 bps`) | PQ Real-PNG Evidence (`Gate -32656`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
