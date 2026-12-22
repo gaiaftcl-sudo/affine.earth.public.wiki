@@ -1,5 +1,10 @@
 # iOS `Files.app` (`AffyVQZipFileProvider`) & `Affy PA` (`#261803+`)
 
+<!-- AFFINE-DAV-CANONICAL-URL:START -->
+> **Live Sovereign HTTPS WebDAV Endpoint (Read-Only Guest Preview — Zero Install):** **`https://dav.affine.earth/`**
+> - Drop any `*.question.{md,txt,json}` file into a domain vault (Drug Discovery, Material Science, Formal Math Proofs, CAD/CFD) to generate `<stem>.answer.md` + `<stem>.receipt.json` (`AMB-128`, `FLOAT_OPCODES == 0`) right beside it.
+<!-- AFFINE-DAV-CANONICAL-URL:END -->
+
 > **TestFlight App ID:** `6846557744` (`Build #261803+`) · **ISA Audit:** `IOS_CORE_FLOAT_OPCODES == 0`, `CORELOCATION_FRAMEWORK_LINKS == 0` · **Memory Ceiling:** `<= 4.5 MiB` Jetsam-safe `NSFileProviderReplicatedExtension`
 
 ## 1. `Affy PA` (`#261803+`) — Dark & Light Sovereign Stages (`9:41` Clean Bar)

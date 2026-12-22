@@ -1,5 +1,10 @@
 # macOS 27 Finder (`Affine.Earth` Sidebar), `AffyStudioPro` & Zed `ACP`
 
+<!-- AFFINE-DAV-CANONICAL-URL:START -->
+> **Live Sovereign HTTPS WebDAV Endpoint (Read-Only Guest Preview — Zero Install):** **`https://dav.affine.earth/`**
+> - Drop any `*.question.{md,txt,json}` file into a domain vault (Drug Discovery, Material Science, Formal Math Proofs, CAD/CFD) to generate `<stem>.answer.md` + `<stem>.receipt.json` (`AMB-128`, `FLOAT_OPCODES == 0`) right beside it.
+<!-- AFFINE-DAV-CANONICAL-URL:END -->
+
 > **Mount Endpoint:** `http://Affine.Earth.local:8085/Affine.Earth/` -> `/Volumes/Affine.Earth` · **Zero Background Daemons (`Gate -32826`)** · **1:1 Mirror (Zero `.tar.gz` Stubs, `Gate -32847`)** · **Binary Audit:** `ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`
 
 ## 1. Finder `Locations` -> `Affine.Earth` (15 Canonical Roots & `RFC 4331` Quota)

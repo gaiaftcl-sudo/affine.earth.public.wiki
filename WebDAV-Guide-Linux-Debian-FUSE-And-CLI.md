@@ -1,5 +1,10 @@
 # Linux Debian 13 (`trixie` `aarch64`) FUSE3, `rclone`, Polkit & `affy` CLI
 
+<!-- AFFINE-DAV-CANONICAL-URL:START -->
+> **Live Sovereign HTTPS WebDAV Endpoint (Read-Only Guest Preview — Zero Install):** **`https://dav.affine.earth/`**
+> - Drop any `*.question.{md,txt,json}` file into a domain vault (Drug Discovery, Material Science, Formal Math Proofs, CAD/CFD) to generate `<stem>.answer.md` + `<stem>.receipt.json` (`AMB-128`, `FLOAT_OPCODES == 0`) right beside it.
+<!-- AFFINE-DAV-CANONICAL-URL:END -->
+
 > **Binary Audit (Debian 13 `aarch64`):** `/opt/affine-earth/bin/affy` (`LIMA_DEBIAN13_AFFY_ARITH_FLOAT_OPCODES == 0`) · **Package:** `/00-Apps-And-Clients/linux-debian13/affy-cobot_1.0.0_arm64.deb` · **Zero Background Daemons (`Gate -32826`)**
 
 ## 1. On-Demand `rclone` + `fusermount3` Mount (Zero `systemd` / Cron Timers)

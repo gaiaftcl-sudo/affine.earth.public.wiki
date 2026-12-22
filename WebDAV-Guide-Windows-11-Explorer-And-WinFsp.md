@@ -1,5 +1,10 @@
 # Windows 11 Explorer (`Affine.Earth` NavPane), `WinFsp` + `rclone` & `$0` MSIX
 
+<!-- AFFINE-DAV-CANONICAL-URL:START -->
+> **Live Sovereign HTTPS WebDAV Endpoint (Read-Only Guest Preview — Zero Install):** **`https://dav.affine.earth/`**
+> - Drop any `*.question.{md,txt,json}` file into a domain vault (Drug Discovery, Material Science, Formal Math Proofs, CAD/CFD) to generate `<stem>.answer.md` + `<stem>.receipt.json` (`AMB-128`, `FLOAT_OPCODES == 0`) right beside it.
+<!-- AFFINE-DAV-CANONICAL-URL:END -->
+
 > **Cross-Compiled PE32+ Zero-Float Audit:** `affy-win-x64.exe` (`10,240 B`, `WIN_PE_X64_FLOAT_OPCODES == 0`), `affy-win-arm64.exe` (`9,216 B`, `WIN_PE_ARM64_FLOAT_OPCODES == 0`), freestanding `/nodefaultlib` `KERNEL32.dll` (5 imports) + `$0` Microsoft Store `AppxManifest.xml` MSIX inside `/00-Apps-And-Clients/windows-win11/`.
 
 ## 1. Bypassing Deprecated Windows `WebClient` (50 MB Limit) With `WinFsp` + `rclone`
@@ -8,7 +13,7 @@ Microsoft's legacy Windows `WebClient` WebDAV redirector is deprecated and fails
 
 ```powershell
 # 1. Mount Affine.Earth with full 4 MiB VQZ2 streaming (no 50 MB WebClient cap)
-rclone mount :webdav: Z: --webdav-url http://127.0.0.1:8085/dav --vfs-cache-mode writes
+rclone mount :webdav: Z: --webdav-url https://dav.affine.earth/ --vfs-cache-mode writes
 
 # 2. Pin "Affine.Earth" into Windows 11 File Explorer Sidebar (HKCU CLSID A888D001)
 .\00-Apps-And-Clients\windows-win11\Install-AffineEarth-Explorer-Sidebar.cmd

@@ -1,10 +1,15 @@
-# WebDAV Visual Guide Overview (`127.0.0.1:8085/dav` · `GUI == CLI == Drive JSON`)
+# WebDAV Visual Guide Overview (`dav.affine.earth/dav` · `GUI == CLI == Drive JSON`)
+
+<!-- AFFINE-DAV-CANONICAL-URL:START -->
+> **Live Sovereign HTTPS WebDAV Endpoint (Read-Only Guest Preview — Zero Install):** **`https://dav.affine.earth/`**
+> - Drop any `*.question.{md,txt,json}` file into a domain vault (Drug Discovery, Material Science, Formal Math Proofs, CAD/CFD) to generate `<stem>.answer.md` + `<stem>.receipt.json` (`AMB-128`, `FLOAT_OPCODES == 0`) right beside it.
+<!-- AFFINE-DAV-CANONICAL-URL:END -->
 
 > **Core Kernel Lock:** `affine-hologram-client.m8wasm` (`168,987 B`, SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`, `FLOAT_OPCODES == 0`) · **Daemon Binary Audit:** `affine-vqbit-webdavd` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`) · **Screenshot Audit:** `Gate -32656` + `Gate -32750` (`OCR_PII_LEAKS == 0`)
 
 ## 1. Declarative 5-Tab Workspace Console (`Gate -32906`)
 
-Every visual control in `00-Affine-Workspace.html` (`http://127.0.0.1:8085/workspace`) renders straight from `/00-Control-Plane/workspace.ui.json` and emits sealed `.intent.json` commands with exact 1:1 `affy` CLI parity.
+Every visual control in `00-Affine-Workspace.html` (`https://dav.affine.earth/workspace`) renders straight from `/00-Control-Plane/workspace.ui.json` and emits sealed `.intent.json` commands with exact 1:1 `affy` CLI parity.
 
 ![Affine.Earth 5-Tab Declarative Workspace Console](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/screenshots/webdav/web-01-5tab-workspace-console.png)
 

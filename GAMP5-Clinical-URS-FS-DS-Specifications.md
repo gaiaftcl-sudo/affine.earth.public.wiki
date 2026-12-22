@@ -1,6 +1,24 @@
 # ISPE GAMP 5 Clinical URS, FS, DS & Integer FMEA Specifications
 
-> Auto-compiled from `Validation/gamp5-urs-rtm.manifest.json` at commit `232292e` (`0` orphan clauses · `0` IEEE-754 floats).
+<!-- AFFINE-LIVE-DRIVE-TOP-BANNER:START -->
+> ### 🌐 Affine.Earth Live Virtual Drive — Virtual Encrypted Storage, Domain Vaults & In-Context File Reasoning
+> **Mount the Live Drive (Read-Only Guest Preview — Zero Install):** **`https://dav.affine.earth/`**
+>
+> Affine.Earth replaces browser chat wrappers and heavy GPU clusters with a live deterministic virtual drive and lightweight VM substrate. Mount one HTTPS address directly into your OS file manager and work inside native folders and tools:
+>
+> 1. **Breakthrough VM & Virtual Encrypted Storage Architecture:** Sub-96 MiB immutable Linux Seed VM (`EROFS` + `dm-verity`) and `25,912 B` zero-float microkernel backed by live `HTTP 206` byte-range streaming over compressed, ciphertext-deduplicated virtual storage (`VQZ2ENC1`) — cutting multi-VM storage footprints and network transfer overhead by an order of magnitude without copying multi-gigabyte images.
+> 2. **Pre-Hydrated Scientific & Engineering Vaults:** **Drug Discovery & Therapeutics** (computational FDA candidate dossiers, clinical ISPE GAMP 5 validation pipelines, ZDR health workflows), **Material Science** (six-sector solid-state batteries, catalysts, and structural compounds), and **Formal Math Proofs & Physics** (zero-float proof courts, 10-domain formal ontologies, exact-conservation STEP AP242 CAD + Navier-Stokes CFD).
+> 3. **Live Contextual File Streaming (`*.question.{md,txt,json}` → `*.answer.md` + `*.receipt.json`):** Drop a question file into any domain directory; the zero-float runtime evaluates it against that directory's exact scientific, mathematical, or engineering lens and deposits the verified answer file and cryptographic `AMB-128` receipt right beside it.
+>
+> **Quick Connect (`https://dav.affine.earth/`):** **macOS Finder** `Cmd+K` → Guest · **Windows 11** Map Network Drive (or WinFsp fixed-disk `V:` in `/00-Apps-And-Clients/windows-win11/`) · **iOS Files** `...` → Connect to Server → Guest · **Linux** `davs://dav.affine.earth/` (`davfs2` / Files)
+>
+> **Platform Visual Setup Wikis:** [[WebDAV-Visual-Guide-Overview|Overview]] · [[WebDAV-Guide-macOS-Finder-And-Studio|macOS Finder]] · [[WebDAV-Guide-Windows-11-Explorer-And-WinFsp|Windows 11 & WinFsp]] · [[WebDAV-Guide-Linux-Debian-FUSE-And-CLI|Linux FUSE & CLI]] · [[WebDAV-Guide-iOS-Files-And-AffyPA|iOS / iPadOS Files]]
+<!-- AFFINE-LIVE-DRIVE-TOP-BANNER:END -->
+
+## Introduction — Live Virtual Drive Execution Context
+Every URS, FS, and DS requirement below executes deterministically inside the mounted **`https://dav.affine.earth/`** virtual encrypted drive (`VQZ2ENC1`, `sub-96 MiB` `EROFS + dm-verity` Linux Seed VM, `25,912 B` zero-float microkernel) with in-context `*.question.{md,txt,json}` -> `*.answer.md` + `*.receipt.json` file streaming across Drug Discovery, Material Science, and Formal Math vaults.
+
+> Auto-compiled from `Validation/gamp5-urs-rtm.manifest.json` at commit `a9f43ad` (`0` orphan clauses · `0` IEEE-754 floats).
 
 | URS ID | Statutory Source | Verbatim `MUST / SHALL` Mandate | Functional Spec (`FS` / GAMP Cat) | Integer FMEA (`S×O×D=RPN`) | Design Spec (`DS` Court & Trap) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
