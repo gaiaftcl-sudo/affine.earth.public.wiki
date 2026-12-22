@@ -30,3 +30,8 @@ affy acp --ephemeral-zdr
 - [[WebDAV-Visual-Guide-Overview]]
 - [[HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone]]
 - [[Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix]]
+
+## Live Real-DNS HTTPS Mount Verification (`v1.0.0-asc4`)
+Production macOS clients mount `https://dav.affine.earth/` (or `https://affine.earth/dav/` across all 11 TLS 1.3 edge cells) directly under **Locations -> `affine.earth`** with zero `127.0.0.1` loopback Sharepoint stubs:
+
+![macOS Finder mounted over live HTTPS DNS affine.earth/dav](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/finder-https-dns-affine-earth.png)
