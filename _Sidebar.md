@@ -1,5 +1,6 @@
 ### Affine.Earth Central Wiki
 * **[[Home|Home]]**
+* **[[🖥️ File Managers & All 8 Visual Workflows|Complete-Visual-Workflows-And-File-Managers-Showcase]]**
 * **[[🚀 Category Thesis & 6-Market TAM|Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]]**
 * **[[What Is Affine.Earth|What-Is-Affine-Earth]]**
 * **[[Affy PA & Studio Cobots|Affy-PA-And-Affy-Studio-Cobots]]**

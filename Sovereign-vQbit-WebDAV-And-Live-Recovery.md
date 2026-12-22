@@ -35,3 +35,25 @@ See also: [[Mount Affine vQbit Drive|HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iP
 - [[WebDAV-Guide-Android-And-ChromeOS]]
 - [[WebDAV-Guide-Validation-Games-FDA-Materials-Math]]
 - [[WebDAV-Guide-Team-Sharing-MultiSignoff-And-Regulators]]
+
+
+---
+
+## Living WebDAV Synthetic Kernel & Malware-Safe `.accv1` Cold USB Archiving (Courts #95–#96, `v1.0.0-asc2`)
+
+![Affine.Earth Installed Across All 5 Native OS File Managers](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/filemanagers-5os-installed-drive-showcase.png)
+
+![Affine.Earth Workspace Tab 2 — Mirrors, On-Demand Push & Cold USB Vaults](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/workspace-tab2-mirrors-usb-livingdav.png)
+
+### 1. Court #95 (`M8LivingWebDAVAgentAndTimeTravelCourt`, `-32621..-32624`, `100.00%` `llvm-cov`)
+- **Cross-Protocol Rosetta Equivalence (`-32621`):** `POST /language-invariant/mcp` and `POST /v1/chat/completions` on `:8085` materialize deterministic `AMB-128` receipts directly inside `/99-Sovereign-Vault/06-Personal-Civic-Shield-And-Logs/Endpoint-Receipts/`.
+- **External Agent Truth-Firewall & Multi-Agent Concurrency (`-32622`):** Concurrent `If-Match` ETag collisions trap `HTTP 412`; writes colliding with a human/Cobot RFC 4918 `LOCK` trap `HTTP 423`; external float agents writing unverified `.lean`, `.step`, float code, or contradictory legal clauses into `/08-Nine-Sovereign-Shields-And-Spindle-Covenant/Agent-Truth-Firewall-Workspace/` receive `HTTP 422` plus an automatic `<file>.court-feedback.json` constructive counterexample.
+- **Plan 9 Somatic `/dev` Bus & Ephemeral JIT Views:** `GET` on `/99-Sovereign-Vault/00-Control-Plane-And-Git-Backend/somatic-dev/{screen-meta,lwir-thermal,voice-epoch}.json` and `*.virtual.{oscal.json,de.md,ja.md,xpt}` synthesizes fresh zero-float state on demand (`0 B` duplicate storage).
+- **Anti-Ransomware Circuit Breaker (`-32623`) & Immutable Flicks Time-Travel (`-32624`):** High-velocity overwrite bursts freeze the session (`HTTP 423`), while `GET /dav/.snapshots/HEAD~1/...` serves exact pre-mutation CoW snapshots (`PUT`/`DELETE` blocked with `HTTP 403`; CLI: `affy dav snapshot verify`).
+
+### 2. Court #96 (`M8MirrorManagementAndSafeUSBArchiveCourt`, `-32625..-32628`, `100.00%` `llvm-cov`)
+- **Zero-Daemon On-Demand Mirrors (`-32826`):** `affy mirror push all --now` synchronizes `Mac-M4Pro`, `Lima-Debian13`, `Hetzner-11Cell`, `Hetzner-S3`, and Sovereign Git on explicit user command and updates `mirror-ledger.json`.
+- **Universal All-Drive-Type `.accv1` Cold USB Capsules (`-32625`):** Packages snapshots into inert (`chmod 0400`, `0` execute bits) lowercase-ASCII `VQZ2ENC1` shards capped at **`<= 256 MiB` (`268,435,456 B`)** — compatible with **`FAT32`, `exFAT`, `APFS`, `HFS+`, `NTFS`, `ext4`, `XFS`, `ZFS`, `Btrfs`, `SMB/NFS`, `S3`, and `UDF/ISO 9660`**.
+- **Malware-Free Export, BadUSB Trap & Bit-Rot Healing (`-32626..-32628`):** Blocks BadUSB composite HID+Storage spoofers (`-32627`), quarantines foreign `autorun.inf`/`*.lnk`/`*.scr`/`*.exe` dropped on returning USB sticks (`-32626`), heals flash bit-rot via pure-integer $GF(2^8)$ Reed-Solomon `.parity.rs64` shards (`affy backup scrub-usb`), and refuses local snapshot pruning unless post-`fsync` cold read-back passes (`-32628`).
+
+See the full illustrated end-to-end guide: [[Complete-Visual-Workflows-And-File-Managers-Showcase]]

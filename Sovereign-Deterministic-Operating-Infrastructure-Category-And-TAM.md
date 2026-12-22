@@ -62,3 +62,16 @@ Because every domain module on `Affine.Earth` shares the bit-frozen **`168,987 B
 - [[Affine-Clinical-Trial-Wasm-Suite-EDC-RTSM-RBQM-And-eCTDv4]] · [[GAMP5-Requirements-Traceability-Matrix]]
 - [[Civic-Shield-Turnkey-Cybersecurity-Appliance-CMMC20-OSCAL]] · [[Civic-Shield-WebDAV-Malware-Quarantine-And-STIX21-Attribution]]
 - [[WebDAV-Visual-Guide-Overview]] · [[Release-Validation-Test-Suite]]
+
+
+---
+
+## Enterprise Adoption Wedge #7: Zero-Rip-and-Replace "Agent Truth-Firewall" & Malware-Safe Cold USB Storage (`96/96` Courts)
+
+Enterprises do not have to replace Claude, Copilot, OpenAI, or legacy Windows/industrial software on Day 1. Mounting **`Affine.Earth`** as the working drive (`Finder`, `Windows File Explorer`, `Linux FUSE3`, `iOS Files`) wraps every legacy app and third-party AI agent inside deterministic zero-float courts:
+
+- **External Agent Truth-Firewall (`Gate -32622`):** Any external LLM or script writing into `/Agent-Truth-Firewall-Workspace/` is court-checked synchronously on `PUT` — invalid writes bounce (`HTTP 422`) with `<file>.court-feedback.json` until `Residual == 0`, while RFC 4918 `LOCK` + `If-Match` ETags stop multi-agent overwrite races (`HTTP 412`/`423`).
+- **Cross-Protocol Rosetta Auditability (`Gate -32621`):** Every `/mcp`, `/v1/chat/completions`, CLI, and WebDAV call materializes an auditable `AMB-128` receipt inside `/99-Sovereign-Vault/06-Personal-Civic-Shield-And-Logs/Endpoint-Receipts/`.
+- **Anti-Ransomware & Malware-Safe `.accv1` Cold USB Archiving (`Gates -32623..-32628`):** Instant `HTTP 423` ransomware freeze + `/.snapshots/HEAD~1/` CoW recovery + `FAT32`/`exFAT`/`APFS`/`NTFS`/`ext4`/`ZFS`-portable `<= 256 MiB` `VQZ2ENC1` capsules with $GF(2^8)$ Reed-Solomon bit-rot healing and BadUSB/`autorun.inf` airlocking.
+
+See the complete installed file-manager views and all 8 visual workflows: [[Complete-Visual-Workflows-And-File-Managers-Showcase]]
