@@ -1,11 +1,11 @@
 # ISPE GAMP 5 Bidirectional Requirements Traceability Matrix (`RTM`)
 
 > **Executable Digest Lock (`Gate -32973`):**
-> - `RELEASE_COMMIT_SHA40`: `09a7c729f5660a1d360ad99403d3877f42389dae`
+> - `RELEASE_COMMIT_SHA40`: `62246bb725c0732803a37299045aba122076e44a`
 > - `CORE_WASM_SHA256`: `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472` (`168,987 B`)
 > - `CLINICAL_WASM_SHA256`: `e80b7cf6d4d9a95daf0cbaad5580ba3c70682bc9f7666ee75a6b9b81e1a41f7f` (`2725 B`)
 > - `AFFY_CLI_SHA256`: `359d118c4a23da290aa2ac40b597612d99dfa13069975f4ed1c8118215374e07`
-> - `WEBDAVD_SHA256`: `8920518f8194a77c97511daad4ac74053c4fe4b18ca54f1af95bb112dd1ab07a`
+> - `WEBDAVD_SHA256`: `168f4b84598eae4f1fbffeb0b1126258bc2e2342305c8be02fa77d63feb773a3`
 
 | URS ID | FS ID | DS Court & Enforced Trap | 1:1 `affy` CLI Command (`-32906`) | OQ Test (`10,000 bps`) | PQ Real-PNG Evidence (`Gate -32656`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |

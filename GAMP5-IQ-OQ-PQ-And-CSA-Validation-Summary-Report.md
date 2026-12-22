@@ -1,6 +1,6 @@
 # ISPE GAMP 5 & FDA CSA (Feb 2026) IQ / OQ / PQ Validation Summary Report (`VSR`)
 
-> **GAMP 5 Release Certificate Seal:** `amb128:eb0738ada035168a2814d03c597ac08e` · **Status:** `VALIDATED_AND_LOCKED (Gate -32973 PASS)`
+> **GAMP 5 Release Certificate Seal:** `amb128:800db820777baf455dc918018e3e3645` · **Status:** `VALIDATED_AND_LOCKED (Gate -32973 PASS)`
 
 ## 1. Installation Qualification (`IQ`) — Bare-Metal Zero-Float & Zero-Bitcopy Proof
 - **Core Wasm (`affine-hologram-client.m8wasm`):** `168,987 B`, SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`, `32/32` exports, **`WASM_FLOAT_OPCODES = 0`**
