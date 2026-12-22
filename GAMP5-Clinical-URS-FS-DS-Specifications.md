@@ -18,7 +18,7 @@
 ## Introduction — Live Virtual Drive Execution Context
 Every URS, FS, and DS requirement below executes deterministically inside the mounted **`https://dav.affine.earth/`** virtual encrypted drive (`VQZ2ENC1`, `sub-96 MiB` `EROFS + dm-verity` Linux Seed VM, `25,912 B` zero-float microkernel) with in-context `*.question.{md,txt,json}` -> `*.answer.md` + `*.receipt.json` file streaming across Drug Discovery, Material Science, and Formal Math vaults.
 
-> Auto-compiled from `Validation/gamp5-urs-rtm.manifest.json` at commit `a9f43ad` (`0` orphan clauses · `0` IEEE-754 floats).
+> Auto-compiled from `Validation/gamp5-urs-rtm.manifest.json` at commit `09a7c72` (`0` orphan clauses · `0` IEEE-754 floats).
 
 | URS ID | Statutory Source | Verbatim `MUST / SHALL` Mandate | Functional Spec (`FS` / GAMP Cat) | Integer FMEA (`S×O×D=RPN`) | Design Spec (`DS` Court & Trap) |
 | :--- | :--- | :--- | :--- | :--- | :--- |

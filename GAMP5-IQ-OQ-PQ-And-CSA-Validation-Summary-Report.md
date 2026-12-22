@@ -1,6 +1,6 @@
 # ISPE GAMP 5 & FDA CSA (Feb 2026) IQ / OQ / PQ Validation Summary Report (`VSR`)
 
-> **GAMP 5 Release Certificate Seal:** `amb128:047332d05e392fdce114cc205dc1e010` · **Status:** `VALIDATED_AND_LOCKED (Gate -32973 PASS)`
+> **GAMP 5 Release Certificate Seal:** `amb128:eb0738ada035168a2814d03c597ac08e` · **Status:** `VALIDATED_AND_LOCKED (Gate -32973 PASS)`
 
 ## 1. Installation Qualification (`IQ`) — Bare-Metal Zero-Float & Zero-Bitcopy Proof
 - **Core Wasm (`affine-hologram-client.m8wasm`):** `168,987 B`, SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`, `32/32` exports, **`WASM_FLOAT_OPCODES = 0`**
@@ -22,6 +22,6 @@
 | `clin-03-rtsm-boin-dose.png` | `2880x1800` | `1,320,558 B` | `248` (`>= 64`) | `5010` | `0` | `0bb5f042c6092ae6…` |
 | `clin-04-econsent-25lang-epro.png` | `2880x1800` | `1,218,994 B` | `251` (`>= 64`) | `6158` | `0` | `d714deab1d022eaf…` |
 | `clin-05-safety-e2br3-clock.png` | `2880x1800` | `1,282,368 B` | `252` (`>= 64`) | `5152` | `0` | `67237d6ce01f14a0…` |
-| `clin-06-rbqm-dia-etmf.png` | `2880x1800` | `1,397,952 B` | `252` (`>= 64`) | `4476` | `0` | `6d9f59c23ec2604d…` |
+| `clin-06-rbqm-dia-etmf.png` | `2880x1800` | `1,394,750 B` | `252` (`>= 64`) | `4479` | `0` | `4f5db391835059a7…` |
 | `clin-07-cdisc-ectdv4-publisher.png` | `2880x1800` | `1,344,584 B` | `249` (`>= 64`) | `4721` | `0` | `88130df9e4e5b206…` |
 | `clin-08-gamp5-rtm-binder.png` | `2880x1800` | `1,356,437 B` | `251` (`>= 64`) | `5286` | `0` | `57959b25a6402cba…` |

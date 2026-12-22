@@ -24,11 +24,11 @@ Affine.Earth replaces browser chat wrappers and heavy GPU clusters with a live d
 - **Live Contextual File Streaming (`Drop a Question File -> Get an Answer File in Place`):** Dropping any `*.question.{md,txt,json}` file into a regulated or scientific domain folder evaluates the problem under that folder's exact invariant lens and atomically deposits `<stem>.answer.md` and `<stem>.receipt.json` (`AMB-128`) right beside it.
 
 > **Automated Doc == Executable Release Lock (`Gate -32973 == PASS`)**
-> - **Release Git Commit:** `a9f43ad7088a4e5ca454fe2f52d2abea5be9ce1a` (`a9f43ad`)
+> - **Release Git Commit:** `09a7c729f5660a1d360ad99403d3877f42389dae` (`09a7c72`)
 > - **Core Kernel `.m8wasm` (Bit-Frozen):** `168,987 B` · SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472` (`WASM_FLOAT_OPCODES == 0`)
 > - **Clinical Studio `.m8wasm`:** `2725 B` · SHA-256 `e80b7cf6d4d9a95daf0cbaad5580ba3c70682bc9f7666ee75a6b9b81e1a41f7f` (`12/12` exports, `WASM_FLOAT_OPCODES == 0`)
 > - **`affy` CLI Binary (macOS arm64):** SHA-256 `359d118c4a23da290aa2ac40b597612d99dfa13069975f4ed1c8118215374e07` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`)
-> - **`affine-vqbit-webdavd` Daemon:** SHA-256 `c771acc7b8a837290f79e9ab38634cc0f384e6cb9777bc58c5de524c877fe3c5` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`)
+> - **`affine-vqbit-webdavd` Daemon:** SHA-256 `8920518f8194a77c97511daad4ac74053c4fe4b18ca54f1af95bb112dd1ab07a` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`)
 
 ## 1. Software Categorization (ISPE GAMP 5 Second Edition)
 
