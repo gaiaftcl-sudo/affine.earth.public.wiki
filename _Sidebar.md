@@ -31,6 +31,9 @@
 * [[20. DOM_01..DOM_10 BFO/CCO Ontology & 100+ Studies|DOM-01-To-DOM-10-Zero-Loss-Ontology-And-100-Studies]]
 * [[21. Nine Sovereign Shields, Health & LLVM Red-Team|Nine-Sovereign-Shields-Spindle-Covenant-And-LLVM-RedTeam]]
 * [[22. M8-AC1/M8-ADF OpenUSD 26.08 & 160-ISO Translate|M8-AC1-M8-ADF-Cinematic-OpenUSD-And-160-ISO-Auto-Translate]]
+* [[23. Universal Drop-to-Answer Oracle (Court #92)|Universal-Drop-To-Answer-Validated-Reasoning-Oracle]]
+* [[24. Zero-Float Navier-Stokes CFD & B-Rep CAD (Court #93)|Navier-Stokes-Zero-Float-CFD-And-BRep-CAD-Studio]]
+* [[25. Synchronous WebDAV Drop-to-Finish (Court #94)|WebDAV-Drop-To-Finish-Synchronous-Completion-Engine]]
 
 ---
 
