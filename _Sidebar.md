@@ -71,3 +71,4 @@
 * [[Seed Linux OS (Drones, Robotics & Shared VMs)|Affine-Seed-Linux-OS-For-Drones-Robotics-SBCs-And-Shared-VM-Stacks]]
 
 - [Corporate MoE: Commercial Markets, SKUs & Unit Economics](Corporate-MoE-Commercial-Markets-SKUs-And-Unit-Economics)
+- [Corporate MoE: SOTP Valuation & Dual-Class Capital Discipline](Corporate-MoE-SOTP-Valuation-And-Capital-Discipline)

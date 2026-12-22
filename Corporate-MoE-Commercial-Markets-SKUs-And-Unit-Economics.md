@@ -28,3 +28,6 @@
 - **6-Test Real HTTPS DNS WebDAV E2E Suite:** `zsh scripts/verify_real_https_dns_webdav_e2e.zsh`
 - **Interactive Integer Unit-Economics Explorer:** Open `/13-Corporate-MoE-Commercial-Ventures-And-Unit-Economics/00-Affine-Commercial-TCO-Studio.html` on the mounted `Affine.Earth` drive.
 - **Court #101 & RFC-3986 DNS Normalizer Verification:** `swift test --filter M8CorpMoECommercialSKUClosureTests`
+
+## 5. Dual-Class Capital Discipline & SOTP Floor (`Court #102`)
+See [Corporate MoE: Sum-of-the-Parts Valuation & Dual-Class Capital Discipline](Corporate-MoE-SOTP-Valuation-And-Capital-Discipline).
