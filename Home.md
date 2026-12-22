@@ -1,184 +1,95 @@
-<!-- AFFINE-LIVE-DRIVE-TOP-BANNER:START -->
-> ### 🌐 Affine.Earth Live Virtual Drive — Virtual Encrypted Storage, Domain Vaults & In-Context File Reasoning
-> **Mount the Live Drive (Read-Only Guest Preview — Zero Install):** **`https://dav.affine.earth/`**
+# Affine.Earth — The Zero-Float Sovereign Compute & Cobot Operating Substrate
+
+![Swift 6.4](https://img.shields.io/badge/Core-Swift_6.4_%2B_C11-orange) ![Zero Float](https://img.shields.io/badge/ARITH__FLOAT__OPCODES-0-brightgreen) ![Boot ISO](https://img.shields.io/badge/UEFI_ISO-8.7_MiB_dm--verity-blue) ![Python](https://img.shields.io/badge/Python_Runtime-0%25-success) ![Courts](https://img.shields.io/badge/Verified_Courts-151_Courts_100%25_cov-blueviolet)
+
+**Pure Swift 6.4 & C11 · `ARITH_FLOAT_OPCODES == 0` (Hardware-Enforced) · `8.7 MiB` Bootable Cloud · `1.75 MiB` Micro-Containers · Bit-Exact Causal Replay Across `ARM64`, `x86_64` & `WebAssembly`**
+
+> **Why This Exists:** Modern AI, simulation, and cloud stacks burn tens of kilowatts on GPU racks, ship gigabyte-scale Linux containers riddled with shell CVEs, and rely on IEEE-754 floating-point approximations that drift across batch sizes and hardware revisions.
 >
-> Affine.Earth replaces browser chat wrappers and heavy GPU clusters with a live deterministic virtual drive and lightweight VM substrate. Mount one HTTPS address directly into your OS file manager and work inside native folders and tools:
->
-> 1. **Breakthrough VM & Virtual Encrypted Storage Architecture:** Sub-96 MiB immutable Linux Seed VM (`EROFS` + `dm-verity`) and `25,912 B` zero-float microkernel backed by live `HTTP 206` byte-range streaming over compressed, ciphertext-deduplicated virtual storage (`VQZ2ENC1`) — cutting multi-VM storage footprints and network transfer overhead by an order of magnitude without copying multi-gigabyte images.
-> 2. **Pre-Hydrated Scientific & Engineering Vaults:** **Drug Discovery & Therapeutics** (computational FDA candidate dossiers, clinical ISPE GAMP 5 validation pipelines, ZDR health workflows), **Material Science** (six-sector solid-state batteries, catalysts, and structural compounds), and **Formal Math Proofs & Physics** (zero-float proof courts, 10-domain formal ontologies, exact-conservation STEP AP242 CAD + Navier-Stokes CFD).
-> 3. **Live Contextual File Streaming (`*.question.{md,txt,json}` → `*.answer.md` + `*.receipt.json`):** Drop a question file into any domain directory; the zero-float runtime evaluates it against that directory's exact scientific, mathematical, or engineering lens and deposits the verified answer file and cryptographic `AMB-128` receipt right beside it.
->
-> **Quick Connect (`https://dav.affine.earth/`):** **macOS Finder** `Cmd+K` → Guest · **Windows 11** Map Network Drive (or WinFsp fixed-disk `V:` in `/00-Apps-And-Clients/windows-win11/`) · **iOS Files** `...` → Connect to Server → Guest · **Linux** `davs://dav.affine.earth/` (`davfs2` / Files)
->
-> **Platform Visual Setup Wikis:** [[WebDAV-Visual-Guide-Overview|Overview]] · [[WebDAV-Guide-macOS-Finder-And-Studio|macOS Finder]] · [[WebDAV-Guide-Windows-11-Explorer-And-WinFsp|Windows 11 & WinFsp]] · [[WebDAV-Guide-Linux-Debian-FUSE-And-CLI|Linux FUSE & CLI]] · [[WebDAV-Guide-iOS-Files-And-AffyPA|iOS / iPadOS Files]]
-<!-- AFFINE-LIVE-DRIVE-TOP-BANNER:END -->
+> **Affine Cobot OS** executes exact rational `M8 = S4 x C4` integer state transitions strictly inside commodity CPU general-purpose registers (`CPACR_EL1.FPEN = 0` on ARM64; `CR0.EM = 1` on x86_64)—delivering deterministic reasoning, multi-physics digital twins, photorealistic live media projections, and `4,096` isolated micro-sandboxes inside `68 MiB` of RAM on CPUs you already own.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/validation-language-game-25lang-webdav.svg">
-  <img alt="Affine.Earth 25-Language Validation Language Game and Sovereign WebDAV Hero" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/validation-language-game-25lang-webdav.svg" width="100%">
-</picture>
+---
 
-> **Live Sovereign Surface (`150` Architectural Courts · `100.00%` `llvm-cov` · `FLOAT_OPCODES == 0` · `NON_ARITH_BITCOPY == 0` · `Gate -32656/-32750` Verified Real PNGs):** Explore **[[Universal-K8s-OCI-Multimodal-Worlds-And-Triad-Players-Courts-137-150]]** (`https://affine.earth/play/` + `https://affine.earth/v2/`), **[[Complete-Visual-Workflows-And-File-Managers-Showcase]]**, [[Universal-Drop-To-Answer-Validated-Reasoning-Oracle]], [[Navier-Stokes-Zero-Float-CFD-And-BRep-CAD-Studio]], [[WebDAV-Drop-To-Finish-Synchronous-Completion-Engine]], [[DOM-01-To-DOM-10-Zero-Loss-Ontology-And-100-Studies]], [[Nine-Sovereign-Shields-Spindle-Covenant-And-LLVM-RedTeam]], [[M8-AC1-M8-ADF-Cinematic-OpenUSD-And-160-ISO-Auto-Translate]], [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]], [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]], and our **Visual Walkthroughs** ([[WebDAV-Visual-Guide-Overview]]) — Living WebDAV Synthetic Kernel (`-32621..-32624`), Malware-Safe `.accv1` Cold USB & On-Demand Mirrors (`-32625..-32628`), 25-Core / 160-ISO Validation Language Games over `/Volumes/Affine.Earth`, and Universal Per-User `/99-Sovereign-Vault/` Ring-3 isolation (`-32607..-32609`), locked to the bit-frozen **`168,987 B`** `.m8wasm` kernel (`ca810c32...`).
+## 1. Don't Trust Our Deck — Verify Every Claim on Your Laptop in 60 Seconds
 
-### Live 25-Language Holographic WebDAV Projection (`Gate -32941` Observer-Independence)
+No NDA. No account sign-up. No Docker daemon or GPU required. Run our read-only POSIX clean-room audit from `/tmp` on macOS or Linux:
 
-![Affine.Earth 4-Language Live Projection Strip en de ja grc](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/screenshots/webdav/hero-01-dav-4lang-en-de-ja-grc-strip.png)
-
-Flipping `affy lang set <bcp47>` projects the entire mounted `/Volumes/Affine.Earth` filesystem across **25 Study 51 natural languages** in real time while preserving the exact `AMB-128` `VQZ2` physics hash (`Mutation Delta == 0`) and keeping regulatory wire filenames (`index.xml`, `ts.xpt`, `define.xml`, `crystal.cif`, `b2mml-mbom.xml`, `part.step`) 100% immutable (`Gate -32942`):
-
-| Study 51 Locale | `09-FDA-Clinical-Trials` | `11-Materials-And-Public-Flourishing` | `12-Sovereign-Math-Proofs` | Physics `AMB-128` Delta |
-|---|---|---|---|---|
-| **`en` (English)** | `09-FDA-Clinical-Trials` | `11-Materials-And-Public-Flourishing` | `12-Sovereign-Math-Proofs` | `0` (Canonical) |
-| **`de` (Deutsch)** | `09-FDA-Klinische-Studien` | `11-Werkstoffe-Und-Gemeinwohl` | `12-Souveräne-Mathematik-Beweise` | `0` (Invariant) |
-| **`ja` (日本語)** | `09-FDA-臨床試験` | `11-材料科学と公共繁栄` | `12-主権数学証明` | `0` (Invariant) |
-| **`grc` (Ἀρχαία Ἑλληνική)** | `09-FDA-Κλινικαί-Δοκιμαί` | `11-Ὕλη-καὶ-Κοινὴ-Εὐδαιμονία` | `12-Ἀποδείξεις-Μαθηματικαί` | `0` (Invariant) |
-
-### Playable 4-Move `vQbit` Validation Language Game (`Gate -32935..-32939`)
-
-![Affine.Earth Playable 3-Persona Validation Language Game Arena](https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/screenshots/webdav/hero-02-validation-game-3persona.png)
-
-Every discovery across **`04-Materials-And-Public-Flourishing/01-FDA-Therapeutic-Portfolio-419291/`** (`419,291` candidates), **`11-Materials-And-Public-Flourishing/`** (`172` unique materials), and **`12-Sovereign-Math-Proofs/`** (`936` constructive proofs) embeds a live `00-Validation-Language-Game/` folder where three adversarial personas probe the exact integer physics laws (baseline `Residual == 0`, non-vacuity proven):
-- **Scientist Probe (`+1`):** Perturbs exact `Int128` dosing/stoichiometry/witness invariants -> refuted immediately (`-32863` / `-32916` / `-32924`).
-- **Manufacturer Probe (`-1`):** Perturbs `ANSI/ISA-95` B2MML mBOM mass balance (`COMP_A_ug + COMP_B_ug == TOTAL_MASS_ug`) -> refuted immediately (`-32916`).
-- **Regulator Probe (`+1000`):** Audits FDA Feb 3, 2026 7-element CSA assurance record & `21 CFR Part 11` seals -> zero-login offline verification via `affy game play <discovery-id>`.
-
-> [!TIP]
-> ### 🚀 Why SDOI: Six Enterprise Categories Unified on One Zero-Float Drive
-> **Probabilistic floating-point AI guesses; `Affine.Earth` proves, secures, and ships.** Read the full commercial & architectural thesis in **[[Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]]** — showing how one bit-frozen `168,987 B` kernel (`ca810c32...`) and mounted `VQZ2` WebDAV filesystem consolidates **(1) Sovereign 25-Language Cloud Drive**, **(2) GAMP 5 Clinical Trial Suite & `419,291` Public-Flourishing Candidates**, **(3) `ISA-95`/`STEP AP242` Materials & Factory Travelers**, **(4) `CivicShield` Zero-Float Cyber Appliance (`STIX 2.1` + `CMMC 2.0 OSCAL`)**, **(5) `affy hand` Embodied RPA (`< 5 ms` `BG-02`)**, and **(6) Constructive Non-Slop Proofs** under `GUI == CLI == Drive JSON` (`Gate -32906`).
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-light.svg">
-    <img alt="Affine.Earth Universal Unified Manifold (M8 = S4 x C4) vs Floating-Point Drift" src="https://raw.githubusercontent.com/wiki/gaiaftcl-sudo/affine.earth.public/assets/hero-dikw-m8-manifold-dark.svg" width="920">
-  </picture>
-</div>
-
-<h3 align="center">Affine.Earth — Zero-Float <code>M8 = S4 × C4</code> Substrate, <code>Affy PA</code> &amp; <code>Affy Studio</code> Cobots · <code>ASC-1.0</code></h3>
-
-<p align="center">
-  <code>Core SDK Kernel: 168,987 B (SHA ca810c32314b...)</code> · <code>Lazy Cartridge: 11292 B (25/25, 271b700144b2...)</code> · <code>705,600,000 Hz Flicks</code> · <code>BG-02 (&lt; 5 ms Human Yield)</code> · <code>100.00% llvm-cov</code> · <code>AMB-128 Sealed</code>
-</p>
-
-> [!IMPORTANT]
-> **Dual-Cartridge Zero-Float Architecture (`Gate -32501`):** All 10 external SDK/MCP packages and 4 ACID SQL database extensions execute the bit-frozen `168,987 B` **`affine-hologram-client.m8wasm`** kernel (`FLOAT_OPCODES == 0`), while on-demand 4K media, 12-stem audio, Sovereign `STEP AP242` CAD, 3-root WebDAV hydration, and global evaluator/AECI pacing courts late-load via **`affine-world-studio.m8wasm`** (`25/25` exports) across `Affy PA` (iPhone), `Affy Studio` (macOS/Linux), and 11 bare-metal ZDR cells.
-
-## Architectural Portal
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>1. Flagship Specifications &amp; Safety Standards</h4>
-      <ul>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/What-Is-Affine-Earth"><b>What Is Affine.Earth</b></a> — Zero-float <code>vQbit</code> <code>M8 = S4 x C4</code> substrate &amp; Dec 2026 Pretraining-Loss-vs-<code>AECI</code> decoupling proof.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Affy-PA-And-Affy-Studio-Cobots"><b>Affy PA &amp; Affy Studio Cobots</b></a> — Unified <code>64B</code> LLVM <code>IOSurface</code> passthrough across iPhone, Mac &amp; Linux, <code>M8FT</code> sync &amp; zero-access <code>Cobot Minis</code>.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Proposed-Cobot-And-AGI-Safety-Standards"><b>Proposed Safety Standards (ASC-1.0 &amp; GATE-SAGI-1.0)</b></a> — 8 hardware-enforced Cobot gates (<code>&lt; 5 ms</code> <code>BG-02</code>) + 7-gate falsifiable Superhuman AGI &amp; <code>AECI &gt;= 300</code> pacing.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Release-Validation-Test-Suite"><b>Release Validation Test Suite</b></a> — Reproducible CLI &amp; disassembly proofs across every SDK, SQL engine, WebDAV &amp; CAD route.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>2. Core Substrate, SDKs, WebDAV &amp; CAD</h4>
-      <ul>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Architecture-Zero-Float-M8-Substrate"><b>Zero-Float M8 Substrate</b></a> — 32-byte <code>VQbit</code> registers, <code>BigRat</code>, Wildberger Quadrance &amp; 11-cell ZDR mesh.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/SDK-And-SQL-Master-Reference"><b>10-SDK, MCP &amp; 4-SQL Master Matrix</b></a> — Python, R, Excel, JS/TS, MCP, Rust, Go, Java, C# + Postgres, DuckDB, T-SQL &amp; Oracle.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Sovereign-vQbit-WebDAV-And-Live-Recovery"><b>vQbit 3-Root WebDAV &amp; iPhone Drive</b></a> — <code>/dav/live</code>, <code>/dav/snapshots</code>, <code>/dav/fleet/cell-01..11</code>, iOS <code>Files.app</code> (<code>&lt;= 4.5 MiB</code>) &amp; <code>-32632</code> kill-switch.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Sovereign-Zero-Float-CAD-STEP-AP242-And-GD-T-Engine"><b>Sovereign Zero-Float CAD &amp; GD&amp;T</b></a> — Exact nanometer B-Rep, <code>Euler-Poincare == 0</code>, ISO-286 stacks, <code>STEP AP242</code> / <code>DXF</code> / <code>OpenUSD</code> &amp; <code>BenchCAD 2.1</code>.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>3. Civic Shield, Shear Studies &amp; Remediation</h4>
-      <ul>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Civic-Shield-ExploitBench17-And-ZeroDay-Defense"><b>Civic Shield &amp; ExploitBench-17</b></a> — 17-flag V8/renderer kill-chain breaker, zero-<code>Float64</code> NaN-box immunity &amp; <code>S4</code> packet shield.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Study-135-OpenAI-ATG-vs-Affine-UUM8D"><b>Study 135: OpenAI ATG Autopsy</b></a> — Jan 27, 2026 priority (<code>+319d</code> lead) &amp; 2-adic proof against planar <code>1 + 1/sqrt(2)</code> wire bounds.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Y2K-Float-Shear-Remediation-Playbook"><b>Y2K Float-Shear Remediation</b></a> — Streaming <code>O(1)</code> AST detector &amp; codemods for <code>F1..F5</code> IEEE-754 defects.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Cobot-4Locus-Autopoiesis-RISC-And-Minis"><b>4-Locus Autopoiesis, RISC &amp; Minis</b></a> — <code>DFlash-16</code> 12-opcode loop, Telestrator &amp; unified same-register emergent duplex.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>4. Global Evaluators, 4K Studio &amp; Evidence</h4>
-      <ul>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Global-Evaluator-Exam-Matrix-AA-Vals-Epoch-SEAL"><b>Global Evaluator Exam Matrix</b></a> — Artificial Analysis (<code>Stirrup</code> v5.1, <code>AA-Omniscience v1.1</code>, <code>Cyber</code>), Vals AI, Epoch <code>ECI</code>/<code>AECI</code> &amp; Kaggle <code>BenchCAD 2.1</code>.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Zero-Float-4K-Video-12Stem-Loxi-And-3D-Studio"><b>4K Video, 12-Stem, Loxi-Edit &amp; 3D Studio</b></a> — <code>[0.1s]</code> Flicks 64-shot timeline, <code>Residual == 0</code> stem separation, <code>3D-JEPA</code> &amp; <code>/v1/decisions</code>.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Results-And-Scores"><b>Results &amp; Scores</b></a> · <a href="/gaiaftcl-sudo/affine.earth.public/wiki/How-We-Tested"><b>How We Tested</b></a> · <a href="/gaiaftcl-sudo/affine.earth.public/wiki/In-Action"><b>In Action</b></a> — Sealed Day-1 Lima <code>.m8proof.json</code> receipts.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone"><b>How-To: Mount Affine vQbit Drive</b></a> — Finder (<code>:8085/dav/</code>), Linux <code>davfs2</code>/GVFS &amp; native iOS <code>Files.app</code>.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Industry-Fork-Benchmarks-Before-And-After"><b>10 Industry Forks: Before &amp; After</b></a> — Permissive MIT/Apache-2.0/BSD-3 float-drift autopsies (<code>Boltz</code>, <code>pymatgen</code>, <code>three.js</code>, <code>build123d</code>, <code>Orekit</code>, <code>Strata</code>, <code>Lean</code>, <code>RustQuant</code>, <code>blnk/gonum</code>, <code>cmdstanr</code>).</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Affy-CLI-Text-Cobot-VQZip-And-ACP-IDE-Matrix"><b>13. Unified affy / vqzip CLI &amp; Zed ACP v1</b></a> — Zero-float terminal Cobot, <code>4 MiB</code> <code>VQZ2</code> Git LFS filter, 10-SDK manager, native Zed/JetBrains <code>ACP v1</code> (<code>Gate -32837</code>) &amp; 7 vendor package targets.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/Ontology-Architecture-ISO21838-BFO-CCO-And-ODK-Standard"><b>14. ISO/IEC 21838-2 (BFO), CCO &amp; ODK Ontologies</b></a> — Canonical <code>08-Ontologies/</code> folder standard, offline <code>catalog-v001.xml</code>, <code>SSSOM</code> crosswalks &amp; <code>Gate -32872</code> <code>owl:rational</code> zero-float OWL2 profile.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/FDA-21CFR-Part11-eTMF-And-eCTD-Clinical-Trial-Architecture"><b>15. FDA 21 CFR Part 11, S4 Team Sharing &amp; Regulator Room</b></a> — 11-Zone eTMF, eCTD v3.2.2/v4.0, 6-level bilateral <code>affine.share.json</code>, role-separated <code>affine.team.json</code> multi-signoff &amp; <code>expiresAtFlicks</code> regulator leases.</li>
-        <li><a href="/gaiaftcl-sudo/affine.earth.public/wiki/CLI-And-Workspace-UI-Guided-Manual"><b>16. Declarative Drive-JSON Control Plane &amp; 5-Tab Workspace</b></a> — Strict <code>GUI == CLI == Drive JSON</code> isomorphism (<code>Gate -32906</code>), <code>/00-Control-Plane/</code> intent spool &amp; contextual CoW Wiki guides.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## Dual-Cartridge & Unified LLVM Passthrough Topology
-
-```mermaid
-%%{init: {'theme': 'neutral'}}%%
-flowchart LR
-    accTitle: Affine.Earth Dual-Cartridge & LLVM IOSurface Zero-Float Architecture
-    accDescr: Shows Swift 6.4 uum8d-zero compiling into the frozen 168,987 B core SDK .m8wasm, the lazy World Studio RISC cartridge, and the 64B LLVM IOSurface passthrough across Affy PA, Affy Studio, Linux, 10 SDKs, and 4 SQL engines.
-
-    subgraph KERNEL["Sovereign Swift 6.4 Core (FLOAT_OPCODES == 0)"]
-        U["<b>uum8d-zero</b><br/>M8 = S4 x C4 · 705.6 MHz Flicks<br/>100.00% llvm-cov · AMB-128"]
-        W1["<b>affine-hologram-client.m8wasm</b><br/>168,987 B Frozen (ca810c32314b...)"]
-        W2["<b>affine-world-studio.m8wasm</b><br/>Lazy RISC Cartridge (25/25)"]
-        LV["<b>64B LLVM IOSurface Passthrough</b><br/>m8_llvm_nuplex_passthrough_forge_60hz"]
-        U --> W1
-        U --> W2
-        U --> LV
-    end
-
-    subgraph POLY["10 External SDKs & 4 ACID SQL Courts"]
-        SDK["<b>Python · R · Excel · JS/TS · MCP</b><br/><b>Rust · Go · Java · C# · GH Action</b>"]
-        SQL["<b>PostgreSQL · DuckDB</b><br/><b>SQL Server CLR · Oracle OJVM</b><br/>Split-Sweep Residual == 0"]
-    end
-
-    subgraph SURFACES["Unified Sovereign Surfaces"]
-        APP["<b>Affy PA (iPhone) &amp; Affy Studio (Mac/Linux)</b><br/>Identical 3D LocAvatar + S4 HUD<br/>&lt; 5 ms BG-02 Emergent Duplex"]
-        DAV["<b>3-Root vQbit WebDAV &amp; Sovereign CAD</b><br/>/live · /snapshots · /fleet/cell-01..11<br/>STEP AP242 · GD&amp;T · iOS Files.app"]
-        EVAL["<b>Civic Shield &amp; 7-Gate SAGI-1.0</b><br/>ExploitBench-17 · /v1/decisions<br/>AA Stirrup · AECI · BenchCAD 2.1"]
-    end
-
-    W1 --> SDK
-    W1 --> SQL
-    LV --> APP
-    W2 --> DAV
-    W2 --> EVAL
-
-    classDef coreBox fill:#dbeafe,stroke:#1d4ed8,stroke-width:2px,color:#1e3a8a
-    classDef sdkBox fill:#fef3c7,stroke:#d97706,stroke-width:1.5px,color:#78350f
-    classDef surfBox fill:#dcfce7,stroke:#15803d,stroke-width:2px,color:#14532d
-
-    class U,W1,W2,LV coreBox
-    class SDK,SQL sdkBox
-    class APP,DAV,EVAL surfBox
+```sh
+cd /tmp && curl -fsSL https://affine.earth/verify-60sec.sh | sh
 ```
 
-- **Pillar 17 — Sovereign Constructive Math Proofs vs. Lean Slop:** [[Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]
-- **Pillar 18 — Wittgensteinian Validation Language Games & 25-Language WebDAV:** [[Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]]
-- **Pillar 19 — Sovereign Ecosystem Addendum (WebMCP, DAG Royalties, Edge Sensors & Cold Recovery):** [[Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]]
-- **Visual Walkthroughs (Gate `-32656` / `-32750` Verified Real PNGs):** [[WebDAV-Visual-Guide-Overview]] · [[WebDAV-Guide-macOS-Finder-And-Studio]] · [[WebDAV-Guide-iOS-Files-And-AffyPA]] · [[WebDAV-Guide-Linux-Debian-FUSE-And-CLI]] · [[WebDAV-Guide-Windows-11-Explorer-And-WinFsp]] · [[WebDAV-Guide-Android-And-ChromeOS]] · [[WebDAV-Guide-Validation-Games-FDA-Materials-Math]] · [[WebDAV-Guide-Team-Sharing-MultiSignoff-And-Regulators]]
+**What your own machine independently verifies in under a minute (`5/5 [VERIFIED]`):**
+1. **Sovereign VFS OCI/Docker Registry (`/v2/`):** Handshakes live with `https://affine.earth/v2/` (`Docker-Distribution-Api-Version: registry/2.0`, `X-Zero-Float-Opcodes: 0`).
+2. **Hardware Disassembly (`0` Float Instructions):** Downloads our static micro-container daemon and runs your local `llvm-objdump` / `objdump` to verify **`0` IEEE-754 floating-point opcodes**.
+3. **`8.7 MiB` `dm-verity` Bootable UEFI Cloud ISO:** Verifies `HTTP 206` byte-range streaming on the `9,117,696-byte` dual-arch (`ARM64` + `x86_64`) bare-metal/KVM appliance image.
+4. **`4,096` Isolated Cells (`64 × 64` Topology):** Compiles `study129_cell_bench.c` locally with `-mgeneral-regs-only` and verifies exact `S4` norm conservation (`Residual == 0`, anti-DCE checksum `0x39ae7bdb69b8bc4c`).
+5. **Drop-In OpenAI (`/v1`) & Mathematical MCP Court:** Queries our live zero-data-retention inference and formal verification endpoints.
 
-## 3-Ring $S^4$ Role-Lens Isolation & Public Flourishing Architecture (Courts #79–#81)
+---
 
-Every `Affine.Earth` mount enforces deterministic 3-Ring `$S^4$` scope partitioning (`M8WebDAVScopeFilterAndNonEmptyHydrationCourt` & `M8SovereignFinalCutoverAndLensCourt`, Gates `-32951..-32956`) with **zero empty skeleton folders** and strict `GUI == CLI == Drive JSON` parity (`affy vault view-as <customer|team|regulator|chairman>`):
+## 2. See & Play It Live in Your Browser (Zero Install)
 
-| Ring | Mounted Roots | Who Sees It | Key Contents |
+| Live Experience | What You Will See | Launch |
+| :--- | :--- | :--- |
+| **World-0: Thames & Sound Storm-Surge Rescue + VFS Cartridge Switcher** | Real-time symplectic Arakawa-C hurricane surge + 8 autonomous `S4` Rescue Cobots + Court `#149` VFS Cartridge Switcher (`thames-surge-rescue`, `orbital-salvage-dock`, `cobot-fab-and-stage`) with exact double-entry `.m8inv` mass conservation. Press **`[G]`** to watch IEEE-754 float physics shear into the seawall while Affine conserves mass to `0 mm / 0 g` drift. | **[Play Live in Browser](https://affine.earth/play/)** |
+| **Live Sovereign Virtual Drive (`https://dav.affine.earth/`)** | Mount one HTTPS WebDAV drive directly into macOS Finder, Windows 11 Explorer, iOS Files, or Linux `davfs2` — zero install, 419,291 computational FDA dossiers, 172 materials, 936 constructive proofs, and live `*.question.md` streaming. | **[Mount Drive Guide](./HowTo-Mount-Affine-vQbit-Drive-Mac-Linux-iPhone)** |
+| **RPN Affine Quantum-State Calculator** | Interactive browser verifier for exact rational `S4 x C4` rotor composition and norm conservation. | **[Open Calculator](https://affine.earth/language-game/calculator.html)** |
+
+<p align="center">
+  <img alt="Affine.Earth One-Way State to Projection Diode Architecture" src="https://raw.githubusercontent.com/gaiaftcl-sudo/affine.earth.public/main/docs/assets/affine-one-way-projection-diode.svg" width="920">
+</p>
+
+---
+
+## 3. Infrastructure & SWaP Economics: Incumbent Stack vs. Affine Cobot OS
+
+*Measured baseline figures below were captured on `Mac16,6` (M4 Pro) and bare-metal/KVM `aarch64` & `x86_64` Linux `6.12` production cells (`v1.0.3`, `11/11` European edge nodes live); third-party timings typically vary with host CPU core count, kernel page size, and I/O configuration.*
+
+| Operational Metric | Conventional GPU + Linux Container Stack | Affine Cobot OS (`v1.0.3`) | Why Buyers Care |
 | :--- | :--- | :--- | :--- |
-| **Ring 1 — Public & Customer Baseline** | `00-Apps-And-Clients/`, `00-Wiki-And-Licenses/`, `01-My-Drive/`, `02-Work-Queues/`, `03-Ontologies/`, `04-Materials-And-Public-Flourishing/`, `05-Sovereign-Math-Proofs/`, `00-Affine-Workspace.html` | **Everyone** (`customer`, `team`, `regulator`, `chairman`) | All 7 OS client kits, 81+ local Wiki docs, ISO/IEC 21838-2 BFO/CCO/ODK ontologies, **Public Flourishing FDA 419,291 Therapeutic Portfolio (`04-Materials-And-Public-Flourishing/01-FDA-Therapeutic-Portfolio-419291/`)** + 172 ISA-95 Materials + 936 Constructive Math Proofs, each with offline `VERIFY-OFFLINE.sh` & 25-language Validation Language Games |
-| **Ring 2 — Bilateral Team & Regulator Overlay** | `06-Shared-With-Team/`, `07-Regulator-Inspection-Room/` | Bilateral 2-party team members (`team`) & time-boxed Flicks-lease inspectors (`regulator`) | CoW delta diffs, 3-role multi-signoff queues, `expiresAtFlicks` FDA/EMA/CMMC inspection room |
-| **Ring 3 — Chairman Sovereign Vault** | `99-Chairman-Sovereign-Vault/` | **Owner Hardware-Signed `S^4` Origin Only** (`chairman` + verified Gate `-32231` Keychain HMAC; returns `HTTP 404` / `-32952` in all other lenses) | Control plane (`chairman-delegation.corp.json`, `webmcp.manifest.json`), live Mac/Lima/Hetzner bare-metal mirrors (`eu-hel-01..05`, `eu-nbg-01..04`, `s3-affine-earth-blob-transit`), DAG royalties, and Civic Shield forensic logs (`-32955`) |
+| **Bootable OS / Cloud Image** | `1.5 – 4.5 GiB` Linux VM + mutable packages | **`8.7 MiB` (`9,117,696 B`)** `dm-verity` dual-arch UEFI ISO | Fits tactical air-gapped flash & boots in milliseconds. |
+| **OCI Container Image & CVE Surface** | `400 MiB – 3 GiB` (`/bin/sh`, `apt`, Python, `glibc` floats) | **`604 KiB` (`619,008 B`)** `FROM scratch` (`0` `/bin/sh`) | Near-zero shell-injection surface; minimal CVE re-certification churn. |
+| **Per-Sandbox Memory Overhead** | `128 MiB+` (QEMU VM) or `32 MiB` (AKS Kata v2 1:1 VM) | **`1.75 MiB` RSS** (`vContainer`) / **`6.02 MiB`** (`EL2 vVM`) | **`18×` to `73×` higher agent density** per server blade. |
+| **`4,096` Sandboxes on One Node** | Crashes `kubelet` above `110–250` Pods/node | **`1.93 ms` spawn in `68 MiB` RAM** (`64` K8s Pods × `64` cells) | Breaks Kubernetes' `110`-Pod cliff on existing commodity CPUs. |
+| **Cross-Hardware Audit Replay** | Drifts across GPU batches, drivers, and `arm64` vs `x86_64` | **Bit-Identical (`Residual == 0`)** across `arm64`, `x86_64`, `wasm32` | Meets FDA `21 CFR Part 11`, GAMP 5, actuarial & forensic replay rules. |
+| **Turn & State Persistence Bus** | JSON + Vector DB bloat (`~12+ TB` per billion turns) | **`70.2M` turns/s** zero-fork Packv2 (`32 B`/turn) + **`112.2M` turns/s** `64 KiB` binary NATS | Scales conversational & physical digital twins without database sprawl. |
 
-### Delegated Cobot Admin Actuation (`M8DelegatedCobotAdminActuationCourt`, Court #81, `-32958..-32963`)
-- `@mac.affy_cobot` + `CORPORATE_MOE_V1` actuate already-enrolled vendor portals directly via `affy corp actuate-portal` under `chairman-delegation.corp.json` (hard-banning manual chore punting `-32960`, hard-locking `>= 90%` equity & zero bank wires `-32961`, zero secret/cookie logging `-32958`, and `< 5 ms` `BG-02` human preemption `-32962`).
-- Core `affine-hologram-client.m8wasm` remains **100% bit-frozen at `168,987 B`** (`ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472`); `affine-vqbit-webdavd` and `affy` are verified `OBJ_FLOAT_OPCODES == 0` and `NON_ARITH_BITCOPY == 0` across **87/87** `100.00%` `llvm-cov` core courts.
+<p align="center">
+  <img alt="Study 129 64x64 Cell Multiplexing" src="https://raw.githubusercontent.com/gaiaftcl-sudo/affine.earth.public/main/docs/assets/affine-64x64-cell-multiplexing.svg" width="920">
+</p>
 
-## ⚕️ GAMP 5 Zero-Float Clinical Trial Wasm Suite & Validated Binder (`Gate -32973 PASS`)
-- [[Affine-Clinical-Trial-Wasm-Suite-EDC-RTSM-RBQM-And-eCTDv4]] — 8-Tab Wasm Studio (EDC/FHIR, Rational BOIN, 25-Lang eConsent, E2B(R3), RBQM, Pure-Integer XPT & eCTD v4.0)
-- [[GAMP5-Validation-Master-Plan-And-Lifecycle]] — ISPE GAMP 5 (2nd Ed.) VMP & Dual-Tier Public-Flourishing FDA 419,291 Charter
-- [[GAMP5-Clinical-URS-FS-DS-Specifications]] — Backward `MUST/SHALL` URS / FS / DS & Integer FMEA Specifications
-- [[GAMP5-Requirements-Traceability-Matrix]] — Bidirectional RTM Locked to Live Binary & PNG SHA-256 Digests
-- [[GAMP5-IQ-OQ-PQ-And-CSA-Validation-Summary-Report]] — Live `103/103` `100.00%` `llvm-cov` IQ/OQ/PQ & FDA Feb 2026 CSA VSR (`amb128:800db820777baf455dc918018e3e3645`)
+---
+
+## 4. Drop-In Adoption in 30 Seconds (Works With the Tools You Already Use)
+
+### A. Pull From Our Sovereign VFS Docker & Helm-OCI Registry (`11/11` Cells Live)
+```sh
+docker pull affine.earth/vcontainer:1.0.3
+helm install affine-fabric oci://affine.earth/charts/affine-k8s-fabric --version 1.0.3
+```
+
+### B. Point Any OpenAI SDK, Azure Foundry Local BYOM, or MCP Host at Affine
+```sh
+curl -fsS https://affine.earth/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"model":"affine-earth/vqbit-m8-pro","messages":[{"role":"user","content":"Verify exact S4 rotor conservation."}]}'
+```
+* **Remote MCP Mathematical Verification Court:** `https://affine.earth/language-invariant/mcp`
+* **Universal Kubernetes Compatibility:** Works out of the box with `kubectl`, `helm`, `k9s`, `Lens Desktop`, `Rancher`, `Argo CD`, and `Azure Arc` / `AKS` (`RuntimeClass: affine-vcontainer` & `affine-vvm`).
+
+<p align="center">
+  <img alt="Zero-Hold Packv2 Streaming and 64 KiB NATS Bus" src="https://raw.githubusercontent.com/gaiaftcl-sudo/affine.earth.public/main/docs/assets/affine-zero-hold-packv2-streaming.svg" width="920">
+</p>
+
+---
+
+## 5. Choose Your Technical Track
+
+* **1. Defense, Aerospace & Tactical Edge (SWaP):** [[Defense & Tactical SWaP Overview|Defense-And-Tactical-SWaP-Overview]] — Air-gapped `8.7 MiB` Cattle OS, zero-shear orbital/subsea control, and hardware float trapping.
+* **2. Insurance, Finance & Healthcare (`21 CFR Part 11` / GAMP 5):** [[Actuarial & Clinical Auditability|Actuarial-And-Clinical-Auditability]] — Bit-exact replay, `419,291` FDA candidate dossiers, per-Cobot `VQZ2ENC1` encrypted vaults, and zero telemetry.
+* **3. Cloud, Kubernetes & Benchmark Evaluators:** [[Universal Kubernetes & OCI Fabric|Universal-Kubernetes-And-OCI-Fabric]] — `64×64` cell density (`Study 129`), `63.71 GIOPS` / streaming Graph500 (`Study 130`), `70.2M` turns/s Packv2 (`Study 131`), and `204.8M`-tick zero-drift weather ensemble (`Study 132`).
+* **4. Developers, Creators & Embodied Cobots (`Sim-to-Real`):** [[Multimodal LLVM & Cobot Worlds|Multimodal-LLVM-And-Cobot-Worlds]] — Universal finite-stage `.m8stage`/`.m8inv`/`.m8goal` engine (`Court #149`), `.m8lf` 64-bit GPR SWAR splats, and 3-surface Lima + `AffyiOS` + `AffyAndroid` players (`Court #150`).
+* **Complete Evidence Archive:** [[Master Study & Court Ledger (151 Courts · 132 Studies)|Master-Study-And-Court-Ledger]] · [[Category Thesis & 6-Market TAM|Sovereign-Deterministic-Operating-Infrastructure-Category-And-TAM]] · [[File Managers & Visual Workflows|Complete-Visual-Workflows-And-File-Managers-Showcase]]
+
+---
+*Code-Available Sovereignty License (Free non-commercial verification & research; offline `64 B` `.m8license` enterprise & defense deployment with zero phone-home telemetry). Core `.m8wasm` bit-frozen at `168,987 B` (`ca810c32314b...`). Headquartered in Norwich, Connecticut.*
