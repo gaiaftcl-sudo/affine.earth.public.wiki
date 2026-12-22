@@ -166,4 +166,4 @@ Every `Affine.Earth` mount enforces deterministic 3-Ring `$S^4$` scope partition
 - [[GAMP5-Validation-Master-Plan-And-Lifecycle]] — ISPE GAMP 5 (2nd Ed.) VMP & Dual-Tier Public-Flourishing FDA 419,291 Charter
 - [[GAMP5-Clinical-URS-FS-DS-Specifications]] — Backward `MUST/SHALL` URS / FS / DS & Integer FMEA Specifications
 - [[GAMP5-Requirements-Traceability-Matrix]] — Bidirectional RTM Locked to Live Binary & PNG SHA-256 Digests
-- [[GAMP5-IQ-OQ-PQ-And-CSA-Validation-Summary-Report]] — Live `85/85` `100.00%` `llvm-cov` IQ/OQ/PQ & FDA Feb 2026 CSA VSR (`amb128:78fce79ba658cdb3508ed6b0ec781418`)
+- [[GAMP5-IQ-OQ-PQ-And-CSA-Validation-Summary-Report]] — Live `85/85` `100.00%` `llvm-cov` IQ/OQ/PQ & FDA Feb 2026 CSA VSR (`amb128:845fbacc5a5ff6ec8a6c74e4463547ff`)

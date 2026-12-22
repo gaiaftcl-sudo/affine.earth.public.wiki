@@ -1,6 +1,6 @@
 # ISPE GAMP 5 Clinical URS, FS, DS & Integer FMEA Specifications
 
-> Auto-compiled from `Validation/gamp5-urs-rtm.manifest.json` at commit `9c33513` (`0` orphan clauses · `0` IEEE-754 floats).
+> Auto-compiled from `Validation/gamp5-urs-rtm.manifest.json` at commit `232292e` (`0` orphan clauses · `0` IEEE-754 floats).
 
 | URS ID | Statutory Source | Verbatim `MUST / SHALL` Mandate | Functional Spec (`FS` / GAMP Cat) | Integer FMEA (`S×O×D=RPN`) | Design Spec (`DS` Court & Trap) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
