@@ -19,7 +19,7 @@ Critical industries—biopharmaceuticals, aerospace and defense manufacturing, s
 * **In Advanced Manufacturing & Materials:** Probabilistic AI models emit floating-point crystal or molecule "predictions" without balanced precursor stoichiometry (`ANSI/ISA-95` mBOM), deterministic PLC thermal interlocks (`ISA-88`), or semantic `ISO 10303-242` (`STEP AP242`) tolerances.
 * **In Cybersecurity & Defense (`CMMC 2.0`):** Probabilistic ML endpoint agents ship telemetry to vendor clouds and delete quarantined files rather than statically attributing *who compiled* and *who delivered* the payload.
 
-**`Affine.Earth` defines Sovereign Deterministic Operating Infrastructure (`SDOI`):** collapsing six disconnected enterprise software budgets onto a single content-addressed `VQZ2` Copy-on-Write (`CoW`) WebDAV / FileProvider substrate governed by `GUI == CLI == Drive JSON` (`Gate -32906`) across **87/87** `100.00%` `llvm-cov` zero-float core courts (`OBJ_FLOAT_OPCODES == 0`).
+**`Affine.Earth` defines Sovereign Deterministic Operating Infrastructure (`SDOI`):** collapsing six disconnected enterprise software budgets onto a single content-addressed `VQZ2` Copy-on-Write (`CoW`) WebDAV / FileProvider substrate governed by `GUI == CLI == Drive JSON` (`Gate -32906`) with **Shared Commons (`00..11`)** plus a **Universal Per-User `/99-Sovereign-Vault/` Ring-3 Enclave (`-32607..-32609`)** and configurable encrypted Git backend (`-32993..-32996`) across **91/91** `100.00%` `llvm-cov` zero-float core courts (`OBJ_FLOAT_OPCODES == 0`).
 
 ---
 

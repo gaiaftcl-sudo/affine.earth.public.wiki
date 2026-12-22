@@ -28,6 +28,9 @@
 * [[17. Constructive Math Proofs vs. Lean Slop|Sovereign-Constructive-Math-Proofs-Vs-Lean-Slop]]
 * [[18. Validation Language Games & 25-Lang WebDAV|Wittgensteinian-Validation-Language-Games-And-25Lang-WebDAV]]
 * [[19. Ecosystem Addendum (WebMCP, DAG, Sensors, Cold Kit)|Sovereign-Ecosystem-Addendum-WebMCP-DAG-Sensors-And-Cold-Recovery]]
+* [[20. DOM_01..DOM_10 BFO/CCO Ontology & 100+ Studies|DOM-01-To-DOM-10-Zero-Loss-Ontology-And-100-Studies]]
+* [[21. Nine Sovereign Shields, Health & LLVM Red-Team|Nine-Sovereign-Shields-Spindle-Covenant-And-LLVM-RedTeam]]
+* [[22. M8-AC1/M8-ADF OpenUSD 26.08 & 160-ISO Translate|M8-AC1-M8-ADF-Cinematic-OpenUSD-And-160-ISO-Auto-Translate]]
 
 ---
 
