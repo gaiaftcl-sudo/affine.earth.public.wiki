@@ -74,3 +74,4 @@
 - [Corporate MoE: SOTP Valuation & Dual-Class Capital Discipline](Corporate-MoE-SOTP-Valuation-And-Capital-Discipline)
 
 - [Study 129 & Cobot OS Cloud (Courts #123–#130)](Study-129-Isomorphic-Server-Cell-Scaling-And-Cobot-OS-Cloud)
+- [Study 130 & Zero-Hold Rosetta (Courts #131–#133)](Study-130-Zero-Hold-Streaming-Graph500-Rosetta-And-Courts-131-133)
