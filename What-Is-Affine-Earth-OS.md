@@ -39,3 +39,4 @@
 - [[Home]] · [[What Is Affine.Earth|What-Is-Affine-Earth]] · [[Affy PA & Studio Cobots|Affy-PA-And-Affy-Studio-Cobots]]
 - [[WebDAV Visual Guide Overview|WebDAV-Visual-Guide-Overview]] · [[Sovereign vQbit WebDAV & Live Recovery|Sovereign-vQbit-WebDAV-And-Live-Recovery]]
 - [[Proposed Safety Standards (ASC-1.0)|Proposed-Cobot-And-AGI-Safety-Standards]] · [[Study 135: OpenAI ATG vs Affine UUM-8D|Study-135-OpenAI-ATG-vs-Affine-UUM8D]]
+- [[Affine.Earth Seed Linux OS (Drones, SBCs, Robotics & Shared VMs)|Affine-Seed-Linux-OS-For-Drones-Robotics-SBCs-And-Shared-VM-Stacks]]
