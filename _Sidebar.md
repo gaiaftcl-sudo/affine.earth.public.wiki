@@ -35,6 +35,7 @@
 * [[23. Universal Drop-to-Answer Oracle (Court #92)|Universal-Drop-To-Answer-Validated-Reasoning-Oracle]]
 * [[24. Zero-Float Navier-Stokes CFD & B-Rep CAD (Court #93)|Navier-Stokes-Zero-Float-CFD-And-BRep-CAD-Studio]]
 * [[25. Synchronous WebDAV Drop-to-Finish (Court #94)|WebDAV-Drop-To-Finish-Synchronous-Completion-Engine]]
+* [[26. K8s, VFS OCI, .m8lf Worlds & 3-Surface Stage Player (Courts #137–#150)|Universal-K8s-OCI-Multimodal-Worlds-And-Triad-Players-Courts-137-150]]
 
 ---
 
