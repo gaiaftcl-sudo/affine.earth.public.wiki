@@ -1,11 +1,11 @@
 # ISPE GAMP 5 (2nd Edition) Validation Master Plan & Lifecycle (`VMP`)
 
 > **Automated Doc == Executable Release Lock (`Gate -32973 == PASS`)**
-> - **Release Git Commit:** `34ebd3693e27a937a52c962c469e3ac6efb5fa55` (`34ebd36`)
+> - **Release Git Commit:** `2298ba835ce330b0a11548b55bb8e804bcf119d0` (`2298ba8`)
 > - **Core Kernel `.m8wasm` (Bit-Frozen):** `168,987 B` · SHA-256 `ca810c32314bab96ab3e1567a95740bfb04d071809a1fdf22c24b886e9e8e472` (`WASM_FLOAT_OPCODES == 0`)
 > - **Clinical Studio `.m8wasm`:** `2725 B` · SHA-256 `e80b7cf6d4d9a95daf0cbaad5580ba3c70682bc9f7666ee75a6b9b81e1a41f7f` (`12/12` exports, `WASM_FLOAT_OPCODES == 0`)
-> - **`affy` CLI Binary (macOS arm64):** SHA-256 `c73a665ff820d0e4e43958256d25eda2c39ca41d0081078fd3b9de1c855d240b` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`)
-> - **`affine-vqbit-webdavd` Daemon:** SHA-256 `027ee20fdc1137bc584f86e8cf653a956b99cb08244713501c8905289f089c45` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`)
+> - **`affy` CLI Binary (macOS arm64):** SHA-256 `f8fe123881a92296644285c3db63f1f18ef0e1f32f97bee021ca91c19e4db2dd` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`)
+> - **`affine-vqbit-webdavd` Daemon:** SHA-256 `609d8335e6ab651664b998c396c3fa4d18f0a4d51a6036417c43d8171243695d` (`ARITH_FLOAT_OPCODES == 0`, `NON_ARITH_BITCOPY == 0`)
 
 ## 1. Software Categorization (ISPE GAMP 5 Second Edition)
 

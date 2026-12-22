@@ -166,8 +166,4 @@ Every `Affine.Earth` mount enforces deterministic 3-Ring `$S^4$` scope partition
 - [[GAMP5-Validation-Master-Plan-And-Lifecycle]] — ISPE GAMP 5 (2nd Ed.) VMP & Dual-Tier Public-Flourishing FDA 419,291 Charter
 - [[GAMP5-Clinical-URS-FS-DS-Specifications]] — Backward `MUST/SHALL` URS / FS / DS & Integer FMEA Specifications
 - [[GAMP5-Requirements-Traceability-Matrix]] — Bidirectional RTM Locked to Live Binary & PNG SHA-256 Digests
-- [[GAMP5-IQ-OQ-PQ-And-CSA-Validation-Summary-Report]] — Live `87/87` `100.00%` `llvm-cov` IQ/OQ/PQ & FDA Feb 2026 CSA VSR (`amb128:c4dabfee42e4c32924c84b69c377eb1a`)
-
-## 🛡️ Civic Shield Turnkey Zero-Float Cybersecurity Appliance (`87/87` Courts · Gates `-32983..-32992`)
-- [[Civic-Shield-Turnkey-Cybersecurity-Appliance-CMMC20-OSCAL]] — 6-Plane Zero-Float SOC Console (Perimeter, Wasm Detonator, BiDi/LinkedIn Airlock, VPN/BLE Watchdog, 11-Cell Mesh & CMMC 2.0 OSCAL)
-- [[Civic-Shield-WebDAV-Malware-Quarantine-And-STIX21-Attribution]] — Inline WebDAV EICAR/Polyglot Quarantine (`mode 0000` XOR) + Creator Build & Release OASIS STIX 2.1 Attribution
+- [[GAMP5-IQ-OQ-PQ-And-CSA-Validation-Summary-Report]] — Live `85/85` `100.00%` `llvm-cov` IQ/OQ/PQ & FDA Feb 2026 CSA VSR (`amb128:841ecfe5637dbba737bc9f853deb1537`)
