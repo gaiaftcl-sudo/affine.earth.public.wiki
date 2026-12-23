@@ -1,4 +1,7 @@
-# Affine.Earth — First Projective AI Operating System & Zero-Float Sovereign Compute Substrate
+# Affine Earth vQbit Projection AI OS
+
+> **Canonical Page:** [[Affine Earth vQbit Projection AI OS|Affine-Earth-vQbit-Projection-AI-OS]] *(GitHub requires `Home.md` at `/wiki`; use the canonical link above for the clean title view without GitHub's hardcoded `Home` banner.)*
+
 
 ![Swift 6.4](https://img.shields.io/badge/Core-Swift_6.4_%2B_C11-orange) ![Zero Float](https://img.shields.io/badge/ARITH__FLOAT__OPCODES-0-brightgreen) ![Boot ISO](https://img.shields.io/badge/Workstation_ISO-12.25_MiB_Multiarch-blue) ![Python](https://img.shields.io/badge/Python_Runtime-0%25-success) ![Courts](https://img.shields.io/badge/Verified_Courts-204_GAMP5_Courts_100%25_cov-blueviolet)
 

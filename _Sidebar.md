@@ -1,5 +1,5 @@
-### Affine.Earth Executive Portal
-* **[[Executive Overview & 60-Sec Audit|Affine-Earth-Executive-Overview]]**
+### Affine Earth vQbit Projection AI OS
+* **[[Affine Earth vQbit Projection AI OS|Affine-Earth-vQbit-Projection-AI-OS]]**
 * **[Play World-0 Live](https://affine.earth/play/)**
 * **[[First Projective AI OS & 7 Native Surfaces (Courts #190–#192 · Study 135)|Projective-AI-OS-Architecture-And-Seven-Agentic-Surfaces]]**
 * **[[Surface 8: Sony Google TV & LG webOS 4K Wall Portal (Courts #193–#194)|Surface8-Smart-TV-Sony-GoogleTV-And-LG-webOS-Wall-Portal]]**
