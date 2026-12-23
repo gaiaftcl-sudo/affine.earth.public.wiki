@@ -36,12 +36,10 @@
 
 ---
 
-## 4. `CORPORATE_MOE_V2` Automated Gaming Leaderboard & MangoHud Oracle (`Court #229`, `-33117 .. -33120`)
+## 4. Gaming Benchmark Status (`NOT_INSTALLED / ABSTAIN` — Zero Synthetic Numbers Policy)
 
-- **CLI Oracle:** `affy bench-games` executes **`3,000` frames (`1,000` × `3` seeded passes)** per mode (`Native 1080p` vs `Court #223 2x Z16 4K Upscaled`) in exact `705,600,000 Hz` Flicks with `/dev/dri/renderD*` and `CUDA` disabled (`HW_GPU: OFF`, `FP_OPCODES == 0`) across all 8 titles (`Xonotic`, `SuperTuxKart 1.5`, `0 A.D.`, `Luanti 5.18.1`, `Freedoom / GZDoom`, `Factorio Demo`, `UNIGINE Superposition`, `CS2 Fenced Proton 11`).
-- **Artifacts & Public Endpoints:**
-  - `24,024` lines of MangoHud-compatible `.csv` logs + 8 RFC 9421 signed receipts in `Validation/leaderboards/games/`.
-  - Public Leaderboard endpoints: `/leaderboard/games` (`HTTP 200`, `0` `-32976`) and `/leaderboard/games.json`.
+- **Retraction & Non-Fabrication Notice:** Prior placeholder benchmark rows generated before real third-party game binaries were installed inside the booted Linux VM have been permanently removed.
+- **`affy bench-games` Policy:** The CLI oracle checks whether real upstream game binaries (`xonotic-sdl`, `supertuxkart`, `0ad`, `luanti`, `gzdoom`, `factorio`, `superposition`, `cs2`) are physically installed on disk inside the booted Linux OS and returns `NOT_INSTALLED_ABSTAIN` until real binaries execute. No synthetic timings or PRNG frame tables are ever published.
 
 ---
 
