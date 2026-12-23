@@ -1,9 +1,10 @@
-### Start Here
-* **[[Home & 60-Sec Audit|Home]]**
+### Affine.Earth Executive Portal
+* **[[Executive Overview & 60-Sec Audit|Affine-Earth-Executive-Overview]]**
 * **[Play World-0 Live](https://affine.earth/play/)**
-* **[[K8s Flick-Frame Team Weaver & Gotcha Guards (Courts #178–#186)|K8s-Flick-Frame-Team-Weaver-And-Gotcha-Guards]]**
 * **[[First Projective AI OS & 7 Native Surfaces (Courts #190–#192 · Study 135)|Projective-AI-OS-Architecture-And-Seven-Agentic-Surfaces]]**
 * **[[Multimedia Tool -> LLVM Craft Oracle (Courts #195–#196)|Multimedia-Tool-LLVM-Craft-Distillation-Oracle]]**
+* **[[Engineering, Silicon EDA, Chem & Bio STEM Suite (Courts #197–#198)|STEM-Engineering-Silicon-EDA-Chemistry-Biology-Oracles]]**
+* **[[K8s Flick-Frame Team Weaver & Gotcha Guards (Courts #178–#186)|K8s-Flick-Frame-Team-Weaver-And-Gotcha-Guards]]**
 * **[[Ring-0 OS-AV, Clinical Trials & Production Apps (Courts #187–#189)|Ring0-OS-AV-Clinical-Trials-And-Production-Apps]]**
 * **[[Affine Workstation OS v1.1.0 ISO|Affine-Workstation-OS-Download-And-Install]]**
 * **[[Live Mac / Win11 / Cobot Wayland Skins (Court #172)|Permissive-Wayland-Wlroots-HarfBuzz-And-Live-Mac-Win11-Skinning]]**
