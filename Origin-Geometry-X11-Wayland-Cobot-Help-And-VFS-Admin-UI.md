@@ -27,3 +27,9 @@ All Affine-specific VFS settings are administered graphically (`admin_tab_mask8 
 | **5. `affy-oahd` Cache & 37-App Shelf** | `/vfs/profile/oahd_shelf.m8p` | `SHA256Exact` AOT cache (`JVM`/`.NET`/Rosetta), A/B OS rollback slots, `37+` pre-loaded apps & 1-click vendor EULA fetchers |
 
 CLI: `affy origin-help status` · `affy admin-ui status`
+
+## Live VM Origin-Geometry Help & `affy-admin-ui` Captures (`Court #208`)
+
+![Origin-Geometry Cobot Help Overlay](images/gamp5/07-origin-geometry-cobot-help-overlay.png)
+![Admin Tab 1 Identity & Vaults](images/gamp5/08-admin-ui-tab1-identity-vaults.png)
+![Admin Tab 6 Opaque M* MicroSD](images/gamp5/13-admin-ui-tab6-opaque-mstar-sd.png)

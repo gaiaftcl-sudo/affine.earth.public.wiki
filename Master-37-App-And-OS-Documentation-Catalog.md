@@ -42,3 +42,12 @@
 
 ### C. 17 Pre-Loaded Engineering, Silicon EDA, Chemistry & Biology Suites (`affine-scientific-stem-v1.1.0.erofs`)
 21. **Yosys 0.71 (Ring-0)** · 22. **SymbiYosys (Ring-0)** · 23. **minimap2 (Ring-0)** · 24. **SAMtools / HTSlib / SeqKit (Ring-0)** · 25. **RDKit Discrete Graph Core (Ring-0)** · 26. **OpenFOAM v2606 + cfMesh** · 27. **CalculiX 2.24 + Gmsh** · 28. **Elmer FEM + preCICE** · 29. **ParaView** · 30. **QGIS 4.4 / 3.44 LTR** · 31. **Verilator + KLayout + LibreLane (`OpenROAD`)** · 32. **ngspice + Qucs-S 26.2 + Xyce** · 33. **Avogadro 2** · 34. **Open-Source PyMOL 3.2** · 35. **GROMACS 2026.4** · 36. **OpenMM 8.6.1** · 37. **LAMMPS + Psi4 + Cytoscape 3.10.5 + Nextflow**
+
+## Live 37-App & Native Workstation Captures (`Court #208`)
+
+![Clinical Trials GAMP-5 Workbench](images/gamp5/15-native-clinical-trials-gamp5.png)
+![100 kHz Fusion Tokamak MHD Lab](images/gamp5/17-native-fusion-tokamak-100khz.png)
+![Blender Craft Oracle](images/gamp5/21-suite-blender-craft-oracle.png)
+![Yosys & Ngspice Silicon EDA](images/gamp5/26-suite-yosys-ngspice-silicon-eda.png)
+![RDKit Avogadro PyMOL](images/gamp5/27-suite-rdkit-avogadro-pymol.png)
+![GROMACS OpenFOAM CalculiX](images/gamp5/28-suite-gromacs-openfoam-calculix.png)

@@ -24,3 +24,8 @@ Instead of expecting an isolated C/Swift coding agent to guess human dermal opti
 
 - [`examples/11-multimedia-craft-oracle-sss-otio-lufs`](https://github.com/gaiaftcl-sudo/affine.earth.public/tree/main/examples/11-multimedia-craft-oracle-sss-otio-lufs)
 - CLI: `affy craft status`
+
+## Live Multimedia Craft Oracle Captures (`Court #208`)
+
+![Blender Craft Oracle](images/gamp5/21-suite-blender-craft-oracle.png)
+![Kdenlive Audacity darktable](images/gamp5/23-suite-kdenlive-audacity-darktable.png)

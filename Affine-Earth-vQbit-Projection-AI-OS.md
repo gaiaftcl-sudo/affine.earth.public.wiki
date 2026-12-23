@@ -1,7 +1,7 @@
 ### Zero-Float Sovereign Compute Substrate · First Projective AI Operating System
 
 
-![Swift 6.4](https://img.shields.io/badge/Core-Swift_6.4_%2B_C11-orange) ![Zero Float](https://img.shields.io/badge/ARITH__FLOAT__OPCODES-0-brightgreen) ![Boot ISO](https://img.shields.io/badge/Workstation_ISO-12.25_MiB_Multiarch-blue) ![Python](https://img.shields.io/badge/Python_Runtime-0%25-success) ![Courts](https://img.shields.io/badge/Verified_Courts-204_GAMP5_Courts_100%25_cov-blueviolet)
+![Swift 6.4](https://img.shields.io/badge/Core-Swift_6.4_%2B_C11-orange) ![Zero Float](https://img.shields.io/badge/ARITH__FLOAT__OPCODES-0-brightgreen) ![Boot ISO](https://img.shields.io/badge/Workstation_ISO-12.25_MiB_Multiarch-blue) ![Python](https://img.shields.io/badge/Python_Runtime-0%25-success) ![Courts](https://img.shields.io/badge/Verified_Courts-208_GAMP5_Courts_100%25_cov-blueviolet)
 
 **Pure Swift 6.4 & C11 · `ARITH_FLOAT_OPCODES == 0` (Hardware-Enforced) · `8.7 MiB` Bootable Cloud · `1.75 MiB` Micro-Containers · Bit-Exact Causal Replay Across `ARM64`, `x86_64` & `WebAssembly`**
 
@@ -102,3 +102,8 @@ curl -fsS https://affine.earth/v1/chat/completions \
 
 ---
 *Code-Available Sovereignty License (Free non-commercial verification & research; offline `64 B` `.m8license` enterprise & defense deployment with zero phone-home telemetry). Core `.m8wasm` bit-frozen at `168,987 B` (`ca810c32314b...`). Headquartered in Norwich, Connecticut.*
+
+## Live Zero-TCC `virtio-gpu` Workstation Captures (`Court #208`)
+
+![Affine Projective AI OS — Live macOS Aqua Skin](images/gamp5/02-desktop-skin-macos-aqua.png)
+![Affine Clinical Trials GAMP-5 Workbench](images/gamp5/15-native-clinical-trials-gamp5.png)

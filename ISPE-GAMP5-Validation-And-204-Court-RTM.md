@@ -22,3 +22,7 @@
 - **Accurate:** Bit-identical zero-float replay across `arm64`, `x86_64`, and `wasm32`.
 
 Verify standalone locally via Starter `#14`: [`examples/14-gamp5-origin-help-vfs-admin-and-wiki`](https://github.com/gaiaftcl-sudo/affine.earth.public/tree/main/examples/14-gamp5-origin-help-vfs-admin-and-wiki) · CLI: `affy admin-ui status`.
+
+## Live GAMP 5 208-Court RTM Console Capture (`Court #208`)
+
+![ISPE GAMP 5 208-Court RTM Console](images/gamp5/14-gamp5-rtm-208-courts-console.png)

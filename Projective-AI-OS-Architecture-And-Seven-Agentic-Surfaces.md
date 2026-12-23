@@ -48,3 +48,9 @@ Because **Affine OS** owns its Linux RT kernel profile, `AffineCLib`, `CAffineGi
 Try the standalone zero-dependency Enterprise Starter `#10` directly:
 - [`examples/10-projective-ai-os-7-surfaces-study135`](https://github.com/gaiaftcl-sudo/affine.earth.public/tree/main/examples/10-projective-ai-os-7-surfaces-study135)
 - CLI: `affy projective status`, `affy projective fork-surface`, `affy projective study135`, `affy projective spoof-check`
+
+## Live VM Surface Captures (`Court #208`)
+
+![Affine Cobot HUD](images/gamp5/04-desktop-skin-affine-cobot.png)
+![Surface 1 Speculative CoW Ghost-Diff](images/gamp5/05-surface1-speculative-cow-ghost-diff.png)
+![Surface 5 K8s Swarm Flight-Recorder](images/gamp5/06-surface5-k8s-swarm-flight-recorder.png)

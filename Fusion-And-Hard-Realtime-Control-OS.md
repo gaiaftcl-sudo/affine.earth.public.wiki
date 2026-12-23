@@ -35,3 +35,7 @@ cd affine.earth.public/examples/05-fusion-mhd-rt-control && sh ./build-and-verif
 affy rt status
 affy rt fusion-bench
 ```
+
+## Live 100 kHz Fusion Tokamak Lab Capture (`Court #208`)
+
+![100 kHz Fusion Tokamak MHD Lab](images/gamp5/17-native-fusion-tokamak-100khz.png)
