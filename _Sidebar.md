@@ -1,6 +1,8 @@
 ### Affine Earth vQbit Projection AI OS
 * **[[Affine Earth vQbit Projection AI OS|Affine-Earth-vQbit-Projection-AI-OS]]**
 * **[[Projective Liquid Glass, 4-Skin/25-Lang, Multi-PID Wayland & Intel Mac Rescue (Courts #209–#220)|Projective-Browser-VM-Wlroots-Liquid-Glass-SWE-K8s-And-Intel-Mac-Rescue]]**
+* **[[SWE Compilers, Zed 1.33, LLVM 23 & Swift 6.4 (Court #210)|SWE-Compilers-Zed-LLVM23-And-Swift64-Toolchain]]**
+* **[[Rootless Podman, BuildKit & Kubernetes v1.38 GitOps (Court #211)|Rootless-Containers-Podman-BuildKit-And-Kubernetes-v138-GitOps]]**
 * **[[vQbit Virtual-GPU Vulkan/GL ICD & Third-Party 3D Games (Courts #221–#222)|vQbit-Virtual-GPU-Vulkan-OpenGL-ICD-And-Third-Party-3D-Game-Benchmarks]]**
 * **[[vQbit Universal Zero-Float 4K/5K Super-Resolution & F10 Split (Court #223)|vQbit-Universal-Zero-Float-Super-Resolution-And-Z16-Game-Upscaling]]**
 * **[Play World-0 Live](https://affine.earth/play/)**
