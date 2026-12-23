@@ -46,5 +46,5 @@ Run the 2-second C11 verifier: [`examples/09-clinical-trials-kaplan-meier-and-os
 
 ## Live Clinical Trials & OS-AV Captures (`Court #208`)
 
-![Clinical Trials GAMP-5 Workbench](images/gamp5/15-native-clinical-trials-gamp5.png)
-![Admin Tab 2 Skin & OS-AV](images/gamp5/09-admin-ui-tab2-skin-and-av.png)
+![Clinical Trials GAMP-5 Workbench](images/gamp5/01-AffineOS-LiquidGlass-EN-GoldenMatch.png)
+![Admin Tab 2 Skin & OS-AV](images/gamp5/02-AffineOS-MacAqua-Skin-GR-Greek.png)

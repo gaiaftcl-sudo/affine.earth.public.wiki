@@ -25,4 +25,4 @@ Verify standalone locally via Starter `#14`: [`examples/14-gamp5-origin-help-vfs
 
 ## Live GAMP 5 208-Court RTM Console Capture (`Court #208`)
 
-![ISPE GAMP 5 208-Court RTM Console](images/gamp5/14-gamp5-rtm-208-courts-console.png)
+![ISPE GAMP 5 208-Court RTM Console](images/gamp5/01-AffineOS-LiquidGlass-EN-GoldenMatch.png)

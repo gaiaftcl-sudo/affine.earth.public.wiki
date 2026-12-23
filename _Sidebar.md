@@ -1,5 +1,8 @@
 ### Affine Earth vQbit Projection AI OS
 * **[[Affine Earth vQbit Projection AI OS|Affine-Earth-vQbit-Projection-AI-OS]]**
+* **[[Projective Liquid Glass, 4-Skin/25-Lang, Multi-PID Wayland & Intel Mac Rescue (Courts #209–#220)|Projective-Browser-VM-Wlroots-Liquid-Glass-SWE-K8s-And-Intel-Mac-Rescue]]**
+* **[[vQbit Virtual-GPU Vulkan/GL ICD & Third-Party 3D Games (Courts #221–#222)|vQbit-Virtual-GPU-Vulkan-OpenGL-ICD-And-Third-Party-3D-Game-Benchmarks]]**
+* **[[vQbit Universal Zero-Float 4K/5K Super-Resolution & F10 Split (Court #223)|vQbit-Universal-Zero-Float-Super-Resolution-And-Z16-Game-Upscaling]]**
 * **[Play World-0 Live](https://affine.earth/play/)**
 * **[[First Projective AI OS & 7 Native Surfaces (Courts #190–#192 · Study 135)|Projective-AI-OS-Architecture-And-Seven-Agentic-Surfaces]]**
 * **[[Surface 8: Sony Google TV & LG webOS 4K Wall Portal (Courts #193–#194)|Surface8-Smart-TV-Sony-GoogleTV-And-LG-webOS-Wall-Portal]]**

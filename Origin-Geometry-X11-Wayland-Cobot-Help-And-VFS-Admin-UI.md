@@ -30,6 +30,6 @@ CLI: `affy origin-help status` · `affy admin-ui status`
 
 ## Live VM Origin-Geometry Help & `affy-admin-ui` Captures (`Court #208`)
 
-![Origin-Geometry Cobot Help Overlay](images/gamp5/07-origin-geometry-cobot-help-overlay.png)
-![Admin Tab 1 Identity & Vaults](images/gamp5/08-admin-ui-tab1-identity-vaults.png)
-![Admin Tab 6 Opaque M* MicroSD](images/gamp5/13-admin-ui-tab6-opaque-mstar-sd.png)
+![Origin-Geometry Cobot Help Overlay](images/gamp5/05-AffineOS-OriginCobot-Help-Overlay.png)
+![Admin Tab 1 Identity & Vaults](images/gamp5/01-AffineOS-LiquidGlass-EN-GoldenMatch.png)
+![Admin Tab 6 Opaque M* MicroSD](images/gamp5/06-AffineOS-Podman-K8s-SWE-Workspace.png)

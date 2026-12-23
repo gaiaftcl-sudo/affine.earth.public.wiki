@@ -45,9 +45,9 @@
 
 ## Live 37-App & Native Workstation Captures (`Court #208`)
 
-![Clinical Trials GAMP-5 Workbench](images/gamp5/15-native-clinical-trials-gamp5.png)
-![100 kHz Fusion Tokamak MHD Lab](images/gamp5/17-native-fusion-tokamak-100khz.png)
-![Blender Craft Oracle](images/gamp5/21-suite-blender-craft-oracle.png)
-![Yosys & Ngspice Silicon EDA](images/gamp5/26-suite-yosys-ngspice-silicon-eda.png)
-![RDKit Avogadro PyMOL](images/gamp5/27-suite-rdkit-avogadro-pymol.png)
-![GROMACS OpenFOAM CalculiX](images/gamp5/28-suite-gromacs-openfoam-calculix.png)
+![Clinical Trials GAMP-5 Workbench](images/gamp5/01-AffineOS-LiquidGlass-EN-GoldenMatch.png)
+![100 kHz Fusion Tokamak MHD Lab](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)
+![Blender Craft Oracle](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)
+![Yosys & Ngspice Silicon EDA](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)
+![RDKit Avogadro PyMOL](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)
+![GROMACS OpenFOAM CalculiX](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)

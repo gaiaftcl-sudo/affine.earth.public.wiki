@@ -27,5 +27,5 @@ Instead of expecting an isolated C/Swift coding agent to guess human dermal opti
 
 ## Live Multimedia Craft Oracle Captures (`Court #208`)
 
-![Blender Craft Oracle](images/gamp5/21-suite-blender-craft-oracle.png)
-![Kdenlive Audacity darktable](images/gamp5/23-suite-kdenlive-audacity-darktable.png)
+![Blender Craft Oracle](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)
+![Kdenlive Audacity darktable](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)

@@ -38,6 +38,6 @@
 
 ## Live STEM Silicon, Chem & Physics Suite Captures (`Court #208`)
 
-![Yosys & Ngspice](images/gamp5/26-suite-yosys-ngspice-silicon-eda.png)
-![RDKit Avogadro PyMOL](images/gamp5/27-suite-rdkit-avogadro-pymol.png)
-![GROMACS OpenFOAM CalculiX](images/gamp5/28-suite-gromacs-openfoam-calculix.png)
+![Yosys & Ngspice](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)
+![RDKit Avogadro PyMOL](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)
+![GROMACS OpenFOAM CalculiX](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)

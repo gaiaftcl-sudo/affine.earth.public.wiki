@@ -38,4 +38,4 @@ affy rt fusion-bench
 
 ## Live 100 kHz Fusion Tokamak Lab Capture (`Court #208`)
 
-![100 kHz Fusion Tokamak MHD Lab](images/gamp5/17-native-fusion-tokamak-100khz.png)
+![100 kHz Fusion Tokamak MHD Lab](images/gamp5/07-AffineOS-vQbit-vGPU-3DGame-HUD.png)

@@ -40,6 +40,6 @@ affy desktop skin cobot
 
 ## Live Runtime Skin Captures (`Court #208`)
 
-![macOS Aqua Skin](images/gamp5/02-desktop-skin-macos-aqua.png)
-![Windows 11 Fluent Skin](images/gamp5/03-desktop-skin-win11-fluent.png)
-![Affine Cobot HUD Skin](images/gamp5/04-desktop-skin-affine-cobot.png)
+![macOS Aqua Skin](images/gamp5/02-AffineOS-MacAqua-Skin-GR-Greek.png)
+![Windows 11 Fluent Skin](images/gamp5/03-AffineOS-Win11Fluent-Skin-JA-Japanese.png)
+![Affine Cobot HUD Skin](images/gamp5/04-AffineOS-AmberOrigin-HighContrast-FR.png)

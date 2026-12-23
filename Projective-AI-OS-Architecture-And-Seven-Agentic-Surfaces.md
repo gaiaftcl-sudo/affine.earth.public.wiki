@@ -51,6 +51,6 @@ Try the standalone zero-dependency Enterprise Starter `#10` directly:
 
 ## Live VM Surface Captures (`Court #208`)
 
-![Affine Cobot HUD](images/gamp5/04-desktop-skin-affine-cobot.png)
-![Surface 1 Speculative CoW Ghost-Diff](images/gamp5/05-surface1-speculative-cow-ghost-diff.png)
-![Surface 5 K8s Swarm Flight-Recorder](images/gamp5/06-surface5-k8s-swarm-flight-recorder.png)
+![Affine Cobot HUD](images/gamp5/04-AffineOS-AmberOrigin-HighContrast-FR.png)
+![Surface 1 Speculative CoW Ghost-Diff](images/gamp5/08-AffineOS-vQbit-Universal-4K-Upscaler-SplitComparison.png)
+![Surface 5 K8s Swarm Flight-Recorder](images/gamp5/06-AffineOS-Podman-K8s-SWE-Workspace.png)
