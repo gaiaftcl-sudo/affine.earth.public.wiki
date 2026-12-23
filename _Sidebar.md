@@ -2,6 +2,7 @@
 * **[[Executive Overview & 60-Sec Audit|Affine-Earth-Executive-Overview]]**
 * **[Play World-0 Live](https://affine.earth/play/)**
 * **[[First Projective AI OS & 7 Native Surfaces (Courts #190–#192 · Study 135)|Projective-AI-OS-Architecture-And-Seven-Agentic-Surfaces]]**
+* **[[Surface 8: Sony Google TV & LG webOS 4K Wall Portal (Courts #193–#194)|Surface8-Smart-TV-Sony-GoogleTV-And-LG-webOS-Wall-Portal]]**
 * **[[Multimedia Tool -> LLVM Craft Oracle (Courts #195–#196)|Multimedia-Tool-LLVM-Craft-Distillation-Oracle]]**
 * **[[Engineering, Silicon EDA, Chem & Bio STEM Suite (Courts #197–#198)|STEM-Engineering-Silicon-EDA-Chemistry-Biology-Oracles]]**
 * **[[CORPORATE_MOE_V2: A2A v1.0, MCP Registry & 4-Platform Hub (Courts #199–#200)|CORPORATE-MOE-V2-Agent-Discovery-Grassroots-VM-VFS-And-Treasury]]**
